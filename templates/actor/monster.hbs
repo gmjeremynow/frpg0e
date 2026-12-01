@@ -1,0 +1,117 @@
+<div class="zero-sheet">
+  <header class="sheet-head">
+    <img class="portrait" src="{{actor.img}}" data-action="editImage" data-edit="img" alt="{{actor.name}}" title="Change portrait">
+    <div class="head-main">
+      <input class="char-name" type="text" name="name" value="{{actor.name}}" placeholder="Name">
+      <div class="head-fields">
+        <label class="fld narrow"><span>Armor Class</span><input type="number" name="system.ac" value="{{system.ac}}" data-dtype="Number"></label>
+        <label class="fld narrow"><span>Move</span><input type="text" name="system.move" value="{{system.move}}"></label>
+        <label class="fld narrow"><span>Hit Dice</span><input type="text" name="system.hd" value="{{system.hd}}"></label>
+        <label class="fld"><span>Alignment</span><input type="text" name="system.alignment" value="{{system.alignment}}"></label>
+      </div>
+      <div class="title-line muted">Level {{system.level}} monster · kill value {{system.killValue}} XP</div>
+    </div>
+    <div class="vitals">
+      <div class="vital hp">
+        <span class="vital-label">Hit Points</span>
+        <div class="hp-pair">
+          <input type="number" name="system.hp.value" value="{{system.hp.value}}" data-dtype="Number">
+          <span class="slash">/</span>
+          <input type="number" name="system.hp.max" value="{{system.hp.max}}" data-dtype="Number">
+        </div>
+        <button type="button" class="mini-text" data-action="rollHP" title="Roll {{system.hpFormula}}"><i class="fa-solid fa-dice"></i> {{system.hpFormula}}</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sheet-tabs">
+    <a data-action="sheetTab" data-tab="main">Statistics</a>
+    <a data-action="sheetTab" data-tab="combat">Combat</a>
+    <a data-action="sheetTab" data-tab="notes">Description</a>
+  </nav>
+
+  <section class="tab-scroll">
+    <div class="tab-body" data-tab="main">
+      <div class="quick">
+        <button type="button" data-action="melee"><i class="fa-solid fa-khanda"></i> Attack</button>
+        <button type="button" data-action="morale"><i class="fa-solid fa-flag"></i> Morale</button>
+        <button type="button" data-action="reaction"><i class="fa-solid fa-comments"></i> Reaction</button>
+      </div>
+      <div class="cols-2">
+        <div class="box">
+          <h3>Encounter</h3>
+          <div class="grid-2">
+            <label class="fld"><span>Number appearing</span><input type="text" name="system.numberAppearing" value="{{system.numberAppearing}}"></label>
+            <label class="fld"><span>% in lair</span><input type="text" name="system.lair" value="{{system.lair}}"></label>
+            <label class="fld"><span>Treasure</span><input type="text" name="system.treasure" value="{{system.treasure}}"></label>
+            <label class="fld"><span>Damage per hit</span><input type="text" name="system.damage" value="{{system.damage}}"></label>
+          </div>
+          <label class="fld"><span>Special</span><input type="text" name="system.special" value="{{system.special}}"></label>
+          <label class="fld"><span>Source</span><input type="text" name="system.source" value="{{system.source}}"></label>
+        </div>
+        <div class="box">
+          <h3>Saving Throws <span class="hint">(as {{system.saveAs.cls}} {{system.saveLevel}})</span></h3>
+          <table class="saves">
+            {{#each saves}}
+            <tr><th>{{label}}</th><td class="num">{{value}}</td><td><button type="button" class="mini" data-action="save" data-save="{{key}}"><i class="fa-solid fa-dice-d20"></i></button></td></tr>
+            {{/each}}
+          </table>
+          <div class="grid-2">
+            <label class="fld"><span>Saves as</span><select name="system.saveAs.cls">{{#each saveClsOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+            <label class="fld"><span>of level (0 = hit dice)</span><input type="number" name="system.saveAs.level" value="{{system.saveAs.level}}" data-dtype="Number"></label>
+          </div>
+          <p class="hint">The books do not say how monsters save; this defaults to a Fighting-Man of the monster's hit dice. Change it where the description says otherwise.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-body" data-tab="combat">
+      <div class="cols-2">
+        <div class="box">
+          <h3>Against normal men</h3>
+          <p>{{capText}} <span class="hint">({{capSource}})</span></p>
+          <div class="grid-2">
+            <label class="fld"><span>Fights as a Fighting-Man of level (0 = by hit dice)</span><input type="number" name="system.fightsAs" value="{{system.fightsAs}}" data-dtype="Number"></label>
+            <label class="fld"><span>Rolls against men (0 = one per hit die)</span><input type="number" name="system.rolls" value="{{system.rolls}}" data-dtype="Number"></label>
+          </div>
+          <label class="fld"><span>Weapon class on the Man-to-Man table</span><select name="system.weapon">{{#each weaponOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+          <label class="fld"><span>Defends as armor type</span><select name="system.armorCol">{{#each armorOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+          <div class="grid-2">
+            <label class="fld"><span>Attack bonus (all rolls)</span><input type="number" name="system.attackBonus" value="{{system.attackBonus}}" data-dtype="Number"></label>
+            <label class="fld"><span>Defense bonus (magic)</span><input type="number" name="system.defenseBonus" value="{{system.defenseBonus}}" data-dtype="Number"></label>
+          </div>
+        </div>
+        <div class="box">
+          <h3>Fantastic combat</h3>
+          <label class="fld"><span>Fantasy Combat Table type</span><select name="system.fct">{{#each fctOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+          <label class="check"><input type="checkbox" name="system.trueTroll" {{#if system.trueTroll}}checked{{/if}}> True troll (killed only by heroes, elementals, giants or magical weapons)</label>
+          <label class="fld"><span>Harmed by</span><select name="system.hitOnlyBy">{{#each hitOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+          <label class="check"><input type="checkbox" name="system.clumsy" {{#if system.clumsy}}checked{{/if}}> Large and clumsy: half damage against dwarves</label>
+          <h3>Morale</h3>
+          <label class="fld"><span>Troop type</span><select name="system.morale.type">{{#each moraleOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+          <label class="fld narrow"><span>Score to stand (if set by the referee)</span><input type="number" name="system.morale.score" value="{{system.morale.score}}" data-dtype="Number"></label>
+        </div>
+      </div>
+      <div class="box">
+        <h3>Weapons and gear <a class="add" data-action="itemCreate" data-type="weapon" title="Add a weapon"><i class="fa-solid fa-plus"></i></a></h3>
+        <table class="list">
+          {{#each weapons}}
+          <tr data-item-id="{{item.id}}">
+            <td><a data-action="itemEdit">{{item.name}}</a></td><td class="num">{{cls}}</td><td class="num">{{s.damage}}</td>
+            <td class="use">
+              {{#if canMelee}}<button type="button" class="mini" data-action="melee"><i class="fa-solid fa-khanda"></i></button>{{/if}}
+              {{#if canMissile}}<button type="button" class="mini" data-action="missile"><i class="fa-solid fa-bullseye"></i></button>{{/if}}
+            </td>
+            <td><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></td>
+          </tr>
+          {{/each}}
+        </table>
+      </div>
+    </div>
+
+    <div class="tab-body" data-tab="notes">
+      <div class="box"><h3>Description</h3><div class="pm-slot" data-pm-name="system.description" data-pm-enriched="enrichedDesc">{{{enrichedDesc}}}</div></div>
+      <div class="box"><h3>Referee notes</h3><div class="pm-slot" data-pm-name="system.notes" data-pm-enriched="enrichedNotes">{{{enrichedNotes}}}</div></div>
+    </div>
+  </section>
+</div>

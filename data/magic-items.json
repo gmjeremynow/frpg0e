@@ -1,0 +1,3639 @@
+[
+ {
+  "name": "Sword +1",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Swords",
+  "system": {
+   "melee": "sword",
+   "damage": "1d6",
+   "bonus": 1,
+   "dmgBonus": 0,
+   "magic": true,
+   "special": "",
+   "equipped": true,
+   "weight": 50,
+   "weightSource": "Book I p.15 (sword)",
+   "source": "Book II p.23, 27-30",
+   "description": "<p>Bonus to hit applies to the attack dice. On the Fantasy Combat Table a magical sword adds its bonus (at least +1) and lets elves fight fantastic creatures (miniatures rules p.38).</p><p>Only swords with +2 or +3 against particular creatures add that bonus to damage against them; a sword with a general +2 or +3 gets no damage bonus (Book II p.30).</p><p>Every magic sword has an alignment, and may have intelligence, powers, languages, egoism and a special purpose: use Roll on the item sheet's Sword's mind box (Book II p.27-30). A character who picks up a sword of another alignment takes damage: law and chaos 2d6, neutral against either 1d6 (half for a hireling ordered to). If the sword's intelligence plus egoism is 6 or more above the character's intelligence plus strength (adjusted for his condition), it takes control of him.</p>"
+  }
+ },
+ {
+  "name": "Sword +1, +2 vs. Lycanthropes",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Swords",
+  "system": {
+   "melee": "sword",
+   "damage": "1d6",
+   "bonus": 1,
+   "dmgBonus": 0,
+   "magic": true,
+   "special": "+2 to hit and damage against lycanthropes",
+   "equipped": true,
+   "weight": 50,
+   "weightSource": "Book I p.15 (sword)",
+   "source": "Book II p.23, 27-30",
+   "description": "<p>Bonus to hit applies to the attack dice. On the Fantasy Combat Table a magical sword adds its bonus (at least +1) and lets elves fight fantastic creatures (miniatures rules p.38).</p><p>Only swords with +2 or +3 against particular creatures add that bonus to damage against them; a sword with a general +2 or +3 gets no damage bonus (Book II p.30).</p><p>Every magic sword has an alignment, and may have intelligence, powers, languages, egoism and a special purpose: use Roll on the item sheet's Sword's mind box (Book II p.27-30). A character who picks up a sword of another alignment takes damage: law and chaos 2d6, neutral against either 1d6 (half for a hireling ordered to). If the sword's intelligence plus egoism is 6 or more above the character's intelligence plus strength (adjusted for his condition), it takes control of him.</p>"
+  }
+ },
+ {
+  "name": "Sword +1, +2 vs. Magic-Users and Enchanted Monsters",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Swords",
+  "system": {
+   "melee": "sword",
+   "damage": "1d6",
+   "bonus": 1,
+   "dmgBonus": 0,
+   "magic": true,
+   "special": "+2 to hit and damage against magic-users and enchanted monsters",
+   "equipped": true,
+   "weight": 50,
+   "weightSource": "Book I p.15 (sword)",
+   "source": "Book II p.23, 27-30",
+   "description": "<p>Bonus to hit applies to the attack dice. On the Fantasy Combat Table a magical sword adds its bonus (at least +1) and lets elves fight fantastic creatures (miniatures rules p.38).</p><p>Only swords with +2 or +3 against particular creatures add that bonus to damage against them; a sword with a general +2 or +3 gets no damage bonus (Book II p.30).</p><p>Every magic sword has an alignment, and may have intelligence, powers, languages, egoism and a special purpose: use Roll on the item sheet's Sword's mind box (Book II p.27-30). A character who picks up a sword of another alignment takes damage: law and chaos 2d6, neutral against either 1d6 (half for a hireling ordered to). If the sword's intelligence plus egoism is 6 or more above the character's intelligence plus strength (adjusted for his condition), it takes control of him.</p>"
+  }
+ },
+ {
+  "name": "Sword +1, Locating Objects Ability",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Swords",
+  "system": {
+   "melee": "sword",
+   "damage": "1d6",
+   "bonus": 1,
+   "dmgBonus": 0,
+   "magic": true,
+   "special": "Locate Object, as the spell",
+   "equipped": true,
+   "weight": 50,
+   "weightSource": "Book I p.15 (sword)",
+   "source": "Book II p.23, 27-30",
+   "description": "<p>The sword can locate objects as the Locate Object spell.</p><p>Bonus to hit applies to the attack dice. On the Fantasy Combat Table a magical sword adds its bonus (at least +1) and lets elves fight fantastic creatures (miniatures rules p.38).</p><p>Only swords with +2 or +3 against particular creatures add that bonus to damage against them; a sword with a general +2 or +3 gets no damage bonus (Book II p.30).</p><p>Every magic sword has an alignment, and may have intelligence, powers, languages, egoism and a special purpose: use Roll on the item sheet's Sword's mind box (Book II p.27-30). A character who picks up a sword of another alignment takes damage: law and chaos 2d6, neutral against either 1d6 (half for a hireling ordered to). If the sword's intelligence plus egoism is 6 or more above the character's intelligence plus strength (adjusted for his condition), it takes control of him.</p>"
+  }
+ },
+ {
+  "name": "Sword +1, +3 vs. Trolls",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Swords",
+  "system": {
+   "melee": "sword",
+   "damage": "1d6",
+   "bonus": 1,
+   "dmgBonus": 0,
+   "magic": true,
+   "special": "+3 to hit and damage against trolls (a chaotic sword: against clerics)",
+   "equipped": true,
+   "weight": 50,
+   "weightSource": "Book I p.15 (sword)",
+   "source": "Book II p.23, 27-30",
+   "description": "<p>If the sword is chaotic, its +3 is against clerics instead of trolls.</p><p>Bonus to hit applies to the attack dice. On the Fantasy Combat Table a magical sword adds its bonus (at least +1) and lets elves fight fantastic creatures (miniatures rules p.38).</p><p>Only swords with +2 or +3 against particular creatures add that bonus to damage against them; a sword with a general +2 or +3 gets no damage bonus (Book II p.30).</p><p>Every magic sword has an alignment, and may have intelligence, powers, languages, egoism and a special purpose: use Roll on the item sheet's Sword's mind box (Book II p.27-30). A character who picks up a sword of another alignment takes damage: law and chaos 2d6, neutral against either 1d6 (half for a hireling ordered to). If the sword's intelligence plus egoism is 6 or more above the character's intelligence plus strength (adjusted for his condition), it takes control of him.</p>"
+  }
+ },
+ {
+  "name": "Sword, Flaming",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Swords",
+  "system": {
+   "melee": "sword",
+   "damage": "1d6",
+   "bonus": 1,
+   "dmgBonus": 0,
+   "magic": true,
+   "special": "+2 vs. trolls (chaotic: pegasi, hippogriffs, rocs); +3 vs. undead (chaotic: treants)",
+   "equipped": true,
+   "weight": 50,
+   "weightSource": "Book I p.15 (sword)",
+   "source": "Book II p.23, 27-30",
+   "description": "<p>A flaming blade: +1, +2 to hit and damage against trolls, +3 against undead. A chaotic flaming sword has its +2 against pegasi, hippogriffs and rocs and its +3 against treants. Flame keeps back nixies' fish (Book II p.16) and slashes through webs in a turn (p.35).</p><p>Bonus to hit applies to the attack dice. On the Fantasy Combat Table a magical sword adds its bonus (at least +1) and lets elves fight fantastic creatures (miniatures rules p.38).</p><p>Only swords with +2 or +3 against particular creatures add that bonus to damage against them; a sword with a general +2 or +3 gets no damage bonus (Book II p.30).</p><p>Every magic sword has an alignment, and may have intelligence, powers, languages, egoism and a special purpose: use Roll on the item sheet's Sword's mind box (Book II p.27-30). A character who picks up a sword of another alignment takes damage: law and chaos 2d6, neutral against either 1d6 (half for a hireling ordered to). If the sword's intelligence plus egoism is 6 or more above the character's intelligence plus strength (adjusted for his condition), it takes control of him.</p>"
+  }
+ },
+ {
+  "name": "Sword +1, Wishes Included",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Swords",
+  "system": {
+   "melee": "sword",
+   "damage": "1d6",
+   "bonus": 1,
+   "dmgBonus": 0,
+   "magic": true,
+   "special": "Holds 2-8 wishes",
+   "equipped": true,
+   "weight": 50,
+   "weightSource": "Book I p.15 (sword)",
+   "source": "Book II p.23, 27-30",
+   "description": "<p>The sword holds 2-8 wishes (2d4). Wishes must be kept within reason by the referee (see Ring of Three Wishes).</p><p>Bonus to hit applies to the attack dice. On the Fantasy Combat Table a magical sword adds its bonus (at least +1) and lets elves fight fantastic creatures (miniatures rules p.38).</p><p>Only swords with +2 or +3 against particular creatures add that bonus to damage against them; a sword with a general +2 or +3 gets no damage bonus (Book II p.30).</p><p>Every magic sword has an alignment, and may have intelligence, powers, languages, egoism and a special purpose: use Roll on the item sheet's Sword's mind box (Book II p.27-30). A character who picks up a sword of another alignment takes damage: law and chaos 2d6, neutral against either 1d6 (half for a hireling ordered to). If the sword's intelligence plus egoism is 6 or more above the character's intelligence plus strength (adjusted for his condition), it takes control of him.</p>"
+  }
+ },
+ {
+  "name": "Sword +1, +3 vs. Dragons",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Swords",
+  "system": {
+   "melee": "sword",
+   "damage": "1d6",
+   "bonus": 1,
+   "dmgBonus": 0,
+   "magic": true,
+   "special": "+3 to hit and damage against dragons",
+   "equipped": true,
+   "weight": 50,
+   "weightSource": "Book I p.15 (sword)",
+   "source": "Book II p.23, 27-30",
+   "description": "<p>Bonus to hit applies to the attack dice. On the Fantasy Combat Table a magical sword adds its bonus (at least +1) and lets elves fight fantastic creatures (miniatures rules p.38).</p><p>Only swords with +2 or +3 against particular creatures add that bonus to damage against them; a sword with a general +2 or +3 gets no damage bonus (Book II p.30).</p><p>Every magic sword has an alignment, and may have intelligence, powers, languages, egoism and a special purpose: use Roll on the item sheet's Sword's mind box (Book II p.27-30). A character who picks up a sword of another alignment takes damage: law and chaos 2d6, neutral against either 1d6 (half for a hireling ordered to). If the sword's intelligence plus egoism is 6 or more above the character's intelligence plus strength (adjusted for his condition), it takes control of him.</p>"
+  }
+ },
+ {
+  "name": "Sword +2",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Swords",
+  "system": {
+   "melee": "sword",
+   "damage": "1d6",
+   "bonus": 2,
+   "dmgBonus": 0,
+   "magic": true,
+   "special": "",
+   "equipped": true,
+   "weight": 50,
+   "weightSource": "Book I p.15 (sword)",
+   "source": "Book II p.23, 27-30",
+   "description": "<p>Bonus to hit applies to the attack dice. On the Fantasy Combat Table a magical sword adds its bonus (at least +1) and lets elves fight fantastic creatures (miniatures rules p.38).</p><p>Only swords with +2 or +3 against particular creatures add that bonus to damage against them; a sword with a general +2 or +3 gets no damage bonus (Book II p.30).</p><p>Every magic sword has an alignment, and may have intelligence, powers, languages, egoism and a special purpose: use Roll on the item sheet's Sword's mind box (Book II p.27-30). A character who picks up a sword of another alignment takes damage: law and chaos 2d6, neutral against either 1d6 (half for a hireling ordered to). If the sword's intelligence plus egoism is 6 or more above the character's intelligence plus strength (adjusted for his condition), it takes control of him.</p>"
+  }
+ },
+ {
+  "name": "Sword +2, Charm Person Ability",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Swords",
+  "system": {
+   "melee": "sword",
+   "damage": "1d6",
+   "bonus": 2,
+   "dmgBonus": 0,
+   "magic": true,
+   "special": "Charm Person, as the spell",
+   "equipped": true,
+   "weight": 50,
+   "weightSource": "Book I p.15 (sword)",
+   "source": "Book II p.23, 27-30",
+   "description": "<p>The sword can cast Charm Person.</p><p>Bonus to hit applies to the attack dice. On the Fantasy Combat Table a magical sword adds its bonus (at least +1) and lets elves fight fantastic creatures (miniatures rules p.38).</p><p>Only swords with +2 or +3 against particular creatures add that bonus to damage against them; a sword with a general +2 or +3 gets no damage bonus (Book II p.30).</p><p>Every magic sword has an alignment, and may have intelligence, powers, languages, egoism and a special purpose: use Roll on the item sheet's Sword's mind box (Book II p.27-30). A character who picks up a sword of another alignment takes damage: law and chaos 2d6, neutral against either 1d6 (half for a hireling ordered to). If the sword's intelligence plus egoism is 6 or more above the character's intelligence plus strength (adjusted for his condition), it takes control of him.</p>"
+  }
+ },
+ {
+  "name": "Sword +3",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Swords",
+  "system": {
+   "melee": "sword",
+   "damage": "1d6",
+   "bonus": 3,
+   "dmgBonus": 0,
+   "magic": true,
+   "special": "",
+   "equipped": true,
+   "weight": 50,
+   "weightSource": "Book I p.15 (sword)",
+   "source": "Book II p.23, 27-30",
+   "description": "<p>Bonus to hit applies to the attack dice. On the Fantasy Combat Table a magical sword adds its bonus (at least +1) and lets elves fight fantastic creatures (miniatures rules p.38).</p><p>Only swords with +2 or +3 against particular creatures add that bonus to damage against them; a sword with a general +2 or +3 gets no damage bonus (Book II p.30).</p><p>Every magic sword has an alignment, and may have intelligence, powers, languages, egoism and a special purpose: use Roll on the item sheet's Sword's mind box (Book II p.27-30). A character who picks up a sword of another alignment takes damage: law and chaos 2d6, neutral against either 1d6 (half for a hireling ordered to). If the sword's intelligence plus egoism is 6 or more above the character's intelligence plus strength (adjusted for his condition), it takes control of him.</p>"
+  }
+ },
+ {
+  "name": "Sword, One Life Energy Draining Ability",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Swords",
+  "system": {
+   "melee": "sword",
+   "damage": "1d6",
+   "bonus": 0,
+   "dmgBonus": 0,
+   "magic": true,
+   "special": "Drains one life energy level",
+   "equipped": true,
+   "weight": 50,
+   "weightSource": "Book I p.15 (sword)",
+   "source": "Book II p.23, 27-30",
+   "description": "<p>Drains one life energy level from a creature it hits. Its alignment chances are reversed: 01-65 chaotic, 66-90 neutral, 91-00 lawful. Book II gives it no bonus to hit.</p><p>Bonus to hit applies to the attack dice. On the Fantasy Combat Table a magical sword adds its bonus (at least +1) and lets elves fight fantastic creatures (miniatures rules p.38).</p><p>Only swords with +2 or +3 against particular creatures add that bonus to damage against them; a sword with a general +2 or +3 gets no damage bonus (Book II p.30).</p><p>Every magic sword has an alignment, and may have intelligence, powers, languages, egoism and a special purpose: use Roll on the item sheet's Sword's mind box (Book II p.27-30). A character who picks up a sword of another alignment takes damage: law and chaos 2d6, neutral against either 1d6 (half for a hireling ordered to). If the sword's intelligence plus egoism is 6 or more above the character's intelligence plus strength (adjusted for his condition), it takes control of him.</p>"
+  }
+ },
+ {
+  "name": "Sword −2 (Cursed)",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Swords",
+  "system": {
+   "melee": "sword",
+   "damage": "1d6",
+   "bonus": -2,
+   "dmgBonus": 0,
+   "magic": true,
+   "special": "Cursed",
+   "equipped": true,
+   "weight": 50,
+   "weightSource": "Book I p.15 (sword)",
+   "source": "Book II p.23, 27-30",
+   "description": "<p>A cursed sword, −2. Remove Curse leaves an ordinary sword (Book I p.26).</p><p>Bonus to hit applies to the attack dice. On the Fantasy Combat Table a magical sword adds its bonus (at least +1) and lets elves fight fantastic creatures (miniatures rules p.38).</p><p>Only swords with +2 or +3 against particular creatures add that bonus to damage against them; a sword with a general +2 or +3 gets no damage bonus (Book II p.30).</p><p>Every magic sword has an alignment, and may have intelligence, powers, languages, egoism and a special purpose: use Roll on the item sheet's Sword's mind box (Book II p.27-30). A character who picks up a sword of another alignment takes damage: law and chaos 2d6, neutral against either 1d6 (half for a hireling ordered to). If the sword's intelligence plus egoism is 6 or more above the character's intelligence plus strength (adjusted for his condition), it takes control of him.</p>"
+  }
+ },
+ {
+  "name": "Shield +1",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "folder": "Magic Armor and Shields",
+  "system": {
+   "kind": "shield",
+   "type": "leather",
+   "bonus": 1,
+   "equipped": false,
+   "weight": 150,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 30",
+   "description": "<p>Subtracts its bonus (+1) from the attack dice of the wearer's opponents. If a shield's bonus is greater than the armor's, there is a one-third chance a blow is caught by the shield, using its bonus instead (Book II p.30).</p><p></p>"
+  }
+ },
+ {
+  "name": "Shield +2",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "folder": "Magic Armor and Shields",
+  "system": {
+   "kind": "shield",
+   "type": "leather",
+   "bonus": 2,
+   "equipped": false,
+   "weight": 150,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 30",
+   "description": "<p>Subtracts its bonus (+2) from the attack dice of the wearer's opponents. If a shield's bonus is greater than the armor's, there is a one-third chance a blow is caught by the shield, using its bonus instead (Book II p.30).</p><p></p>"
+  }
+ },
+ {
+  "name": "Shield +3",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "folder": "Magic Armor and Shields",
+  "system": {
+   "kind": "shield",
+   "type": "leather",
+   "bonus": 3,
+   "equipped": false,
+   "weight": 150,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 30",
+   "description": "<p>Subtracts its bonus (+3) from the attack dice of the wearer's opponents. If a shield's bonus is greater than the armor's, there is a one-third chance a blow is caught by the shield, using its bonus instead (Book II p.30).</p><p></p>"
+  }
+ },
+ {
+  "name": "Leather Armor +1",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "folder": "Magic Armor and Shields",
+  "system": {
+   "kind": "armor",
+   "type": "leather",
+   "bonus": 1,
+   "equipped": false,
+   "weight": 250,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 30",
+   "description": "<p>Subtracts its bonus (+1) from the attack dice of the wearer's opponents. If a shield's bonus is greater than the armor's, there is a one-third chance a blow is caught by the shield, using its bonus instead (Book II p.30).</p><p>Book II does not say what kind of armor 'Armor +1' or 'Armor +2' is: choose the entry for the kind found.</p>"
+  }
+ },
+ {
+  "name": "Chain-type Mail +1",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "folder": "Magic Armor and Shields",
+  "system": {
+   "kind": "armor",
+   "type": "chain",
+   "bonus": 1,
+   "equipped": false,
+   "weight": 500,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 30",
+   "description": "<p>Subtracts its bonus (+1) from the attack dice of the wearer's opponents. If a shield's bonus is greater than the armor's, there is a one-third chance a blow is caught by the shield, using its bonus instead (Book II p.30).</p><p>Book II does not say what kind of armor 'Armor +1' or 'Armor +2' is: choose the entry for the kind found.</p>"
+  }
+ },
+ {
+  "name": "Plate Mail +1",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "folder": "Magic Armor and Shields",
+  "system": {
+   "kind": "armor",
+   "type": "plate",
+   "bonus": 1,
+   "equipped": false,
+   "weight": 750,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 30",
+   "description": "<p>Subtracts its bonus (+1) from the attack dice of the wearer's opponents. If a shield's bonus is greater than the armor's, there is a one-third chance a blow is caught by the shield, using its bonus instead (Book II p.30).</p><p>Book II does not say what kind of armor 'Armor +1' or 'Armor +2' is: choose the entry for the kind found.</p>"
+  }
+ },
+ {
+  "name": "Leather Armor +2",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "folder": "Magic Armor and Shields",
+  "system": {
+   "kind": "armor",
+   "type": "leather",
+   "bonus": 2,
+   "equipped": false,
+   "weight": 250,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 30",
+   "description": "<p>Subtracts its bonus (+2) from the attack dice of the wearer's opponents. If a shield's bonus is greater than the armor's, there is a one-third chance a blow is caught by the shield, using its bonus instead (Book II p.30).</p><p>Book II does not say what kind of armor 'Armor +1' or 'Armor +2' is: choose the entry for the kind found.</p>"
+  }
+ },
+ {
+  "name": "Chain-type Mail +2",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "folder": "Magic Armor and Shields",
+  "system": {
+   "kind": "armor",
+   "type": "chain",
+   "bonus": 2,
+   "equipped": false,
+   "weight": 500,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 30",
+   "description": "<p>Subtracts its bonus (+2) from the attack dice of the wearer's opponents. If a shield's bonus is greater than the armor's, there is a one-third chance a blow is caught by the shield, using its bonus instead (Book II p.30).</p><p>Book II does not say what kind of armor 'Armor +1' or 'Armor +2' is: choose the entry for the kind found.</p>"
+  }
+ },
+ {
+  "name": "Plate Mail +2",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "folder": "Magic Armor and Shields",
+  "system": {
+   "kind": "armor",
+   "type": "plate",
+   "bonus": 2,
+   "equipped": false,
+   "weight": 750,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 30",
+   "description": "<p>Subtracts its bonus (+2) from the attack dice of the wearer's opponents. If a shield's bonus is greater than the armor's, there is a one-third chance a blow is caught by the shield, using its bonus instead (Book II p.30).</p><p>Book II does not say what kind of armor 'Armor +1' or 'Armor +2' is: choose the entry for the kind found.</p>"
+  }
+ },
+ {
+  "name": "Magic Arrows (10)",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Weapons",
+  "system": {
+   "melee": "",
+   "missile": "",
+   "damage": "1d6",
+   "bonus": 1,
+   "dmgBonus": 1,
+   "magic": true,
+   "equipped": false,
+   "source": "Book II p.24, 31",
+   "quantity": 10,
+   "weight": 0,
+   "weightSource": "not given",
+   "ammo": true,
+   "description": "<p>+1 to hit, and +1 damage (2-7) unless a monster's entry says otherwise. Fired from a magic bow, +2 to hit. Against fantastic opponents on the Fantasy Combat Table, an enchanted arrow lets the archer roll as if in melee, and elves with them count as heroes for this (miniatures rules p.38).</p>"
+  }
+ },
+ {
+  "name": "Magic Arrows (3-30)",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Weapons",
+  "system": {
+   "melee": "",
+   "missile": "",
+   "damage": "1d6",
+   "bonus": 1,
+   "dmgBonus": 1,
+   "magic": true,
+   "equipped": false,
+   "source": "Book II p.24, 31",
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "not given",
+   "ammo": true,
+   "description": "<p>3-30 magic arrows (roll 3d10 and set the quantity). As Magic Arrows (10).</p>"
+  }
+ },
+ {
+  "name": "Dagger +1, +2 vs. Goblins and Kobolds",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Weapons",
+  "system": {
+   "melee": "dagger",
+   "missile": "",
+   "damage": "1d6",
+   "bonus": 1,
+   "dmgBonus": 1,
+   "magic": true,
+   "equipped": true,
+   "source": "Book II p.24, 31",
+   "quantity": 1,
+   "weight": 20,
+   "weightSource": "Book I p.15",
+   "special": "+2 vs. goblins and kobolds",
+   "description": "<p>+1 against man-sized opponents and +2 against goblins and kobolds, to hit and to damage.</p>"
+  }
+ },
+ {
+  "name": "Dagger +2, +3 vs. Orcs, Goblins and Kobolds",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Weapons",
+  "system": {
+   "melee": "dagger",
+   "missile": "",
+   "damage": "1d6",
+   "bonus": 2,
+   "dmgBonus": 2,
+   "magic": true,
+   "equipped": true,
+   "source": "Book II p.24, 31",
+   "quantity": 1,
+   "weight": 20,
+   "weightSource": "Book I p.15",
+   "special": "+3 vs. orcs, goblins and kobolds",
+   "description": "<p>+2 against man-sized opponents and +3 against orcs, goblins and kobolds, to hit and to damage.</p>"
+  }
+ },
+ {
+  "name": "Magic Bow",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Weapons",
+  "system": {
+   "melee": "",
+   "missile": "shortBow",
+   "damage": "1d6",
+   "bonus": 1,
+   "dmgBonus": 0,
+   "magic": true,
+   "equipped": true,
+   "source": "Book II p.24, 31",
+   "quantity": 1,
+   "weight": 50,
+   "weightSource": "Book I p.15 (bow and arrows)",
+   "description": "<p>Gives every arrow +1 to hit, but no damage bonus. A magic arrow shot from it is +2 to hit. Book II does not say what kind of bow it is: set the bow on this sheet.</p>"
+  }
+ },
+ {
+  "name": "Axe +1",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Weapons",
+  "system": {
+   "melee": "handAxe",
+   "missile": "",
+   "damage": "1d6",
+   "bonus": 1,
+   "dmgBonus": 1,
+   "magic": true,
+   "equipped": true,
+   "source": "Book II p.24, 31",
+   "quantity": 1,
+   "weight": 50,
+   "weightSource": "Book I p.15 (hand axe)",
+   "hurled": true,
+   "range": 3,
+   "description": "<p>Used in hand or thrown 3\" with the +1. Thrown, every target counts as at medium range: there is no short or long range for it.</p>"
+  }
+ },
+ {
+  "name": "Mace +2",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Weapons",
+  "system": {
+   "melee": "mace",
+   "missile": "",
+   "damage": "1d6",
+   "bonus": 2,
+   "dmgBonus": 2,
+   "magic": true,
+   "equipped": true,
+   "source": "Book II p.24, 31",
+   "quantity": 1,
+   "weight": 50,
+   "weightSource": "Book I p.15",
+   "description": "<p>+2 to hit and damage.</p>"
+  }
+ },
+ {
+  "name": "War Hammer +1",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Weapons",
+  "system": {
+   "melee": "",
+   "missile": "",
+   "damage": "1d6",
+   "bonus": 1,
+   "dmgBonus": 1,
+   "magic": true,
+   "equipped": true,
+   "source": "Book II p.24, 31",
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "not given",
+   "hurled": true,
+   "range": 3,
+   "description": "<p>Can be hurled like a magic axe (3\", all targets at medium range). The war hammer is not on the Man-to-Man table: choose the weapon class your table uses when attacking.</p>"
+  }
+ },
+ {
+  "name": "War Hammer +2",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Weapons",
+  "system": {
+   "melee": "",
+   "missile": "",
+   "damage": "1d6",
+   "bonus": 2,
+   "dmgBonus": 2,
+   "magic": true,
+   "equipped": true,
+   "source": "Book II p.24, 31",
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "not given",
+   "hurled": true,
+   "range": 3,
+   "description": "<p>As War Hammer +1, at +2.</p>"
+  }
+ },
+ {
+  "name": "War Hammer +3",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Weapons",
+  "system": {
+   "melee": "",
+   "missile": "",
+   "damage": "2d6",
+   "bonus": 3,
+   "dmgBonus": 0,
+   "magic": true,
+   "equipped": true,
+   "source": "Book II p.24, 31",
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "not given",
+   "hurled": true,
+   "range": 3,
+   "description": "<p>Only a dwarf can fully employ it (Book I p.7). Thrown by a dwarf it reaches 6\" and returns; it does two dice of damage, and +3 more against giants (5-15). Anyone else throws it as a +1 or +2 hammer (3\", no return). It gets no other damage bonus, since it already does 2-12.</p><p>Set the damage to 1d6+3 for a non-dwarf, and choose the weapon class your table uses for a war hammer.</p>"
+  }
+ },
+ {
+  "name": "Spear +1",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Weapons",
+  "system": {
+   "melee": "spear",
+   "missile": "",
+   "damage": "1d6",
+   "bonus": 1,
+   "dmgBonus": 1,
+   "magic": true,
+   "equipped": true,
+   "source": "Book II p.24, 31",
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "not given",
+   "hurled": true,
+   "range": 3,
+   "description": "<p>Can be hurled, with +1 damage. Something that impales itself on the spear takes double or even treble damage if the force is great enough.</p>"
+  }
+ },
+ {
+  "name": "Spear +2",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Weapons",
+  "system": {
+   "melee": "spear",
+   "missile": "",
+   "damage": "1d6",
+   "bonus": 2,
+   "dmgBonus": 2,
+   "magic": true,
+   "equipped": true,
+   "source": "Book II p.24, 31",
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "not given",
+   "hurled": true,
+   "range": 3,
+   "description": "<p>Can be hurled, with +2 damage. Something that impales itself on the spear takes double or even treble damage if the force is great enough.</p>"
+  }
+ },
+ {
+  "name": "Spear +3",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "folder": "Magic Weapons",
+  "system": {
+   "melee": "spear",
+   "missile": "",
+   "damage": "1d6",
+   "bonus": 3,
+   "dmgBonus": 3,
+   "magic": true,
+   "equipped": true,
+   "source": "Book II p.24, 31",
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "not given",
+   "hurled": true,
+   "range": 3,
+   "description": "<p>Can be hurled, with +3 damage. Something that impales itself on the spear takes double or even treble damage if the force is great enough.</p>"
+  }
+ },
+ {
+  "name": "Potion of Growth",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>Drinking it all makes the drinker 30 feet tall; less gives proportionately less growth.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Diminution",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>Drinking it all shrinks the drinker to half a foot tall.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Giant Strength",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>Gives full giant prowess, including two dice of damage on a hit.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Invisibility",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>As the Invisibility spell.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Gaseous Form",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>The drinker becomes a cohesive gas able to go anywhere not airtight; arms, armor and the rest are left behind.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Polymorph (Self)",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>As the Polymorph Self spell.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Speed",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>Doubles the drinker's speed: an encumbered man moves 6\" a turn, a man in plate 12\", and so on.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Levitation",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>As the Levitate spell.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Flying",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>As the Fly spell.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of ESP",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>As the ESP spell.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Delusion",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>The drinker believes it is whatever potion he wishes; each delusion potion looks like some other kind.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Healing",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>Heals one die plus one (2-7) points, like Cure Light Wounds.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Healing",
+     "kind": "heal",
+     "formula": "1d6+1",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Longevity",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>Takes 10 years off the drinker's game age (undoing the aging of a staff of withering).</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Clairvoyance",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>As the Clairvoyance spell.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Clairaudience",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>As the Clairaudience spell.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Animal Control",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>One turn after drinking, controls 3-18 small, 2-16 medium or 1-6 large animals.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Small animals",
+     "kind": "num",
+     "formula": "3d6",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Medium animals",
+     "kind": "num",
+     "formula": "2d8",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Large animals",
+     "kind": "num",
+     "formula": "1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Undead Control",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>As Animal Control, for 2-8 undead under 4 hit dice or 1-4 of 4 or more.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Under 4 HD",
+     "kind": "num",
+     "formula": "2d4",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "4 HD or more",
+     "kind": "num",
+     "formula": "1d4",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Plant Control",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>Controls 1-6 plants (fungi included), or a 1\" × 1\" area of ground-covering plants, anywhere within 6\".</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Plants",
+     "kind": "num",
+     "formula": "1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Human Control",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>As Charm Person, on 1-12 persons of 3 or fewer hit dice, 2-8 of 4-6, 1-4 of 7-9, or 1 of 10 or more. Saving throws apply.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Up to 3 HD",
+     "kind": "num",
+     "formula": "1d12",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "4-6 HD",
+     "kind": "num",
+     "formula": "2d4",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "7-9 HD",
+     "kind": "num",
+     "formula": "1d4",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Giant Control",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>A Charm Monster on 1-4 giants, who get saving throws.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Giants",
+     "kind": "num",
+     "formula": "1d4",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Dragon Control",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>As Giant Control, on 1-3 dragons of one kind (the referee rolls which of the six).</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Dragons",
+     "kind": "num",
+     "formula": "1d3",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Kind (1 white ... 6 golden)",
+     "kind": "other",
+     "formula": "1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Poison",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>Poison. The referee names it as some other potion, but if questioned carefully should give it some single odd feature.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Invulnerability",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>+2 to defense and saving throws. More than one dose in a week has the reverse effect.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Fire Resistance",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>Normal fire and Wall of Fire do not affect the drinker. +2 on saves against fire balls and dragon fire, and −1 from the damage of these and other burning.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Treasure Finding",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>Gives the direction and distance of treasure (5,000 or more coins of copper, silver or gold, or 50 or more gems) within 36\", whatever lies between.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Potion of Heroism",
+  "type": "magic",
+  "img": "icons/svg/tankard.svg",
+  "folder": "Potions",
+  "system": {
+   "category": "potion",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 30,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 31-32",
+   "description": "<p>A normal man acts as a hero in every way, morale and combat included. Fighters of 5th-7th level gain two levels and those of 8th-10th one level of ability.</p><p>Each potion holds enough to do its work; a small sip can be tasted without spoiling the rest. Potions with a limited effect last 6 turns plus 1d6 (Book II p.31).</p>",
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Scroll: 1 Spell",
+  "type": "magic",
+  "img": "icons/svg/book.svg",
+  "folder": "Scrolls",
+  "system": {
+   "category": "scroll",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 20,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 32-33",
+   "description": "<p>1 spell: roll a six-sided die for each for its level, then pick at random among the spells of that level. There is a 25% chance a scroll of spells holds clerical spells.</p><p>Scroll spells can be used by any magic-user able to read them, whatever their level. Spells on scrolls are of 6th level (or the least needed to cast them). Reading a spell erases it. Protection scrolls can be used by anyone who can read (Book II p.32).</p>",
+   "rolls": [
+    {
+     "label": "Level of a spell",
+     "kind": "other",
+     "formula": "1d6",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Clerical? (1-25 yes)",
+     "kind": "other",
+     "formula": "1d100",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Scroll: 2 Spells",
+  "type": "magic",
+  "img": "icons/svg/book.svg",
+  "folder": "Scrolls",
+  "system": {
+   "category": "scroll",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 20,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 32-33",
+   "description": "<p>2 spells: roll a six-sided die for each for its level, then pick at random among the spells of that level. There is a 25% chance a scroll of spells holds clerical spells.</p><p>Scroll spells can be used by any magic-user able to read them, whatever their level. Spells on scrolls are of 6th level (or the least needed to cast them). Reading a spell erases it. Protection scrolls can be used by anyone who can read (Book II p.32).</p>",
+   "rolls": [
+    {
+     "label": "Level of a spell",
+     "kind": "other",
+     "formula": "1d6",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Clerical? (1-25 yes)",
+     "kind": "other",
+     "formula": "1d100",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Scroll: 3 Spells",
+  "type": "magic",
+  "img": "icons/svg/book.svg",
+  "folder": "Scrolls",
+  "system": {
+   "category": "scroll",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 20,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 32-33",
+   "description": "<p>3 spells: roll a six-sided die for each for its level, then pick at random among the spells of that level. There is a 25% chance a scroll of spells holds clerical spells.</p><p>Scroll spells can be used by any magic-user able to read them, whatever their level. Spells on scrolls are of 6th level (or the least needed to cast them). Reading a spell erases it. Protection scrolls can be used by anyone who can read (Book II p.32).</p>",
+   "rolls": [
+    {
+     "label": "Level of a spell",
+     "kind": "other",
+     "formula": "1d6",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Clerical? (1-25 yes)",
+     "kind": "other",
+     "formula": "1d100",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Scroll: 7 Spells",
+  "type": "magic",
+  "img": "icons/svg/book.svg",
+  "folder": "Scrolls",
+  "system": {
+   "category": "scroll",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 20,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 32-33",
+   "description": "<p>7 spells: roll a six-sided die for each for its level, then pick at random among the spells of that level. There is a 25% chance a scroll of spells holds clerical spells.</p><p>Scroll spells can be used by any magic-user able to read them, whatever their level. Spells on scrolls are of 6th level (or the least needed to cast them). Reading a spell erases it. Protection scrolls can be used by anyone who can read (Book II p.32).</p>",
+   "rolls": [
+    {
+     "label": "Level of a spell",
+     "kind": "other",
+     "formula": "1d6",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Clerical? (1-25 yes)",
+     "kind": "other",
+     "formula": "1d100",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Scroll: Curse",
+  "type": "magic",
+  "img": "icons/svg/book.svg",
+  "folder": "Scrolls",
+  "system": {
+   "category": "scroll",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 20,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 32-33",
+   "description": "<p>Takes effect as soon as it is read, within 3\": 1-2 any monster of the referee's choice; 3-4 disease, fatal in 3 turns unless healed; 5-6 turned into an insect of the referee's choice; 7 carried 1,000 miles in a random direction; 8 carried to another planet. The referee should handle scrolls so that players must read them to find out.</p><p>Scroll spells can be used by any magic-user able to read them, whatever their level. Spells on scrolls are of 6th level (or the least needed to cast them). Reading a spell erases it. Protection scrolls can be used by anyone who can read (Book II p.32).</p>",
+   "rolls": [
+    {
+     "label": "Curse (d8)",
+     "kind": "other",
+     "formula": "1d8",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Scroll: Protection from Lycanthropes",
+  "type": "magic",
+  "img": "icons/svg/book.svg",
+  "folder": "Scrolls",
+  "system": {
+   "category": "scroll",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 20,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 32-33",
+   "description": "<p>Protects the reader and those within 1\" from 2-12 lycanthropes for 6 turns.</p><p>Scroll spells can be used by any magic-user able to read them, whatever their level. Spells on scrolls are of 6th level (or the least needed to cast them). Reading a spell erases it. Protection scrolls can be used by anyone who can read (Book II p.32).</p>",
+   "rolls": [
+    {
+     "label": "Lycanthropes",
+     "kind": "num",
+     "formula": "2d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Scroll: Protection from Undead",
+  "type": "magic",
+  "img": "icons/svg/book.svg",
+  "folder": "Scrolls",
+  "system": {
+   "category": "scroll",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 20,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 32-33",
+   "description": "<p>As Protection from Lycanthropes, for 6 turns: 2-24 undead of 1-3 hit dice, 2-12 of 4-5, or 1-6 of 6 or more.</p><p>Scroll spells can be used by any magic-user able to read them, whatever their level. Spells on scrolls are of 6th level (or the least needed to cast them). Reading a spell erases it. Protection scrolls can be used by anyone who can read (Book II p.32).</p>",
+   "rolls": [
+    {
+     "label": "1-3 HD",
+     "kind": "num",
+     "formula": "2d12",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "4-5 HD",
+     "kind": "num",
+     "formula": "2d6",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "6+ HD",
+     "kind": "num",
+     "formula": "1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Scroll: Protection from Elementals",
+  "type": "magic",
+  "img": "icons/svg/book.svg",
+  "folder": "Scrolls",
+  "system": {
+   "category": "scroll",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 20,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 32-33",
+   "description": "<p>As Protection from Lycanthropes, against one elemental, for 4 turns.</p><p>Scroll spells can be used by any magic-user able to read them, whatever their level. Spells on scrolls are of 6th level (or the least needed to cast them). Reading a spell erases it. Protection scrolls can be used by anyone who can read (Book II p.32).</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Scroll: Protection from Magic",
+  "type": "magic",
+  "img": "icons/svg/book.svg",
+  "folder": "Scrolls",
+  "system": {
+   "category": "scroll",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 20,
+   "weightSource": "Book I p.15",
+   "source": "Book II p.24, 32-33",
+   "description": "<p>A super anti-magic circle 1\" around the reader stops all magic going in or out for 8 turns, and moves with him.</p><p>Scroll spells can be used by any magic-user able to read them, whatever their level. Spells on scrolls are of 6th level (or the least needed to cast them). Reading a spell erases it. Protection scrolls can be used by anyone who can read (Book II p.32).</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Ring of Invisibility",
+  "type": "magic",
+  "img": "icons/svg/circle.svg",
+  "folder": "Rings",
+  "system": {
+   "category": "ring",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25, 33-34",
+   "description": "<p>As the Invisibility spell, at will.</p><p>A ring works only when worn, and only one ring on each hand. Rings can be used by any character. Rings not described here work like the spell or potion of the same name, without a time limit (Book II p.33).</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Ring of Mammal Control",
+  "type": "magic",
+  "img": "icons/svg/circle.svg",
+  "folder": "Rings",
+  "system": {
+   "category": "ring",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25, 33-34",
+   "description": "<p>Controls 3-18 small mammals or 1-8 large ones within 6\", completely, even setting them against others of their kind. It does not work on creatures on the monster table.</p><p>A ring works only when worn, and only one ring on each hand. Rings can be used by any character. Rings not described here work like the spell or potion of the same name, without a time limit (Book II p.33).</p>",
+   "rolls": [
+    {
+     "label": "Small mammals",
+     "kind": "num",
+     "formula": "3d6",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Large mammals",
+     "kind": "num",
+     "formula": "1d8",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Ring of Human Control",
+  "type": "magic",
+  "img": "icons/svg/circle.svg",
+  "folder": "Rings",
+  "system": {
+   "category": "ring",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25, 33-34",
+   "description": "<p>As a Potion of Human Control, without a time limit.</p><p>A ring works only when worn, and only one ring on each hand. Rings can be used by any character. Rings not described here work like the spell or potion of the same name, without a time limit (Book II p.33).</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Ring of Weakness",
+  "type": "magic",
+  "img": "icons/svg/circle.svg",
+  "folder": "Rings",
+  "system": {
+   "category": "ring",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25, 33-34",
+   "description": "<p>Cursed: only a cleric's Remove Curse takes it off. It drains the wearer 10% a turn, to a maximum of 50%, in both attack and defense.</p><p>A ring works only when worn, and only one ring on each hand. Rings can be used by any character. Rings not described here work like the spell or potion of the same name, without a time limit (Book II p.33).</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Ring of Protection",
+  "type": "magic",
+  "img": "icons/svg/circle.svg",
+  "folder": "Rings",
+  "system": {
+   "category": "ring",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 1,
+   "save": 1,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25, 33-34",
+   "description": "<p>Acts as +1 armor: +1 to defense and to saving throws.</p><p>A ring works only when worn, and only one ring on each hand. Rings can be used by any character. Rings not described here work like the spell or potion of the same name, without a time limit (Book II p.33).</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Ring of Three Wishes",
+  "type": "magic",
+  "img": "icons/svg/circle.svg",
+  "folder": "Rings",
+  "system": {
+   "category": "ring",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25, 33-34",
+   "description": "<p>Three wishes, which the referee must keep of limited power. Greed should be punished: a wish for more wishes can put the wisher in a closed time loop back to when he found the ring; a wish for a powerful item may be granted without benefit (a Mirror of Life Trapping, with the wisher inside). Wishes that an unfortunate adventure never happened should be granted.</p><p>A ring works only when worn, and only one ring on each hand. Rings can be used by any character. Rings not described here work like the spell or potion of the same name, without a time limit (Book II p.33).</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Ring of Delusion",
+  "type": "magic",
+  "img": "icons/svg/circle.svg",
+  "folder": "Rings",
+  "system": {
+   "category": "ring",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25, 33-34",
+   "description": "<p>The wearer sees whatever he wants to see. A trick to fool the players.</p><p>A ring works only when worn, and only one ring on each hand. Rings can be used by any character. Rings not described here work like the spell or potion of the same name, without a time limit (Book II p.33).</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Ring of Water Walking",
+  "type": "magic",
+  "img": "icons/svg/circle.svg",
+  "folder": "Rings",
+  "system": {
+   "category": "ring",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25, 33-34",
+   "description": "<p>The wearer walks on water.</p><p>A ring works only when worn, and only one ring on each hand. Rings can be used by any character. Rings not described here work like the spell or potion of the same name, without a time limit (Book II p.33).</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Ring of Fire Resistance",
+  "type": "magic",
+  "img": "icons/svg/circle.svg",
+  "folder": "Rings",
+  "system": {
+   "category": "ring",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25, 33-34",
+   "description": "<p>As a Potion of Fire Resistance, without a time limit.</p><p>A ring works only when worn, and only one ring on each hand. Rings can be used by any character. Rings not described here work like the spell or potion of the same name, without a time limit (Book II p.33).</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Ring of Protection, 5' radius",
+  "type": "magic",
+  "img": "icons/svg/circle.svg",
+  "folder": "Rings",
+  "system": {
+   "category": "ring",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 1,
+   "save": 1,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25, 33-34",
+   "description": "<p>As a Ring of Protection, extending 5' around the wearer.</p><p>A ring works only when worn, and only one ring on each hand. Rings can be used by any character. Rings not described here work like the spell or potion of the same name, without a time limit (Book II p.33).</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Ring of Regeneration",
+  "type": "magic",
+  "img": "icons/svg/circle.svg",
+  "folder": "Rings",
+  "system": {
+   "category": "ring",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25, 33-34",
+   "description": "<p>The wearer regains 1 hit point a turn. Even if killed he regenerates and lives again, unless destroyed as a troll is.</p><p>A ring works only when worn, and only one ring on each hand. Rings can be used by any character. Rings not described here work like the spell or potion of the same name, without a time limit (Book II p.33).</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Ring of Djinn Summoning",
+  "type": "magic",
+  "img": "icons/svg/circle.svg",
+  "folder": "Rings",
+  "system": {
+   "category": "ring",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25, 33-34",
+   "description": "<p>A djinni, the servant of the ring, serves the wearer permanently and appears at once when called.</p><p>A ring works only when worn, and only one ring on each hand. Rings can be used by any character. Rings not described here work like the spell or potion of the same name, without a time limit (Book II p.33).</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Ring of Telekinesis",
+  "type": "magic",
+  "img": "icons/svg/circle.svg",
+  "folder": "Rings",
+  "system": {
+   "category": "ring",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25, 33-34",
+   "description": "<p>Telekinesis equal to a 10th-level magic-user's (2,000 coins' weight).</p><p>A ring works only when worn, and only one ring on each hand. Rings can be used by any character. Rings not described here work like the spell or potion of the same name, without a time limit (Book II p.33).</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Ring of X-Ray Vision",
+  "type": "magic",
+  "img": "icons/svg/circle.svg",
+  "folder": "Rings",
+  "system": {
+   "category": "ring",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25, 33-34",
+   "description": "<p>The wearer sees through up to 10 feet of rock (or 6\" of iron) to a distance of 3\" beyond; lead and gold stop it. He notices hidden doors and traps in areas he looks through. A 1\" × 1\" section can be viewed each turn.</p><p>A ring works only when worn, and only one ring on each hand. Rings can be used by any character. Rings not described here work like the spell or potion of the same name, without a time limit (Book II p.33).</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Ring of Spell Turning",
+  "type": "magic",
+  "img": "icons/svg/circle.svg",
+  "folder": "Rings",
+  "system": {
+   "category": "ring",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25, 33-34",
+   "description": "<p>Partly turns spoken spells aimed straight at the wearer, including dragons' and clerics' spells but not the Finger of Death, wands or staves. Roll percentile dice: that percentage of the spell returns to its caster, and the rest affects the wearer.</p><p>A ring works only when worn, and only one ring on each hand. Rings can be used by any character. Rings not described here work like the spell or potion of the same name, without a time limit (Book II p.33).</p>",
+   "rolls": [
+    {
+     "label": "Percentage turned",
+     "kind": "other",
+     "formula": "1d100",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Ring of Spell Storing",
+  "type": "magic",
+  "img": "icons/svg/circle.svg",
+  "folder": "Rings",
+  "system": {
+   "category": "ring",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25, 33-34",
+   "description": "<p>Holds 1-6 spells of 1st-6th level. Put on and thought about, it tells the wearer which spells it holds. Any character may use it, but only a magic-user or cleric can refill it. 20% chance the spells are clerical, and then 50% that they are chaotic.</p><p>A ring works only when worn, and only one ring on each hand. Rings can be used by any character. Rings not described here work like the spell or potion of the same name, without a time limit (Book II p.33).</p>",
+   "rolls": [
+    {
+     "label": "Spells",
+     "kind": "num",
+     "formula": "1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Ring of Many Wishes",
+  "type": "magic",
+  "img": "icons/svg/circle.svg",
+  "folder": "Rings",
+  "system": {
+   "category": "ring",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25, 33-34",
+   "description": "<p>Holds 4-24 wishes, as Ring of Three Wishes.</p><p>A ring works only when worn, and only one ring on each hand. Rings can be used by any character. Rings not described here work like the spell or potion of the same name, without a time limit (Book II p.33).</p>",
+   "rolls": [
+    {
+     "label": "Wishes",
+     "kind": "num",
+     "formula": "4d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Wand of Metal Detection",
+  "type": "magic",
+  "img": "icons/svg/lightning.svg",
+  "folder": "Wands and Staves",
+  "system": {
+   "category": "wand",
+   "usableBy": "Magic-users",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 100,
+   "weightSource": "Book I p.15 (wand or staff with case)",
+   "source": "Book II p.25, 34-35",
+   "description": "<p>Points toward a large body of metal (about 1,000 gold pieces' worth) within 2\", and tells roughly whether it is precious or common.</p><p>Wands project rays or missiles of 6th level (six dice) and have 100 charges; staves are of 8th level with 200 charges. Detection wands and the staves of healing, striking and the snake staff are not counted in charges or dice this way (Book II p.34). All wands are for magic-users only.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Wand of Enemy Detection",
+  "type": "magic",
+  "img": "icons/svg/lightning.svg",
+  "folder": "Wands and Staves",
+  "system": {
+   "category": "wand",
+   "usableBy": "Magic-users",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 100,
+   "weightSource": "Book I p.15 (wand or staff with case)",
+   "source": "Book II p.25, 34-35",
+   "description": "<p>Reveals hidden or invisible enemies within 6\", if they are aware of the user or his companions (it senses their thoughts).</p><p>Wands project rays or missiles of 6th level (six dice) and have 100 charges; staves are of 8th level with 200 charges. Detection wands and the staves of healing, striking and the snake staff are not counted in charges or dice this way (Book II p.34). All wands are for magic-users only.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Wand of Magic Detection",
+  "type": "magic",
+  "img": "icons/svg/lightning.svg",
+  "folder": "Wands and Staves",
+  "system": {
+   "category": "wand",
+   "usableBy": "Magic-users",
+   "charges": {
+    "value": 100,
+    "max": 100
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 100,
+   "weightSource": "Book I p.15 (wand or staff with case)",
+   "source": "Book II p.25, 34-35",
+   "description": "<p>Reveals any magic working within 2\"; concentrating on one quarter at a time gives some general details.</p><p>Wands project rays or missiles of 6th level (six dice) and have 100 charges; staves are of 8th level with 200 charges. Detection wands and the staves of healing, striking and the snake staff are not counted in charges or dice this way (Book II p.34). All wands are for magic-users only.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Wand of Secret Doors & Traps Detection",
+  "type": "magic",
+  "img": "icons/svg/lightning.svg",
+  "folder": "Wands and Staves",
+  "system": {
+   "category": "wand",
+   "usableBy": "Magic-users",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 100,
+   "weightSource": "Book I p.15 (wand or staff with case)",
+   "source": "Book II p.25, 34-35",
+   "description": "<p>Warns of either within 2\".</p><p>Wands project rays or missiles of 6th level (six dice) and have 100 charges; staves are of 8th level with 200 charges. Detection wands and the staves of healing, striking and the snake staff are not counted in charges or dice this way (Book II p.34). All wands are for magic-users only.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Wand of Illusion",
+  "type": "magic",
+  "img": "icons/svg/lightning.svg",
+  "folder": "Wands and Staves",
+  "system": {
+   "category": "wand",
+   "usableBy": "Magic-users",
+   "charges": {
+    "value": 100,
+    "max": 100
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 100,
+   "weightSource": "Book I p.15 (wand or staff with case)",
+   "source": "Book II p.25, 34-35",
+   "description": "<p>Creates an illusion like Phantasmal Forces, but the user may move while using it.</p><p>Wands project rays or missiles of 6th level (six dice) and have 100 charges; staves are of 8th level with 200 charges. Detection wands and the staves of healing, striking and the snake staff are not counted in charges or dice this way (Book II p.34). All wands are for magic-users only.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Wand of Fear",
+  "type": "magic",
+  "img": "icons/svg/lightning.svg",
+  "folder": "Wands and Staves",
+  "system": {
+   "category": "wand",
+   "usableBy": "Magic-users",
+   "charges": {
+    "value": 100,
+    "max": 100
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 100,
+   "weightSource": "Book I p.15 (wand or staff with case)",
+   "source": "Book II p.25, 34-35",
+   "description": "<p>Everyone in a cone 6\" long and 3\" wide at the far end must save against magic or panic and flee.</p><p>Wands project rays or missiles of 6th level (six dice) and have 100 charges; staves are of 8th level with 200 charges. Detection wands and the staves of healing, striking and the snake staff are not counted in charges or dice this way (Book II p.34). All wands are for magic-users only.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Wand of Cold",
+  "type": "magic",
+  "img": "icons/svg/lightning.svg",
+  "folder": "Wands and Staves",
+  "system": {
+   "category": "wand",
+   "usableBy": "Magic-users",
+   "charges": {
+    "value": 100,
+    "max": 100
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 100,
+   "weightSource": "Book I p.15 (wand or staff with case)",
+   "source": "Book II p.25, 34-35",
+   "description": "<p>An icy blast in a cone like the Wand of Fear's. Six dice; half on a saving throw.</p><p>Wands project rays or missiles of 6th level (six dice) and have 100 charges; staves are of 8th level with 200 charges. Detection wands and the staves of healing, striking and the snake staff are not counted in charges or dice this way (Book II p.34). All wands are for magic-users only.</p>",
+   "rolls": [
+    {
+     "label": "Damage",
+     "kind": "dmg",
+     "formula": "6d6",
+     "save": "half",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Wand of Paralyzation",
+  "type": "magic",
+  "img": "icons/svg/lightning.svg",
+  "folder": "Wands and Staves",
+  "system": {
+   "category": "wand",
+   "usableBy": "Magic-users",
+   "charges": {
+    "value": 100,
+    "max": 100
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 100,
+   "weightSource": "Book I p.15 (wand or staff with case)",
+   "source": "Book II p.25, 34-35",
+   "description": "<p>A paralyzing ray in a cone like the Wand of Fear's. Book II says those who save take half.</p><p>Wands project rays or missiles of 6th level (six dice) and have 100 charges; staves are of 8th level with 200 charges. Detection wands and the staves of healing, striking and the snake staff are not counted in charges or dice this way (Book II p.34). All wands are for magic-users only.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Wand of Fire Balls",
+  "type": "magic",
+  "img": "icons/svg/lightning.svg",
+  "folder": "Wands and Staves",
+  "system": {
+   "category": "wand",
+   "usableBy": "Magic-users",
+   "charges": {
+    "value": 100,
+    "max": 100
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 100,
+   "weightSource": "Book I p.15 (wand or staff with case)",
+   "source": "Book II p.25, 34-35",
+   "description": "<p>Fire balls exactly like the spell, of six dice.</p><p>Wands project rays or missiles of 6th level (six dice) and have 100 charges; staves are of 8th level with 200 charges. Detection wands and the staves of healing, striking and the snake staff are not counted in charges or dice this way (Book II p.34). All wands are for magic-users only.</p>",
+   "rolls": [
+    {
+     "label": "Damage",
+     "kind": "dmg",
+     "formula": "6d6",
+     "save": "half",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Wand of Lightning Bolts",
+  "type": "magic",
+  "img": "icons/svg/lightning.svg",
+  "folder": "Wands and Staves",
+  "system": {
+   "category": "wand",
+   "usableBy": "Magic-users",
+   "charges": {
+    "value": 100,
+    "max": 100
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 100,
+   "weightSource": "Book I p.15 (wand or staff with case)",
+   "source": "Book II p.25, 34-35",
+   "description": "<p>Lightning bolts like the spell, of six dice.</p><p>Wands project rays or missiles of 6th level (six dice) and have 100 charges; staves are of 8th level with 200 charges. Detection wands and the staves of healing, striking and the snake staff are not counted in charges or dice this way (Book II p.34). All wands are for magic-users only.</p>",
+   "rolls": [
+    {
+     "label": "Damage",
+     "kind": "dmg",
+     "formula": "6d6",
+     "save": "half",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Wand of Polymorph",
+  "type": "magic",
+  "img": "icons/svg/lightning.svg",
+  "folder": "Wands and Staves",
+  "system": {
+   "category": "wand",
+   "usableBy": "Magic-users",
+   "charges": {
+    "value": 100,
+    "max": 100
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 100,
+   "weightSource": "Book I p.15 (wand or staff with case)",
+   "source": "Book II p.25, 34-35",
+   "description": "<p>Casts Polymorph Others or Polymorph Self exactly as the spells.</p><p>Wands project rays or missiles of 6th level (six dice) and have 100 charges; staves are of 8th level with 200 charges. Detection wands and the staves of healing, striking and the snake staff are not counted in charges or dice this way (Book II p.34). All wands are for magic-users only.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Wand of Negation",
+  "type": "magic",
+  "img": "icons/svg/lightning.svg",
+  "folder": "Wands and Staves",
+  "system": {
+   "category": "wand",
+   "usableBy": "Magic-users",
+   "charges": {
+    "value": 100,
+    "max": 100
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 100,
+   "weightSource": "Book I p.15 (wand or staff with case)",
+   "source": "Book II p.25, 34-35",
+   "description": "<p>Cancels the effects (not the blows) of one named wand or staff at a time. Against a staff it cancels only three-quarters (six dice of its eight).</p><p>Wands project rays or missiles of 6th level (six dice) and have 100 charges; staves are of 8th level with 200 charges. Detection wands and the staves of healing, striking and the snake staff are not counted in charges or dice this way (Book II p.34). All wands are for magic-users only.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Staff of Healing",
+  "type": "magic",
+  "img": "icons/svg/lightning.svg",
+  "folder": "Wands and Staves",
+  "system": {
+   "category": "staff",
+   "usableBy": "Clerics",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 300,
+   "weightSource": "Book I p.15 (wand or staff with case)",
+   "source": "Book II p.25, 34-35",
+   "description": "<p>A clerical staff that cures 2-7 points as Cure Light Wounds, on any number of persons in a day but each only once a day.</p><p>Wands project rays or missiles of 6th level (six dice) and have 100 charges; staves are of 8th level with 200 charges. Detection wands and the staves of healing, striking and the snake staff are not counted in charges or dice this way (Book II p.34). All wands are for magic-users only.</p>",
+   "rolls": [
+    {
+     "label": "Healing",
+     "kind": "heal",
+     "formula": "1d6+1",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Staff of Commanding",
+  "type": "magic",
+  "img": "icons/svg/lightning.svg",
+  "folder": "Wands and Staves",
+  "system": {
+   "category": "staff",
+   "usableBy": "Clerics and magic-users",
+   "charges": {
+    "value": 200,
+    "max": 200
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 300,
+   "weightSource": "Book I p.15 (wand or staff with case)",
+   "source": "Book II p.25, 34-35",
+   "description": "<p>Combines Animal, Plant and Human Control.</p><p>Wands project rays or missiles of 6th level (six dice) and have 100 charges; staves are of 8th level with 200 charges. Detection wands and the staves of healing, striking and the snake staff are not counted in charges or dice this way (Book II p.34). All wands are for magic-users only.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Snake Staff",
+  "type": "magic",
+  "img": "icons/svg/lightning.svg",
+  "folder": "Wands and Staves",
+  "system": {
+   "category": "staff",
+   "usableBy": "Clerics",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 300,
+   "weightSource": "Book I p.15 (wand or staff with case)",
+   "source": "Book II p.25, 34-35",
+   "description": "<p>A clerical staff: +1 to hit and +1 damage (2-7). On the cleric's order it coils around the opponent it hits, holding a man-sized foe helpless, or stopping a larger one from striking back, for 1-4 turns, then crawls back to the cleric.</p><p>Wands project rays or missiles of 6th level (six dice) and have 100 charges; staves are of 8th level with 200 charges. Detection wands and the staves of healing, striking and the snake staff are not counted in charges or dice this way (Book II p.34). All wands are for magic-users only.</p>",
+   "rolls": [
+    {
+     "label": "Damage",
+     "kind": "dmg",
+     "formula": "1d6+1",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Turns held",
+     "kind": "dur",
+     "formula": "1d4",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Staff of Striking",
+  "type": "magic",
+  "img": "icons/svg/lightning.svg",
+  "folder": "Wands and Staves",
+  "system": {
+   "category": "staff",
+   "usableBy": "Clerics and magic-users",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 300,
+   "weightSource": "Book I p.15 (wand or staff with case)",
+   "source": "Book II p.25, 34-35",
+   "description": "<p>Adds nothing to hit, but does two dice of damage when it hits.</p><p>Wands project rays or missiles of 6th level (six dice) and have 100 charges; staves are of 8th level with 200 charges. Detection wands and the staves of healing, striking and the snake staff are not counted in charges or dice this way (Book II p.34). All wands are for magic-users only.</p>",
+   "rolls": [
+    {
+     "label": "Damage",
+     "kind": "dmg",
+     "formula": "2d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Staff of Withering",
+  "type": "magic",
+  "img": "icons/svg/lightning.svg",
+  "folder": "Wands and Staves",
+  "system": {
+   "category": "staff",
+   "usableBy": "Clerics",
+   "charges": {
+    "value": 200,
+    "max": 200
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 300,
+   "weightSource": "Book I p.15 (wand or staff with case)",
+   "source": "Book II p.25, 34-35",
+   "description": "<p>Adds nothing to hit; a hit does one die of damage and takes ten years off the victim's life. A man struck four times is doddering, an animal dies of old age. No effect on undead, and little on very long-lived creatures.</p><p>Wands project rays or missiles of 6th level (six dice) and have 100 charges; staves are of 8th level with 200 charges. Detection wands and the staves of healing, striking and the snake staff are not counted in charges or dice this way (Book II p.34). All wands are for magic-users only.</p>",
+   "rolls": [
+    {
+     "label": "Damage",
+     "kind": "dmg",
+     "formula": "1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Staff of Power",
+  "type": "magic",
+  "img": "icons/svg/lightning.svg",
+  "folder": "Wands and Staves",
+  "system": {
+   "category": "staff",
+   "usableBy": "Magic-users",
+   "charges": {
+    "value": 200,
+    "max": 200
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 300,
+   "weightSource": "Book I p.15 (wand or staff with case)",
+   "source": "Book II p.25, 34-35",
+   "description": "<p>Has the powers of cold, fire balls and lightning bolts (8 dice), striking, continual light and telekinesis. The user may break it in a Final Strike, releasing 8 points per charge left as damage to everyone within 3\".</p><p>Wands project rays or missiles of 6th level (six dice) and have 100 charges; staves are of 8th level with 200 charges. Detection wands and the staves of healing, striking and the snake staff are not counted in charges or dice this way (Book II p.34). All wands are for magic-users only.</p>",
+   "rolls": [
+    {
+     "label": "Cold / fire ball / lightning",
+     "kind": "dmg",
+     "formula": "8d6",
+     "save": "half",
+     "note": ""
+    },
+    {
+     "label": "Striking",
+     "kind": "dmg",
+     "formula": "2d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Staff of Wizardry",
+  "type": "magic",
+  "img": "icons/svg/lightning.svg",
+  "folder": "Wands and Staves",
+  "system": {
+   "category": "staff",
+   "usableBy": "Magic-users",
+   "charges": {
+    "value": 200,
+    "max": 200
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 300,
+   "weightSource": "Book I p.15 (wand or staff with case)",
+   "source": "Book II p.25, 34-35",
+   "description": "<p>Everything a Staff of Power does, +1 to hit, and also paralyzation, invisibility, wall of fire, passwall, a whirlwind as a djinni's, webs, and elementals (a four-sided die for how many and which kind). Webs fill 1\" × 1\" × 2\" a turn; giants break through in two turns, lesser creatures take longer, a flaming sword cuts through in one. It has a Final Strike like the Staff of Power.</p><p>Wands project rays or missiles of 6th level (six dice) and have 100 charges; staves are of 8th level with 200 charges. Detection wands and the staves of healing, striking and the snake staff are not counted in charges or dice this way (Book II p.34). All wands are for magic-users only.</p>",
+   "rolls": [
+    {
+     "label": "Cold / fire ball / lightning",
+     "kind": "dmg",
+     "formula": "8d6",
+     "save": "half",
+     "note": ""
+    },
+    {
+     "label": "Striking",
+     "kind": "dmg",
+     "formula": "2d6",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Elementals (d4)",
+     "kind": "other",
+     "formula": "1d4",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Crystal Ball",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "Magic-users",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>Using a crystal ball is less likely to work over great distances, on a subject not exactly known, against spells that block it, through lead, and so on. Only three tries a day are possible without driving the magic-user mad, and long use means resting the next day. Spells cannot be cast through it (Clairaudience excepted), but a spell on the viewer, such as Infravision, works through it.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Crystal Ball with Clairaudience",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "Magic-users",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>Using a crystal ball is less likely to work over great distances, on a subject not exactly known, against spells that block it, through lead, and so on. Only three tries a day are possible without driving the magic-user mad, and long use means resting the next day. Spells cannot be cast through it (Clairaudience excepted), but a spell on the viewer, such as Infravision, works through it. This one also lets the viewer hear.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Crystal Ball with ESP",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "Magic-users",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>Using a crystal ball is less likely to work over great distances, on a subject not exactly known, against spells that block it, through lead, and so on. Only three tries a day are possible without driving the magic-user mad, and long use means resting the next day. Spells cannot be cast through it (Clairaudience excepted), but a spell on the viewer, such as Infravision, works through it. This one also lets the viewer read the subject's thoughts.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Medallion of ESP, 3\" range",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "All",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>ESP to 3\". Usable by every class, dwarves included, but it fails on a 6 on a six-sided die each time it is used.</p>",
+   "rolls": [
+    {
+     "label": "Works unless 6",
+     "kind": "other",
+     "formula": "1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Medallion of ESP, 9\" range",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "All",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>ESP to 9\". It fails on a 6 on a six-sided die each time it is used.</p>",
+   "rolls": [
+    {
+     "label": "Works unless 6",
+     "kind": "other",
+     "formula": "1d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Amulet vs. Crystal Balls and ESP",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "All",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>Always blocks crystal balls and ESP from finding the wearer's place, sight or thoughts.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Scarab of Protection from Evil High Priests",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "All",
+   "charges": {
+    "value": 12,
+    "max": 12
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>Absorbs the Finger of Death up to a dozen times, then crumbles.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Bag of Holding",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "All",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 300,
+   "weightSource": "Book II p.36 (300 loaded with up to 10,000 coins)",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>A sack-sized bag holding 10,000 coins' weight as if it were 300. Objects up to 10' long, 5' wide and 3' high fit, but then it weighs 600 whatever they weigh.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Censer Controlling Air Elementals",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>Calls up a 12 hit dice air elemental in one turn, no spell needed. Only its owner can use it. Bulky: a turn to set up or pack away on an expedition.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Stone Controlling Earth Elementals",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>Calls up a 12 hit dice earth elemental in one turn, no spell needed. Only its owner can use it. Bulky: a turn to set up or pack away on an expedition.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Brazier Commanding Fire Elementals",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>Calls up a 12 hit dice fire elemental in one turn, no spell needed. Only its owner can use it. Bulky: a turn to set up or pack away on an expedition.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Bowl Commanding Water Elementals",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>Calls up a 12 hit dice water elemental in one turn, no spell needed. Only its owner can use it. Bulky: a turn to set up or pack away on an expedition.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Efreet Bottle",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "All",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>The efreeti within serves only the one who found the bottle, for a thousand and one days.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Displacer Cloak",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "All",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 2,
+   "save": 2,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>Makes the wearer seem to stand up to 1\" from where he is: +2 to defense and saving throws (10% harder to hit, by weapon or wand).</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Elven Cloak and Boots",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "All",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>The cloak makes the wearer nearly invisible; the boots let him move in total silence.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Boots of Speed",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "All",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>The wearer travels at light horse speed for up to a full day, then must rest a day.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Boots of Levitation",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "All",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>As the Levitate spell, with no time limit.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Boots of Traveling and Leaping",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "All",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>The wearer never tires from walking (+1 hex a day outdoors) and can leap 1\" up or 3\" across.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Broom of Flying",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>Flies at dragon speed (24\" a turn) for an owner who knows its command word, and comes to him from up to 24\" when called. It carries two, at a quarter less speed.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Helm of Reading Magic and Languages",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "All",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>The wearer can read any language or magical writing. It is not armor: worn in combat, any hit has a 10% chance of striking and smashing it.</p>",
+   "rolls": [
+    {
+     "label": "Helm struck (1-10)",
+     "kind": "other",
+     "formula": "1d100",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Helm of Telepathy",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "All",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>The wearer reads the thoughts of any creature within 9\". If his intelligence is greater than a human or humanoid's, he may try to plant suggestions: +2 on monster reaction rolls; against characters, roll percentile dice with +10% for the wearer, and a character who does not beat it follows the suggestion (the referee must judge; no one kills himself). Not protective in melee.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Helm of Teleportation",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "Magic-users",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>A magic-user with a Teleport spell can teleport himself endlessly. Teleporting anyone or anything else uses the spell normally and the helm does nothing. Not protective in combat.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Helm of Chaos (Law)",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "All",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>Reverses the wearer's alignment (a neutral becomes chaotic or lawful). Only Dispel Magic removes it, and the wearer will do everything he can to keep it on.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Flying Carpet",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "All",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>Carries up to 3 at 18\" a turn, or one at 30\"; otherwise like a Broom of Flying.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Drums of Panic",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "All",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>Their beating makes men and fantastic creatures that fail a morale throw (a saving throw against magic) flee in rout, to 24\". Animals under 5 hit dice flee automatically, as do non-carnivores of more. They can be played on the move from a carriage or steed. No effect within 1\" of them.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Horn of Blasting",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "All",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>Strikes non-living things such as walls and gates like a double bombard. Creatures in its 10\" cone (2\" wide at the end) take two dice of damage and are deafened a turn if not killed.</p>",
+   "rolls": [
+    {
+     "label": "Damage",
+     "kind": "dmg",
+     "formula": "2d6",
+     "save": "",
+     "note": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Gauntlets of Ogre Power",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "All",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>The wearer strikes as an ogre (1d6+2) and has an ogre's strength in hands and arms, but not necessarily a better chance to hit.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Girdle of Giant Strength",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "All",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>Gives the strength of a hill giant, and its chance to hit if better than the wearer's own.</p>",
+   "rolls": []
+  }
+ },
+ {
+  "name": "Mirror of Life Trapping",
+  "type": "magic",
+  "img": "icons/svg/aura.svg",
+  "folder": "Miscellaneous Magic",
+  "system": {
+   "category": "misc",
+   "usableBy": "Magic-users",
+   "charges": {
+    "value": 0,
+    "max": 0
+   },
+   "defense": 0,
+   "save": 0,
+   "equipped": false,
+   "identified": true,
+   "quantity": 1,
+   "weight": 0,
+   "weightSource": "",
+   "source": "Book II p.25-26, 36-38",
+   "description": "<p>About buckler-size. Traps the life force (and body) of any human, elf, dwarf or gnome who looks into it, undead included, up to 20 lives, each in a separate space; they can be talked with inside. Its owner releases them by calling them out, or breaking it frees all. Displayed openly, an unsuspecting creature has a 90% chance to look into it; someone who knows of it, 10%. Range about 1\". The magic-user can do nothing else while working it, but it can be hung to work untended.</p>",
+   "rolls": []
+  }
+ }
+]

@@ -1,0 +1,1927 @@
+[
+ {
+  "name": "Detect Magic",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 1,
+   "range": "Limited",
+   "duration": "Short",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.23",
+   "description": "<p>Reveals whether a person, place or thing has been enchanted: for example whether an item is magical, or a door has been held or wizard locked. The book gives the range and duration only as limited and short.</p>"
+  }
+ },
+ {
+  "name": "Hold Portal",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 1,
+   "range": "—",
+   "duration": "2d6 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "2d6",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.23",
+   "description": "<p>Holds a door, gate or the like shut, like a locking spell but not permanent. Dispel Magic ends it at once, a strongly anti-magical creature shatters it, and Knock opens it.</p>"
+  }
+ },
+ {
+  "name": "Read Magic",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 1,
+   "range": "—",
+   "duration": "One or two readings",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.23",
+   "description": "<p>Lets the caster read the incantations on an item or scroll. Without it, magical writing is unintelligible even to a magic-user.</p>"
+  }
+ },
+ {
+  "name": "Read Languages",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 1,
+   "range": "—",
+   "duration": "One or two readings",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.23",
+   "description": "<p>Lets the caster read directions and other writing, treasure maps above all. Otherwise like Read Magic.</p>"
+  }
+ },
+ {
+  "name": "Protection from Evil",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 1,
+   "range": "Caster",
+   "duration": "6 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.23",
+   "description": "<p>A magic circle around the caster keeps out attacks by enchanted monsters. It also acts as armor against evil attacks: +1 to all saving throws, and evil opponents take −1 from their hit dice (attack dice). The armor part does not add to magic armor or rings, though the circle still keeps enchanted monsters out.</p>"
+  }
+ },
+ {
+  "name": "Light",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 1,
+   "range": "—",
+   "duration": "6 turns + 1 per level",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+@L",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.23",
+   "description": "<p>Casts light in a circle 3\" across, less than full daylight. It lasts 6 turns plus one turn per level of the caster: a 7th-level magic-user's light lasts 13 turns.</p>"
+  }
+ },
+ {
+  "name": "Charm Person",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 1,
+   "range": "12\"",
+   "duration": "Until dispelled",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.23",
+   "description": "<p>Affects two-legged, generally mammalian figures about man-size or smaller, including sprites, pixies, nixies, kobolds, goblins, orcs, hobgoblins and gnolls, but no undead. If it succeeds the target is completely under the caster's influence until the charm is dispelled (Dispel Magic).</p>"
+  }
+ },
+ {
+  "name": "Sleep",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 1,
+   "range": "24\"",
+   "duration": "—",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Up to 1+1 hit dice",
+     "kind": "num",
+     "formula": "2d8",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Up to 2+1 hit dice",
+     "kind": "num",
+     "formula": "2d6",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Third level",
+     "kind": "num",
+     "formula": "1d6",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.23",
+   "description": "<p>Puts to sleep 2-16 creatures of up to 1+1 hit dice, or 2-12 of up to 2+1, or 1-6 of third level, or a single creature of up to 4+1 hit dice. The number rolled is always affected; if more could be affected than were rolled, pick the sleepers at random.</p>"
+  }
+ },
+ {
+  "name": "Detect Invisible",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 2,
+   "range": "1\" per level",
+   "duration": "6 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.23",
+   "description": "<p>Finds treasure hidden by an Invisibility spell and locates invisible creatures. Range is 1\" per level of the caster (a Wizard, 11th level, has 11\").</p>"
+  }
+ },
+ {
+  "name": "Levitate",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 2,
+   "range": "2\" per level",
+   "duration": "6 turns + 1 per level",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+@L",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.23",
+   "description": "<p>Lifts the caster straight up or down at 6\" a turn, up to 2\" per level. The caster can move sideways only by pulling along, for example on a ceiling with the hands.</p>"
+  }
+ },
+ {
+  "name": "Phantasmal Forces",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 2,
+   "range": "24\"",
+   "duration": "While concentrating",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.24",
+   "description": "<p>Creates a vivid illusion of nearly anything the caster can picture. It lasts as long as the caster concentrates, unless a living creature touches it. Damage done to viewers who believe the illusion is real is real.</p>"
+  }
+ },
+ {
+  "name": "Locate Object",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 2,
+   "range": "6\" + 1\" per level",
+   "duration": "—",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.24",
+   "description": "<p>Gives the direction, but not the distance, to an object within range. The caster must know exactly what is sought: its nature, size and coloring. Well-known things, such as a stair leading up, can be found. Range is 6\" plus 1\" per level (a Necromancer, 10th level, has 16\").</p>"
+  }
+ },
+ {
+  "name": "Invisibility",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 2,
+   "range": "24\"",
+   "duration": "Until broken",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.24",
+   "description": "<p>Makes the one person or thing it is cast on invisible until the caster ends it or something outside breaks it. A character cannot stay invisible and attack.</p>"
+  }
+ },
+ {
+  "name": "Wizard Lock",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 2,
+   "range": "—",
+   "duration": "Permanent",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.24",
+   "description": "<p>Like Hold Portal, but it lasts indefinitely. Knock opens it without breaking the spell, and a magic-user three or more levels above the one who cast it can pass through freely.</p>"
+  }
+ },
+ {
+  "name": "Detect Evil",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 2,
+   "range": "6\"",
+   "duration": "2 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.24",
+   "description": "<p>Detects evil thought or intent in a creature, or an evilly enchanted object. Poison, for example, is neither good nor evil.</p>"
+  }
+ },
+ {
+  "name": "ESP",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 2,
+   "range": "6\"",
+   "duration": "12 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.24",
+   "description": "<p>Detects the thoughts, if any, of whatever lurks behind doors or in darkness. It passes through up to about 2' of rock, but a thin coat of lead stops it.</p>"
+  }
+ },
+ {
+  "name": "Continual Light",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 2,
+   "range": "12\"",
+   "duration": "Until dispelled",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.25",
+   "description": "<p>Creates light wherever the caster wishes, in a circle 24\" across, less than full daylight. It lasts until dispelled.</p>"
+  }
+ },
+ {
+  "name": "Knock",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 2,
+   "range": "6\"",
+   "duration": "—",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.25",
+   "description": "<p>Opens secret doors, held portals, magically locked doors, and barred or otherwise secured gates.</p>"
+  }
+ },
+ {
+  "name": "Fly",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 3,
+   "range": "—",
+   "duration": "Level + 1d6 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "@L+1d6",
+     "save": "",
+     "note": "Roll secretly"
+    }
+   ],
+   "source": "Book I p.25",
+   "description": "<p>The caster can fly at up to 12\" a turn for a number of turns equal to his level plus a six-sided die rolled secretly by the referee.</p>"
+  }
+ },
+ {
+  "name": "Hold Person",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 3,
+   "range": "12\"",
+   "duration": "6 turns + 1 per level",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Persons affected",
+     "kind": "num",
+     "formula": "1d4",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+@L",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.25",
+   "description": "<p>Like Charm Person, but stronger and of limited duration. It affects 1-4 persons; cast at a single person, it lowers that target's saving throw against magic by 2.</p>"
+  }
+ },
+ {
+  "name": "Dispel Magic",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 3,
+   "range": "12\"",
+   "duration": "1 turn",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Percentile",
+     "kind": "other",
+     "formula": "1d100",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.25",
+   "description": "<p>Dispels most enchantments (referee's option), but not those on magical items and the like. The chance of success is the dispeller's level divided by the original caster's: a 5th-level magic-user dispelling a 10th-level magic-user's spell has a 50% chance.</p>"
+  }
+ },
+ {
+  "name": "Clairvoyance",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 3,
+   "range": "As ESP",
+   "duration": "As ESP",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.25",
+   "description": "<p>As ESP, but the caster sees the scene rather than picking up thoughts.</p>"
+  }
+ },
+ {
+  "name": "Clairaudience",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 3,
+   "range": "As ESP",
+   "duration": "As ESP",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.25",
+   "description": "<p>As Clairvoyance, but the caster hears rather than sees. One of the few spells that can be cast through a crystal ball.</p>"
+  }
+ },
+ {
+  "name": "Fire Ball",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 3,
+   "range": "24\"",
+   "duration": "1 turn",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Damage",
+     "kind": "dmg",
+     "formula": "@Ld6",
+     "save": "half",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.25",
+   "description": "<p>A missile springs from the caster's finger and bursts with a 2\" radius. In a confined space the fire takes the shape of the space. It does one die of damage per level of the caster (a 6th-level magic-user's does 6 dice). Fire balls from scrolls and wands are 6 dice; from staves, 8 dice. A saving throw halves the damage.</p>"
+  }
+ },
+ {
+  "name": "Lightning Bolt",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 3,
+   "range": "24\"",
+   "duration": "1 turn",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Damage",
+     "kind": "dmg",
+     "formula": "@Ld6",
+     "save": "half",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.25",
+   "description": "<p>A bolt 6\" long and up to 3/4\" wide. If the space is too short it doubles back to reach its full length, possibly striking the caster. The head of the bolt may never pass beyond 24\". Otherwise like Fire Ball: one die per level of the caster, halved by a saving throw.</p>"
+  }
+ },
+ {
+  "name": "Protection from Evil, 10' Radius",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 3,
+   "range": "Caster",
+   "duration": "12 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.25",
+   "description": "<p>Protection from Evil extended to a circle around the caster, lasting 12 turns rather than 6.</p>"
+  }
+ },
+ {
+  "name": "Invisibility, 10' Radius",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 3,
+   "range": "24\"",
+   "duration": "Until broken",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.25",
+   "description": "<p>Invisibility extended to everyone near the subject; otherwise as Invisibility.</p>"
+  }
+ },
+ {
+  "name": "Infravision",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 3,
+   "range": "—",
+   "duration": "1 day",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.25",
+   "description": "<p>Lets the recipient see infrared light, and so see in total darkness, out to 40-60 feet.</p>"
+  }
+ },
+ {
+  "name": "Slow Spell",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 3,
+   "range": "24\"",
+   "duration": "3 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.26",
+   "description": "<p>Affects up to 24 creatures in an area up to 6\" × 12\". Haste counters it.</p>"
+  }
+ },
+ {
+  "name": "Haste Spell",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 3,
+   "range": "24\"",
+   "duration": "3 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.26",
+   "description": "<p>The opposite of Slow Spell in effect, otherwise like it: up to 24 creatures in an area up to 6\" × 12\". Each counters the other.</p>"
+  }
+ },
+ {
+  "name": "Protection from Normal Missiles",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 3,
+   "range": "3\"",
+   "duration": "12 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.26",
+   "description": "<p>The recipient cannot be harmed by normal missiles: those fired by normal (not above-normal) men and weapons.</p>"
+  }
+ },
+ {
+  "name": "Water Breathing",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 3,
+   "range": "3\"",
+   "duration": "12 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.26",
+   "description": "<p>The recipient breathes under water without harm or difficulty.</p>"
+  }
+ },
+ {
+  "name": "Polymorph Self",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 4,
+   "range": "Caster",
+   "duration": "6 turns + 1 per level",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+@L",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.26",
+   "description": "<p>The caster takes any shape he wishes, but not the combat abilities of the thing imitated: turned into a dragon he could fly, but not fight or breathe as one.</p>"
+  }
+ },
+ {
+  "name": "Polymorph Others",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 4,
+   "range": "6\"",
+   "duration": "Until dispelled",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.26",
+   "description": "<p>Changes another creature, lasting until dispelled. The subject gains all the characteristics of the new form (not necessarily its mind): a creature turned into a dragon has a dragon's abilities, and a troll turned into a snail would resist being stepped on.</p>"
+  }
+ },
+ {
+  "name": "Remove Curse",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 4,
+   "range": "Adjacent",
+   "duration": "—",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.26",
+   "description": "<p>Removes any one curse or evil sending. Cast on a cursed sword it leaves an ordinary sword, not an enchanted one.</p>"
+  }
+ },
+ {
+  "name": "Wall of Fire",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 4,
+   "range": "6\"",
+   "duration": "While concentrating",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Undead breaking through",
+     "kind": "dmg",
+     "formula": "2d6",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Others breaking through",
+     "kind": "dmg",
+     "formula": "1d6",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.26",
+   "description": "<p>An opaque wall of fire, either a plane up to 6\" wide and 2\" high or a circle 3\" across and 2\" high, lasting while the caster concentrates. Creatures under four hit dice cannot pass it. Breaking through costs undead 2d6 damage and other creatures 1d6.</p>"
+  }
+ },
+ {
+  "name": "Wall of Ice",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 4,
+   "range": "12\"",
+   "duration": "—",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Breaking through",
+     "kind": "dmg",
+     "formula": "1d6",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Fire-users breaking through",
+     "kind": "dmg",
+     "formula": "2d6",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.26",
+   "description": "<p>A wall of ice six inches thick, shaped like a Wall of Fire. It negates fire-using creatures and fire spells. Creatures of four or more hit dice can break through, taking 1d6 damage, or 2d6 if they use fire.</p>"
+  }
+ },
+ {
+  "name": "Confusion",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 4,
+   "range": "12\"",
+   "duration": "12 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Creatures affected",
+     "kind": "num",
+     "formula": "2d6+max(0,@L-8)",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Delay (d12 − level)",
+     "kind": "other",
+     "formula": "1d12-@L",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Each turn: 2-5 attack party, 6-8 nothing, 9-12 each other",
+     "kind": "other",
+     "formula": "2d6",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.26",
+   "description": "<p>Affects as many creatures as 2d6, plus one per caster level above 8th. Creatures of two hit dice or fewer are affected at once. For those above two hit dice, roll a d12 and subtract the caster's level: a positive result is the delay in turns before it takes effect, zero or less means immediately. Creatures of four or more hit dice save against magic each turn; on a turn they save they are not confused. Each turn roll 2d6 for confused creatures: 2-5 attack the caster's party, 6-8 stand doing nothing, 9-12 attack each other.</p>"
+  }
+ },
+ {
+  "name": "Charm Monster",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 4,
+   "range": "12\"",
+   "duration": "Until dispelled",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Creatures of 3 HD or less",
+     "kind": "num",
+     "formula": "3d6",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.27",
+   "description": "<p>Charm Person usable on any creature. Against animals or creatures of three or fewer hit dice, 3d6 of them are affected.</p>"
+  }
+ },
+ {
+  "name": "Growth of Plants",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 4,
+   "range": "12\"",
+   "duration": "Until dispelled",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.27",
+   "description": "<p>Normal brush or woods become thickly overgrown with creepers, vines, thorns and briars, so the area is virtually impassable. Up to 30 square inches, shaped as the caster chooses. Lasts until Dispel Magic negates it.</p>"
+  }
+ },
+ {
+  "name": "Dimension Door",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 4,
+   "range": "1\"",
+   "duration": "Instant",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.27",
+   "description": "<p>A limited teleport: the subject is moved instantly up to 36\" in any direction, up or down included, arriving exactly where the caster says.</p>"
+  }
+ },
+ {
+  "name": "Wizard Eye",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 4,
+   "range": "24\"",
+   "duration": "6 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.27",
+   "description": "<p>Sends an invisible eye up to 24\" away, moving 12\" a turn, through which the caster watches without moving.</p>"
+  }
+ },
+ {
+  "name": "Massmorph",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 4,
+   "range": "24\"",
+   "duration": "Until ended",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.27",
+   "description": "<p>Makes up to 100 men or creatures of about man-size look like woods or an orchard. Others can move through them without noticing anything but trees, and this does not break the spell. A command from the caster or Dispel Magic ends it.</p>"
+  }
+ },
+ {
+  "name": "Hallucinatory Terrain",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 4,
+   "range": "24\"",
+   "duration": "Until contacted",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.27",
+   "description": "<p>Hides or creates terrain features over a large area: a swamp, hill, ridge, woods or the like. The illusion breaks when an opponent touches the area.</p>"
+  }
+ },
+ {
+  "name": "Teleport",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 5,
+   "range": "—",
+   "duration": "Instant",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Percentile",
+     "kind": "other",
+     "formula": "1d100",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Fall, general knowledge (feet)",
+     "kind": "other",
+     "formula": "1d10*10",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Fall, careful study (feet)",
+     "kind": "other",
+     "formula": "1d4*10",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.28",
+   "description": "<p>Instant travel from place to place, any distance, if the caster knows the arrival area. With no certain knowledge of it there is a 75% chance of death (a percentile roll under 75). If the caster knows the general lay of the place but has not studied it: 01-10 arrives low (death if inside solid matter), 91-00 arrives high and falls 10-100 feet. After careful study: 1% chance low and 4% chance high (falling 10-40 feet).</p>"
+  }
+ },
+ {
+  "name": "Hold Monster",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 5,
+   "range": "12\"",
+   "duration": "6 turns + 1 per level",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Monsters affected",
+     "kind": "num",
+     "formula": "1d4",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "6+@L",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.28",
+   "description": "<p>As Hold Person, but it works on monsters.</p>"
+  }
+ },
+ {
+  "name": "Conjure Elemental",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 5,
+   "range": "24\"",
+   "duration": "Until dispelled",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.28",
+   "description": "<p>Conjures an air, water, fire or earth elemental of 16 hit dice; only one of each kind per day. It stays until dispelled, but the caster must concentrate on controlling it or it turns on him.</p>"
+  }
+ },
+ {
+  "name": "Telekinesis",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 5,
+   "range": "12\"",
+   "duration": "6 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.28",
+   "description": "<p>Moves objects by force of mind, up to 200 coins' weight per level of the caster (a Necromancer, 10th level, moves 2,000).</p>"
+  }
+ },
+ {
+  "name": "Transmute Rock to Mud",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 5,
+   "range": "12\"",
+   "duration": "3d6 days",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Days to dry",
+     "kind": "dur",
+     "formula": "3d6",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.28",
+   "description": "<p>Over one turn, turns earth, sand or rock in an area up to 30 square inches to mud. Creatures entering it are mired: heavy ones may sink, others lose 90% of their movement, unless they fly or levitate. Only the reverse spell or evaporation (3d6 days) ends it.</p>"
+  }
+ },
+ {
+  "name": "Wall of Stone",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 5,
+   "range": "6\"",
+   "duration": "Until dispelled",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.28",
+   "description": "<p>A stone wall two feet thick, up to 10 square inches in length times height. It lasts until dispelled, or broken or battered down like any stone wall.</p>"
+  }
+ },
+ {
+  "name": "Wall of Iron",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 5,
+   "range": "6\"",
+   "duration": "12 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.28",
+   "description": "<p>Like Wall of Stone, but three inches thick and up to 5 square inches in area.</p>"
+  }
+ },
+ {
+  "name": "Animate Dead",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 5,
+   "range": "—",
+   "duration": "Until dispelled",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Dead animated",
+     "kind": "num",
+     "formula": "(max(1,@L-8))d6",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.28",
+   "description": "<p>Animates skeletons or zombies; it does not bring anything back to life. One die of dead per level of the caster above 8th (a Sorcerer, 9th level, animates 1-6). The bodies or bones must be at hand. Lasts until dispelled or the animated dead are destroyed.</p>"
+  }
+ },
+ {
+  "name": "Magic Jar",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 5,
+   "range": "12\"",
+   "duration": "—",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.28",
+   "description": "<p>The caster puts his life force into an object (even a rock) within 3\" of his body, then tries to possess any creature within 12\" of the jar; the creature resists with a saving throw against magic. If the possessed body is destroyed the spirit returns to the jar, from which it may try again or go back to its own body. It may return to the jar at any time. If the caster's own body is destroyed his life force must stay in a possessed body or the jar; if the jar is destroyed, he is annihilated.</p>"
+  }
+ },
+ {
+  "name": "Contact Higher Plane",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 5,
+   "range": "—",
+   "duration": "—",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Percentile",
+     "kind": "other",
+     "formula": "1d100",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.29",
+   "description": "<p>Puts the caster in touch with higher planes for yes-or-no answers (the referee answers). Plane: questions, chance the answer is known, chance it is true, chance of insanity — 3rd: 3, 25%, 30%, nil; 4th: 4, 30%, 40%, 10%; 5th: 5, 35%, 50%, 20%; 6th: 6, 40%, 60%, 30%; 7th: 7, 50%, 70%, 40%; 8th: 8, 60%, 75%, 50%; 9th: 9, 70%, 80%, 60%; 10th: 10, 80%, 85%, 70%; 11th: 11, 90%, 90%, 80%; 12th: 12, 95%, 100%, 90%.</p><p>Insanity lasts as many weeks as the number of the plane. Magic-users above 11th level gain 5% per level on the insanity chance. Usable once a game week (referee's option).</p>"
+  }
+ },
+ {
+  "name": "Passwall",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 5,
+   "range": "3\"",
+   "duration": "3 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.30",
+   "description": "<p>Opens a man-sized hole up to 10' deep in a solid rock wall.</p>"
+  }
+ },
+ {
+  "name": "Cloudkill",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 5,
+   "range": "—",
+   "duration": "6 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.30",
+   "description": "<p>A moving cloud of poison vapor, 3\" across, deadly to all creatures under five hit dice. It moves 6\" a turn with the wind, or straight away from the caster if there is none, and sinks to the lowest level since it is heavier than air. Unusually strong winds or trees disperse it.</p>"
+  }
+ },
+ {
+  "name": "Feeblemind",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 5,
+   "range": "24\"",
+   "duration": "Until dispelled",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.30",
+   "description": "<p>Works only on magic-users. The target becomes feeble-minded until Dispel Magic counters it. The target's saving throw against magic is 4 worse than usual (12 becomes 16).</p>"
+  }
+ },
+ {
+  "name": "Growth of Animals",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 5,
+   "range": "12\"",
+   "duration": "12 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Animals",
+     "kind": "num",
+     "formula": "1d6",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.30",
+   "description": "<p>Makes 1-6 normal-sized animals (not only mammals) grow to giant size, with attacks to match.</p>"
+  }
+ },
+ {
+  "name": "Stone to Flesh",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 6,
+   "range": "12\"",
+   "duration": "Permanent",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.30",
+   "description": "<p>Turns stone to flesh, which restores characters turned to stone. It can be reversed to turn flesh to stone. Permanent unless the reverse spell is used.</p>"
+  }
+ },
+ {
+  "name": "Reincarnation",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 6,
+   "range": "—",
+   "duration": "—",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Level (if a man, elf or dwarf)",
+     "kind": "other",
+     "formula": "1d6",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.30",
+   "description": "<p>Brings a dead character back to life in another form, rolled at random from the alignment table for his former alignment; he must play as that creature. If he returns as a man, determine the class and roll a six-sided die for the level; level is rolled the same way for an elf or dwarf.</p>"
+  }
+ },
+ {
+  "name": "Invisible Stalker",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 6,
+   "range": "—",
+   "duration": "Until the mission is done",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.30",
+   "description": "<p>Conjures an extra-dimensional monster controlled by a word from the caster. It keeps to its mission until done, whatever the time or distance, and cannot be dispelled once conjured except by attack. See the monster entry.</p>"
+  }
+ },
+ {
+  "name": "Lower Water",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 6,
+   "range": "24\"",
+   "duration": "10 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.30",
+   "description": "<p>Lowers a river or similar body of water to half its depth for ten turns.</p>"
+  }
+ },
+ {
+  "name": "Part Water",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 6,
+   "range": "12\"",
+   "duration": "6 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.30",
+   "description": "<p>Parts water up to 10' deep for up to six turns.</p>"
+  }
+ },
+ {
+  "name": "Projected Image",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 6,
+   "range": "24\"",
+   "duration": "6 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.30",
+   "description": "<p>Projects an image of the caster up to 24\" away; spells cast afterwards appear to come from the image.</p>"
+  }
+ },
+ {
+  "name": "Anti-Magic Shell",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 6,
+   "range": "Caster",
+   "duration": "12 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.31",
+   "description": "<p>A field around the caster makes him impervious to all spells, and also stops him sending spells out through it.</p>"
+  }
+ },
+ {
+  "name": "Death Spell",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 6,
+   "range": "24\"",
+   "duration": "—",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Creatures killed",
+     "kind": "num",
+     "formula": "2d8",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.31",
+   "description": "<p>Kills 2-16 creatures of fewer than seven hit dice within a 6\" × 6\" area.</p>"
+  }
+ },
+ {
+  "name": "Geas",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 6,
+   "range": "3\"",
+   "duration": "Until the task is done",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.31",
+   "description": "<p>Forces the target to perform a task set by the caster. Straying from it brings weakness; ignoring it entirely brings death. The referee must judge the casting and the performance with care.</p>"
+  }
+ },
+ {
+  "name": "Disintegrate",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 6,
+   "range": "6\"",
+   "duration": "—",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.31",
+   "description": "<p>Disintegrates any non-magical material: a tree, a section of wall, or a dragon that fails its saving throw against magic.</p>"
+  }
+ },
+ {
+  "name": "Move Earth",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 6,
+   "range": "24\"",
+   "duration": "6 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.31",
+   "description": "<p>Above ground, moves hills, ridges and similar features at 6\" a turn. Takes one turn to begin.</p>"
+  }
+ },
+ {
+  "name": "Control Weather",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "magicuser",
+   "level": 6,
+   "range": "—",
+   "duration": "—",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.31",
+   "description": "<p>The caster can do one of these: rain, stop rain, cold wave, heat wave, tornado, stop tornado, deep clouds, or clear sky.</p>"
+  }
+ },
+ {
+  "name": "Cure Light Wounds",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 1,
+   "range": "Touch",
+   "duration": "1 turn",
+   "reversible": true,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Healing",
+     "kind": "heal",
+     "formula": "1d6+1",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.31",
+   "description": "<p>Over one full turn, heals one die plus one (2-7) points of damage on a wounded character, elves and dwarves included. Reversed by evil clerics.</p>"
+  }
+ },
+ {
+  "name": "Purify Food & Water",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 1,
+   "range": "—",
+   "duration": "—",
+   "reversible": true,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.31",
+   "description": "<p>Makes spoiled or poisoned food and water usable: about enough for a dozen people. Reversed by evil clerics.</p>"
+  }
+ },
+ {
+  "name": "Detect Magic",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 1,
+   "range": "Limited",
+   "duration": "Short",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.31",
+   "description": "<p>As the magic-user spell: reveals whether a person, place or thing is enchanted.</p>"
+  }
+ },
+ {
+  "name": "Detect Evil",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 1,
+   "range": "12\"",
+   "duration": "6 turns",
+   "reversible": true,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.31",
+   "description": "<p>As the magic-user spell, but lasting 6 turns with a range of 12\". Reversed by evil clerics.</p>"
+  }
+ },
+ {
+  "name": "Protection from Evil",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 1,
+   "range": "Caster",
+   "duration": "12 turns",
+   "reversible": true,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.31",
+   "description": "<p>As the magic-user spell, but lasting 12 turns: a circle keeping out enchanted monsters, +1 to saving throws and −1 to evil opponents' attack dice. Reversed by evil clerics.</p>"
+  }
+ },
+ {
+  "name": "Light",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 1,
+   "range": "—",
+   "duration": "12 turns + 1 per level",
+   "reversible": true,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Duration (turns)",
+     "kind": "dur",
+     "formula": "12+@L",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.31",
+   "description": "<p>As the magic-user spell, but with a base duration of 12 turns. Reversed by evil clerics.</p>"
+  }
+ },
+ {
+  "name": "Find Traps",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 2,
+   "range": "3\" radius",
+   "duration": "2 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.31",
+   "description": "<p>Locates any mechanical or magical traps within 3\" of the cleric.</p>"
+  }
+ },
+ {
+  "name": "Hold Person",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 2,
+   "range": "18\"",
+   "duration": "9 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Persons affected",
+     "kind": "num",
+     "formula": "1d4",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.32",
+   "description": "<p>As the magic-user spell (1-4 persons, or one at −2 to save), but lasting 9 turns with a range of 18\".</p>"
+  }
+ },
+ {
+  "name": "Bless",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 2,
+   "range": "—",
+   "duration": "6 turns",
+   "reversible": true,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.32",
+   "description": "<p>Given in a turn the recipients are not in combat. Raises morale by +1 and adds +1 to attack dice. Reversed by evil clerics.</p>"
+  }
+ },
+ {
+  "name": "Speak with Animals",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 2,
+   "range": "3\"",
+   "duration": "6 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.32",
+   "description": "<p>The cleric can talk with any animal and understand its replies. The animals may perform services, and they will never attack the cleric's party.</p>"
+  }
+ },
+ {
+  "name": "Remove Curse",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 3,
+   "range": "Adjacent",
+   "duration": "—",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.32",
+   "description": "<p>As the magic-user spell: removes one curse or evil sending.</p>"
+  }
+ },
+ {
+  "name": "Cure Disease",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 3,
+   "range": "Touch",
+   "duration": "—",
+   "reversible": true,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.32",
+   "description": "<p>Cures any disease. It is the only way to rid a character of a disease from a curse, for example. Reversed by evil clerics.</p>"
+  }
+ },
+ {
+  "name": "Locate Object",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 3,
+   "range": "9\" + 1\" per level",
+   "duration": "—",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.32",
+   "description": "<p>As the magic-user spell, but with a base range of 9\".</p>"
+  }
+ },
+ {
+  "name": "Continual Light",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 3,
+   "range": "12\"",
+   "duration": "Until dispelled",
+   "reversible": true,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.32",
+   "description": "<p>As the magic-user spell, except that the light is equal to full daylight. Reversed by evil clerics.</p>"
+  }
+ },
+ {
+  "name": "Neutralize Poison",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 4,
+   "range": "Touch",
+   "duration": "1 turn",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.33",
+   "description": "<p>Counters the harmful effects of poison on one object or creature. It does not help a character already killed by poison.</p>"
+  }
+ },
+ {
+  "name": "Cure Serious Wounds",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 4,
+   "range": "Touch",
+   "duration": "1 turn",
+   "reversible": true,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Healing",
+     "kind": "heal",
+     "formula": "2d6+2",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.33",
+   "description": "<p>Like Cure Light Wounds, doubled: two dice, with one pip added to each, so 4-14 points are healed. Reversed by evil clerics.</p>"
+  }
+ },
+ {
+  "name": "Protection from Evil, 10' Radius",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 4,
+   "range": "Caster",
+   "duration": "12 turns",
+   "reversible": true,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.33",
+   "description": "<p>As the magic-user spell. Reversed by evil clerics.</p>"
+  }
+ },
+ {
+  "name": "Turn Sticks to Snakes",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 4,
+   "range": "12\"",
+   "duration": "6 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [
+    {
+     "label": "Snakes",
+     "kind": "num",
+     "formula": "2d8",
+     "save": "",
+     "note": ""
+    },
+    {
+     "label": "Poisonous? (1-50 yes)",
+     "kind": "other",
+     "formula": "1d100",
+     "save": "",
+     "note": ""
+    }
+   ],
+   "source": "Book I p.33",
+   "description": "<p>Turns nearby sticks into 2-16 snakes that do as the cleric orders. Each has a 50% chance of being poisonous.</p>"
+  }
+ },
+ {
+  "name": "Speak with Plants",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 4,
+   "range": "3\"",
+   "duration": "6 turns",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.33",
+   "description": "<p>The cleric can talk with all plants and understand their replies, and they obey his commands (parting to let him pass and so on). It does not give the power to command trees as treants do.</p>"
+  }
+ },
+ {
+  "name": "Create Water",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 4,
+   "range": "—",
+   "duration": "—",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.33",
+   "description": "<p>Creates enough drinking water for a dozen men and horses for a day. The amount doubles for every level the cleric has above 8th.</p>"
+  }
+ },
+ {
+  "name": "Dispel Evil",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 5,
+   "range": "3\" radius",
+   "duration": "1 turn",
+   "reversible": true,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.33",
+   "description": "<p>Like Dispel Magic: dispels any evil sending or spell within 3\" of the cleric, at once. Reversed by evil clerics.</p>"
+  }
+ },
+ {
+  "name": "Raise Dead",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 5,
+   "range": "12\"",
+   "duration": "—",
+   "reversible": true,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.33",
+   "description": "<p>The cleric points and the dead person is raised. Works on men, elves and dwarves only. An 8th-level cleric can raise someone dead up to four days, and each level above 8th adds four more days. A character whose constitution was weak does not return. The raised must spend two game weeks recovering.</p><p>Reversed by evil clerics as The Finger of Death: a death ray (range 12\") that kills any creature unless it makes its saving throw where one applies. A good cleric may use it in a life-or-death situation, but misuse turns him into an anti-cleric at once.</p>"
+  }
+ },
+ {
+  "name": "Commune",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 5,
+   "range": "—",
+   "duration": "—",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.33",
+   "description": "<p>Puts the cleric in touch with the powers above, who answer three questions with near-total knowledge and truth. Allowed at most once a week (the referee may make it rarer). Once a year a special communing allows twice as many questions.</p>"
+  }
+ },
+ {
+  "name": "Quest",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 5,
+   "range": "—",
+   "duration": "Until the task is done",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.33",
+   "description": "<p>Like a geas, but failure to carry out the service does not kill. The cleric may set a curse for failure; the referee decides whether it takes effect if the quest is ignored, from its wording and the character's alignment and actions.</p>"
+  }
+ },
+ {
+  "name": "Insect Plague",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 5,
+   "range": "48\"",
+   "duration": "1 game day",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.34",
+   "description": "<p>Calls a vast cloud of insects, 36 square inches in size, and sends it where the cleric wishes within range. It blocks vision and drives creatures of fewer than three hit dice off in rout. Works only above ground.</p>"
+  }
+ },
+ {
+  "name": "Create Food",
+  "type": "spell",
+  "img": "icons/svg/book.svg",
+  "system": {
+   "list": "cleric",
+   "level": 5,
+   "range": "—",
+   "duration": "—",
+   "reversible": false,
+   "prepared": 0,
+   "cast": 0,
+   "rolls": [],
+   "source": "Book I p.34",
+   "description": "<p>Creates food for a party of a dozen for one game day. The amount doubles for every level the cleric has above 8th.</p>"
+  }
+ }
+]

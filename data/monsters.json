@@ -1,0 +1,3840 @@
+[
+ {
+  "name": "Bandits",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Men",
+  "system": {
+   "ac": 6,
+   "armorCol": "",
+   "move": "12",
+   "hd": "1",
+   "hp": {
+    "value": 4,
+    "max": 4
+   },
+   "numberAppearing": "30-300",
+   "lair": "15%",
+   "treasure": "Type A (prisoners 1 per 10; 2-20 silver each)",
+   "alignment": "Neutrality (50%) or Chaos (50%)",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Leaders with possible magic items; composition by type",
+   "source": "Book II p.5-6",
+   "description": "<p>Normal men led by stronger fighters and sometimes magic-users and clerics. For every 30 bandits there is a 4th-level Fighting-Man; for every 50, also a 5th- or 6th-level fighter (die 1-3 = 5th, 4-6 = 6th); for every 100, also an 8th- or 9th-level fighter (die 1-3 = 8th, 4-6 = 9th). Over 200 bandits: 50% chance of a magic-user (die 1-4 = 10th level, 5-6 = 11th) and 25% of an 8th-level cleric. Exactly 300: always a magic-user, and 50% for the cleric.</p><p>Each leader has a 5% chance per level for each of these magic items. Fighting-Men: armor, shield, sword. Magic-users: wand/staff, ring, miscellaneous magic. Clerics: miscellaneous weapon (if edged, roll on the wand/staff table instead, and nothing if the result cannot be used by a cleric), armor, shield.</p><p>Composition: light foot (leather and shield) 40%; short bow or light crossbow (leather) 25%; light horse (leather and shield) 25%; medium horse (chain and shield, horses unbarded) 20%. Leaders ride heavy barded horses. Hit dice: 1 per man; armor class and move by type.</p>",
+   "notes": "<p>Armor class 6 is the leather-and-shield foot; set it for other troop types.</p>"
+  }
+ },
+ {
+  "name": "Berserkers",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Men",
+  "system": {
+   "ac": 7,
+   "armorCol": "",
+   "move": "12",
+   "hd": "1+1",
+   "hp": {
+    "value": 5,
+    "max": 5
+   },
+   "numberAppearing": "30-300",
+   "lair": "15%",
+   "treasure": "Type A (no prisoners, no coins)",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 2,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "never",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "+2 against normal men; never check morale",
+   "source": "Book II p.6",
+   "description": "<p>Men mad with battle-lust, led by Fighting-Men as bandits are. They never check morale, and add +2 to their dice when fighting normal men. Leather armor.</p>",
+   "notes": "<p>The +2 applies against normal men only: remove it on the Fantasy Combat Table.</p>"
+  }
+ },
+ {
+  "name": "Brigands",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Men",
+  "system": {
+   "ac": 6,
+   "armorCol": "",
+   "move": "12",
+   "hd": "1",
+   "hp": {
+    "value": 4,
+    "max": 4
+   },
+   "numberAppearing": "30-300",
+   "lair": "15%",
+   "treasure": "Type A (very important prisoners, 1 per 20; 2-20 silver each)",
+   "alignment": "Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "+1 morale",
+   "source": "Book II p.6",
+   "description": "<p>As bandits, but with +1 morale and always chaotic.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Dervishes",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Men",
+  "system": {
+   "ac": 7,
+   "armorCol": "",
+   "move": "24",
+   "hd": "1+1",
+   "hp": {
+    "value": 5,
+    "max": 5
+   },
+   "numberAppearing": "30-300",
+   "lair": "15%",
+   "treasure": "Type A (no prisoners or coins)",
+   "alignment": "Law",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 2,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "never",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Fight as berserkers; led by an 8th-10th level cleric",
+   "source": "Book II p.6",
+   "description": "<p>Fanatically religious nomads who fight as berserkers (+2 against normal men, never check morale), with +1 on hit dice; otherwise as nomads. Always led by a cleric of 8th-10th level.</p>",
+   "notes": "<p>Book II says dervishes fight as berserkers with +1 on hit dice, otherwise as nomads (1 die): read here as 1+1.</p>"
+  }
+ },
+ {
+  "name": "Nomads of the Desert",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Men",
+  "system": {
+   "ac": 7,
+   "armorCol": "",
+   "move": "24",
+   "hd": "1",
+   "hp": {
+    "value": 4,
+    "max": 4
+   },
+   "numberAppearing": "30-300",
+   "lair": "15%",
+   "treasure": "Type A (Desert); prisoners 1 per 25; 5-30 silver each",
+   "alignment": "Neutrality (50%) or Chaos (50%)",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.6",
+   "description": "<p>Raiders of the deserts, similar to bandits in their leaders. Light horse lancers 50%, light horse bowmen 20%, medium horse lancers 30%. Encampments are guarded by an extra 20-40 medium foot with composite bows.</p>",
+   "notes": "<p>Book II gives nomads no alignment of their own; the bandits' is shown.</p>"
+  }
+ },
+ {
+  "name": "Nomads of the Steppes",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Men",
+  "system": {
+   "ac": 7,
+   "armorCol": "",
+   "move": "24",
+   "hd": "1",
+   "hp": {
+    "value": 4,
+    "max": 4
+   },
+   "numberAppearing": "30-300",
+   "lair": "15%",
+   "treasure": "Type A (Desert); prisoners 1 per 25; 5-30 silver each",
+   "alignment": "Neutrality (50%) or Chaos (50%)",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.6",
+   "description": "<p>Raiders of the steppes, similar to bandits in their leaders. Light horse lancers 20%, light horse bowmen 50%, medium horse lancers 10%, medium horse bowmen 20%.</p>",
+   "notes": "<p>Book II gives nomads no alignment of their own; the bandits' is shown.</p>"
+  }
+ },
+ {
+  "name": "Buccaneers",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Men",
+  "system": {
+   "ac": 6,
+   "armorCol": "",
+   "move": "12",
+   "hd": "1",
+   "hp": {
+    "value": 4,
+    "max": 4
+   },
+   "numberAppearing": "30-300",
+   "lair": "15%",
+   "treasure": "Type A (Water); prisoners as bandits; 2-12 gold each",
+   "alignment": "Neutrality (50%) or Chaos (50%)",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.7",
+   "description": "<p>Bandits of the water in every respect except composition: light foot 60%, light crossbow 30%, heavy crossbow (chain mail) 10%.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Pirates",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Men",
+  "system": {
+   "ac": 6,
+   "armorCol": "",
+   "move": "12",
+   "hd": "1",
+   "hp": {
+    "value": 4,
+    "max": 4
+   },
+   "numberAppearing": "30-300",
+   "lair": "15%",
+   "treasure": "Type A (Water); prisoners as bandits; 2-12 gold each",
+   "alignment": "Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.7",
+   "description": "<p>As buccaneers, but chaotic.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Cavemen",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Men",
+  "system": {
+   "ac": 9,
+   "armorCol": "",
+   "move": "12",
+   "hd": "2",
+   "hp": {
+    "value": 7,
+    "max": 7
+   },
+   "numberAppearing": "30-300",
+   "lair": "15%",
+   "treasure": "None",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "morningStar",
+   "fightsAs": 2,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Morale −1",
+   "source": "Book II p.7",
+   "description": "<p>Fight as 2nd-level Fighting-Men with weapons equal to morning stars. No armor, but 2 hit dice. Morale −1.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Mermen",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Men",
+  "system": {
+   "ac": 7,
+   "armorCol": "",
+   "move": "12",
+   "hd": "1+1",
+   "hp": {
+    "value": 5,
+    "max": 5
+   },
+   "numberAppearing": "30-300",
+   "lair": "15%",
+   "treasure": "Type A (Water), only in the lair under water",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 2,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "never",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.7",
+   "description": "<p>Similar to berserkers in most respects, but fight at −1 on land. Armed with tridents or darts (half each). Armor equal to leather.</p>",
+   "notes": "<p>Book II does not say whether mermen keep the berserkers' +2 and refusal to check morale; they are set as berserkers here. A trident is not on the Man-to-Man table: choose a weapon class when attacking. Apply −1 when they fight on land.</p>"
+  }
+ },
+ {
+  "name": "Goblins",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Humanoids",
+  "system": {
+   "ac": 6,
+   "armorCol": "",
+   "move": "6",
+   "hd": "1-1",
+   "hp": {
+    "value": 4,
+    "max": 4
+   },
+   "numberAppearing": "40-400",
+   "lair": "50%",
+   "treasure": "1-6 gold each",
+   "alignment": "Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "−1 in daylight; attack dwarves on sight",
+   "source": "Book II p.7",
+   "description": "<p>Small monsters that see well in darkness or dim light. In full daylight they take −1 on attack and morale dice. They attack dwarves on sight. Hit dice always give at least one point.</p><p>In the lair is the goblin king, who fights as a hobgoblin, with 5-30 guards (roll five dice) who are also as hobgoblins.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Kobolds",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Humanoids",
+  "system": {
+   "ac": 7,
+   "armorCol": "",
+   "move": "6",
+   "hd": "1/2",
+   "hp": {
+    "value": 2,
+    "max": 2
+   },
+   "numberAppearing": "40-400",
+   "lair": "50%",
+   "treasure": "1-6 gold each",
+   "alignment": "Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "−1 in daylight",
+   "source": "Book II p.7",
+   "description": "<p>Treated as goblins, except that they take 1-3 hits: roll a six-sided die, 1-2 = 1 hit, 3-4 = 2, 5-6 = 3.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Orcs",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Humanoids",
+  "system": {
+   "ac": 6,
+   "armorCol": "",
+   "move": "9",
+   "hd": "1",
+   "hp": {
+    "value": 4,
+    "max": 4
+   },
+   "numberAppearing": "30-300",
+   "lair": "50%",
+   "treasure": "Type D",
+   "alignment": "Neutrality or Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "−1 in daylight; tribes fight each other",
+   "source": "Book II p.7-8",
+   "description": "<p>Orcs come in many tribes, hostile to one another: they attack orcs of other tribes on sight unless under command of a stronger monster and passing an obedience check better than 50% (4-6 on a d6). They dislike full daylight as goblins do.</p><p>Lair: a cave complex (die 1-4) guarded by sentries, or a village (5-6) with ditch and palisade, a light catapult per 50 orcs and a high central tower. Per 100 orcs in a cave: 10% a dragon, 10% 1-4 trolls; per 50: 10% 1-6 ogres. Per 100 in a village: 25% a 7th-9th level Fighting-Man, 10% an 11th-level magic-user; per 50: 15% 1-6 ogres. They defend the lair without morale checks until outnumbered 3 to 1.</p><p>Away from the lair there is a 50% chance they escort 1-8 wagons, each with 200-1,200 gold and 10 extra orcs, led by a fighter (die 1 Champion, 2-4 Superhero, 5-6 Lord) or a magic-user (1 Sorcerer, 2-4 Necromancer, 5-6 Wizard), half the time each.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Hobgoblins",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Humanoids",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "9",
+   "hd": "1+1",
+   "hp": {
+    "value": 5,
+    "max": 5
+   },
+   "numberAppearing": "20-200",
+   "lair": "30%",
+   "treasure": "Type D",
+   "alignment": "Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "+1 morale",
+   "source": "Book II p.8",
+   "description": "<p>Large, fearless goblins with +1 morale. The hobgoblin king and his 2-4 bodyguards fight as ogres.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Gnolls",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Humanoids",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "9",
+   "hd": "2",
+   "hp": {
+    "value": 7,
+    "max": 7
+   },
+   "numberAppearing": "20-200",
+   "lair": "30%",
+   "treasure": "Type D",
+   "alignment": "Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "+2 morale",
+   "source": "Book II p.8",
+   "description": "<p>Perhaps a cross between gnomes and trolls, with +2 morale; otherwise like hobgoblins. The gnoll king and 1-4 bodyguards fight as trolls but do not regenerate.</p>",
+   "notes": "<p>The reference table lists hobgoblins and gnolls together as '1 + 1/2'; hobgoblins are given 1+1 and gnolls 2 here.</p>"
+  }
+ },
+ {
+  "name": "Ogres",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Giants and Giant-kin",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "9",
+   "hd": "4+1",
+   "hp": {
+    "value": 15,
+    "max": 15
+   },
+   "numberAppearing": "3-18",
+   "lair": "30%",
+   "treasure": "1,000 gold + Type C (100-600 gold each away from the lair)",
+   "alignment": "Neutrality or Chaos",
+   "damage": "1d6+2",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "ogre",
+   "trueTroll": false,
+   "clumsy": true,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.8",
+   "description": "<p>Large and fearsome, 7 to 10 feet tall. They do one die +2 (3-8) damage when they hit. Away from the lair each carries 100-600 gold.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Trolls",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Giants and Giant-kin",
+  "system": {
+   "ac": 4,
+   "armorCol": "",
+   "move": "12",
+   "hd": "6+3",
+   "hp": {
+    "value": 24,
+    "max": 24
+   },
+   "numberAppearing": "2-12",
+   "lair": "50%",
+   "treasure": "Type D",
+   "alignment": "Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "troll",
+   "trueTroll": false,
+   "clumsy": true,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Regenerates 3 hp/turn from the third round after being hit",
+   "source": "Book II p.8",
+   "description": "<p>Thin, rubbery and loathsome. From the third melee round after a troll is first hit it regenerates 3 hit points a turn. Even a troll cut to pieces regenerates in time and fights again once back to 6 or more hit points, unless burned or put in acid. About as strong as an ogre, but they fight with talons and fangs, doing one die of damage.</p>",
+   "notes": "<p>Tick True troll on the Combat tab to use the miniatures rules' true-troll table instead of the Troll, Ogre column.</p>"
+  }
+ },
+ {
+  "name": "Hill Giant",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Giants and Giant-kin",
+  "system": {
+   "ac": 4,
+   "armorCol": "",
+   "move": "12",
+   "hd": "8",
+   "hp": {
+    "value": 28,
+    "max": 28
+   },
+   "numberAppearing": "1-8",
+   "lair": "30%",
+   "treasure": "5,000 gold + Type E (wanderers carry 1,000-6,000 gold)",
+   "alignment": "Neutrality or Chaos",
+   "damage": "2d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "giant",
+   "trueTroll": false,
+   "clumsy": true,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "None",
+   "source": "Book II p.8",
+   "description": "<p>About 12' tall; lair: cave. None.</p><p>Giants act as mobile light catapults with a 20\" range. Their huge weapons do two dice of damage (more for the larger kinds). Hill giants are the most common (60%); each of the others is 10%.</p><p>Giants in castles have a 50% chance of other guards: die 1-4 a hydra of 5-10 heads, 5-6 either 6-36 wolves or 3-18 bears.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Stone Giant",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Giants and Giant-kin",
+  "system": {
+   "ac": 4,
+   "armorCol": "",
+   "move": "12",
+   "hd": "9",
+   "hp": {
+    "value": 32,
+    "max": 32
+   },
+   "numberAppearing": "1-8",
+   "lair": "30%",
+   "treasure": "5,000 gold + Type E (wanderers carry 1,000-6,000 gold)",
+   "alignment": "Neutrality or Chaos",
+   "damage": "2d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "giant",
+   "trueTroll": false,
+   "clumsy": true,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Throws as a heavy catapult",
+   "source": "Book II p.8",
+   "description": "<p>About 15' tall; lair: cave. Throws as a heavy catapult.</p><p>Giants act as mobile light catapults with a 20\" range. Their huge weapons do two dice of damage (more for the larger kinds). Hill giants are the most common (60%); each of the others is 10%.</p><p>Giants in castles have a 50% chance of other guards: die 1-4 a hydra of 5-10 heads, 5-6 either 6-36 wolves or 3-18 bears.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Frost Giant",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Giants and Giant-kin",
+  "system": {
+   "ac": 4,
+   "armorCol": "",
+   "move": "12",
+   "hd": "10+1",
+   "hp": {
+    "value": 36,
+    "max": 36
+   },
+   "numberAppearing": "1-8",
+   "lair": "30%",
+   "treasure": "5,000 gold + Type E (wanderers carry 1,000-6,000 gold)",
+   "alignment": "Neutrality or Chaos",
+   "damage": "2d6+1",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "giant",
+   "trueTroll": false,
+   "clumsy": true,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Impervious to cold",
+   "source": "Book II p.8",
+   "description": "<p>About 18' tall; lair: castle. Impervious to cold.</p><p>Giants act as mobile light catapults with a 20\" range. Their huge weapons do two dice of damage (more for the larger kinds). Hill giants are the most common (60%); each of the others is 10%.</p><p>Giants in castles have a 50% chance of other guards: die 1-4 a hydra of 5-10 heads, 5-6 either 6-36 wolves or 3-18 bears.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Fire Giant",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Giants and Giant-kin",
+  "system": {
+   "ac": 4,
+   "armorCol": "",
+   "move": "12",
+   "hd": "11+3",
+   "hp": {
+    "value": 41,
+    "max": 41
+   },
+   "numberAppearing": "1-8",
+   "lair": "30%",
+   "treasure": "5,000 gold + Type E (wanderers carry 1,000-6,000 gold)",
+   "alignment": "Neutrality or Chaos",
+   "damage": "2d6+2",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "giant",
+   "trueTroll": false,
+   "clumsy": true,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Impervious to fire",
+   "source": "Book II p.8",
+   "description": "<p>About 12' tall; lair: castle. Impervious to fire.</p><p>Giants act as mobile light catapults with a 20\" range. Their huge weapons do two dice of damage (more for the larger kinds). Hill giants are the most common (60%); each of the others is 10%.</p><p>Giants in castles have a 50% chance of other guards: die 1-4 a hydra of 5-10 heads, 5-6 either 6-36 wolves or 3-18 bears.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Cloud Giant",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Giants and Giant-kin",
+  "system": {
+   "ac": 4,
+   "armorCol": "",
+   "move": "12",
+   "hd": "12+2",
+   "hp": {
+    "value": 44,
+    "max": 44
+   },
+   "numberAppearing": "1-8",
+   "lair": "30%",
+   "treasure": "5,000 gold + Type E (wanderers carry 1,000-6,000 gold)",
+   "alignment": "Neutrality or Chaos",
+   "damage": "3d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "giant",
+   "trueTroll": false,
+   "clumsy": true,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Keen sense of smell",
+   "source": "Book II p.8",
+   "description": "<p>About 20' tall; lair: castle. Keen sense of smell.</p><p>Giants act as mobile light catapults with a 20\" range. Their huge weapons do two dice of damage (more for the larger kinds). Hill giants are the most common (60%); each of the others is 10%.</p><p>Giants in castles have a 50% chance of other guards: die 1-4 a hydra of 5-10 heads, 5-6 either 6-36 wolves or 3-18 bears.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Skeletons",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Undead",
+  "system": {
+   "ac": 7,
+   "armorCol": "",
+   "move": "6",
+   "hd": "1/2",
+   "hp": {
+    "value": 2,
+    "max": 2
+   },
+   "numberAppearing": "3-30",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Not given",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "never",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.9",
+   "description": "<p>Act only on the orders of whoever animated them, a magic-user or chaotic cleric. Usually found near graveyards, forsaken places and dungeons, or set to guard something. They never check morale and fight until destroyed.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Zombies",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Undead",
+  "system": {
+   "ac": 8,
+   "armorCol": "",
+   "move": "6",
+   "hd": "1",
+   "hp": {
+    "value": 4,
+    "max": 4
+   },
+   "numberAppearing": "3-30",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Not given",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "never",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.9",
+   "description": "<p>As skeletons: they act only on their animator's orders and fight until destroyed, never checking morale.</p>",
+   "notes": "<p>The miniatures rules put zombies in the wight class but have them attack as orcs; they are left off the Fantasy Combat Table here.</p>"
+  }
+ },
+ {
+  "name": "Ghouls",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Undead",
+  "system": {
+   "ac": 6,
+   "armorCol": "",
+   "move": "9",
+   "hd": "2",
+   "hp": {
+    "value": 7,
+    "max": 7
+   },
+   "numberAppearing": "2-24",
+   "lair": "20%",
+   "treasure": "Type B",
+   "alignment": "Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "wight",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Paralyzing touch (not elves)",
+   "source": "Book II p.9",
+   "description": "<p>Their touch paralyzes any normal figure except elves. They otherwise melee in the usual way and can be hit by missiles. A man-type killed by a ghoul becomes one.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Wights",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Undead",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "9",
+   "hd": "3",
+   "hp": {
+    "value": 10,
+    "max": 10
+   },
+   "numberAppearing": "2-24",
+   "lair": "60%",
+   "treasure": "Type B",
+   "alignment": "Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "wight",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "noNormalMissiles",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Drains one level per hit",
+   "source": "Book II p.9",
+   "description": "<p>Each hit in melee drains one life energy level, taking both the hit die and the fighting ability with it (a 9th-level fighter drops to 8th). Normal missiles do not affect them, but silver-tipped arrows do normal damage and magic arrows double. Magic weapons do full damage, adding any special bonus in hit points. Men-types killed or wholly drained by wights become wights.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Wraiths",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Undead",
+  "system": {
+   "ac": 3,
+   "armorCol": "",
+   "move": "12/24",
+   "hd": "4",
+   "hp": {
+    "value": 14,
+    "max": 14
+   },
+   "numberAppearing": "2-16",
+   "lair": "20%",
+   "treasure": "Type E",
+   "alignment": "Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "wraith",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "noNormalMissiles",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Drains one level per hit",
+   "source": "Book II p.9",
+   "description": "<p>Greater wights with more movement, hit dice and treasure; they drain a level per hit as wights do. Silver-tipped arrows do only half a die of damage, and magic arrows one die.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Mummies",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Undead",
+  "system": {
+   "ac": 3,
+   "armorCol": "",
+   "move": "6",
+   "hd": "5+1",
+   "hp": {
+    "value": 19,
+    "max": 19
+   },
+   "numberAppearing": "1-12",
+   "lair": "30%",
+   "treasure": "Type D",
+   "alignment": "Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "magic",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Rotting disease; magic weapons only, at half value",
+   "source": "Book II p.9",
+   "description": "<p>Their touch causes a rotting disease that makes wounds take ten times as long to heal; a cleric's Cure Disease within an hour reduces this to twice as long. Only magic weapons hit them, and all hits and bonuses are at half value. Fire, even an ordinary torch, harms them.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Spectres",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Undead",
+  "system": {
+   "ac": 2,
+   "armorCol": "",
+   "move": "15/30",
+   "hd": "6",
+   "hp": {
+    "value": 21,
+    "max": 21
+   },
+   "numberAppearing": "1-8",
+   "lair": "25%",
+   "treasure": "Type E",
+   "alignment": "Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "magic",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Drains two levels per hit",
+   "source": "Book II p.9",
+   "description": "<p>Without bodies, they are untouched by any normal weapon (silver arrows included) but can be struck by all magic weapons. Each hit drains two life energy levels. Men-types killed by spectres become spectres under their maker's control.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Vampires",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Undead",
+  "system": {
+   "ac": 2,
+   "armorCol": "",
+   "move": "12/18",
+   "hd": "8",
+   "hp": {
+    "value": 28,
+    "max": 28
+   },
+   "numberAppearing": "1-6",
+   "lair": "20%",
+   "treasure": "Type F",
+   "alignment": "Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "magic",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Drains two levels per hit; regenerates 3/turn; charm gaze",
+   "source": "Book II p.9",
+   "description": "<p>Undead, not lycanthropes. Sunlight, immersion in running water, or a wooden stake through the heart kills them. Otherwise they can be hit only as spectres, and losing all hit points only forces them into gaseous form. Each hit drains two levels. They regenerate 3 hit points a turn from the moment they are hit.</p><p>They can call 10-100 rats or bats, or 3-18 wolves; turn into a huge bat or gas at will; and charm a man-type with a look (as Charm Person, −2 on the save). Garlic, a mirror held up to them, or a strongly presented cross drives them back. By day they must rest in a coffin lined with soil of their homeland. Men-types they kill become vampires under their control.</p>",
+   "notes": "<p>Hit dice 7-9 in Book II; 8 is shown.</p>"
+  }
+ },
+ {
+  "name": "Cockatrice",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 6,
+   "armorCol": "",
+   "move": "9/18",
+   "hd": "5",
+   "hp": {
+    "value": 18,
+    "max": 18
+   },
+   "numberAppearing": "1-8",
+   "lair": "35%",
+   "treasure": "Type D",
+   "alignment": "Not given",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Touch turns to stone",
+   "source": "Book II p.10",
+   "description": "<p>A lesser but more mobile basilisk that turns opponents to stone by touch, and can fly. Not intelligent.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Basilisk",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 4,
+   "armorCol": "",
+   "move": "6",
+   "hd": "6+1",
+   "hp": {
+    "value": 22,
+    "max": 22
+   },
+   "numberAppearing": "1-6",
+   "lair": "40%",
+   "treasure": "Type F",
+   "alignment": "Not given",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Touch and gaze turn to stone",
+   "source": "Book II p.10",
+   "description": "<p>Cannot fly, but turns to stone those it touches and those who meet its glance. It can itself be turned to stone by its own reflected gaze if the light is good and it looks into a good reflector. Not intelligent.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Medusa",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 8,
+   "armorCol": "",
+   "move": "9",
+   "hd": "4",
+   "hp": {
+    "value": 14,
+    "max": 14
+   },
+   "numberAppearing": "1-4",
+   "lair": "75%",
+   "treasure": "Type F",
+   "alignment": "Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Gaze turns to stone; poison bite",
+   "source": "Book II p.10",
+   "description": "<p>Snake below, human torso and head above, with hair of asps. Those who look at its eyes turn to stone, and the snakes' bite is deadly poison. Being intelligent, it tries to trick victims into looking at it. Its reflected gaze affects it too.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Gorgon",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 2,
+   "armorCol": "",
+   "move": "12",
+   "hd": "8",
+   "hp": {
+    "value": 28,
+    "max": 28
+   },
+   "numberAppearing": "1-4",
+   "lair": "50%",
+   "treasure": "Type E",
+   "alignment": "Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Breath turns to stone (6')",
+   "source": "Book II p.10",
+   "description": "<p>A bull-like monster covered with iron scales, whose breath turns to stone those within its 6' range.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Manticore",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 4,
+   "armorCol": "",
+   "move": "12/18",
+   "hd": "6+1",
+   "hp": {
+    "value": 22,
+    "max": 22
+   },
+   "numberAppearing": "1-4",
+   "lair": "25%",
+   "treasure": "Type D",
+   "alignment": "Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "24 tail spikes, 6 a volley, 18\"",
+   "source": "Book II p.10",
+   "description": "<p>A huge lion with a man's face, horns, dragon wings and a tail of 24 iron spikes. It fires the spikes 6 at a time in one direction, with an 18\" range and the accuracy and effect of a crossbow. Its favorite prey is man.</p>",
+   "notes": ""
+  },
+  "items": [
+   {
+    "name": "Tail Spikes (volley of 6)",
+    "type": "weapon",
+    "img": "icons/svg/thrust.svg",
+    "system": {
+     "missile": "lightCrossbow",
+     "melee": "",
+     "range": 18,
+     "damage": "1d6",
+     "equipped": true,
+     "quantity": 1,
+     "description": "<p>Fired as a crossbow, 18\" range (Book II p.10). Book II does not say which crossbow; the light crossbow line is used because its range is 18\". Fire six rolls per volley; 24 spikes in all.</p>"
+    }
+   }
+  ]
+ },
+ {
+  "name": "Hydra (5 heads)",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "12",
+   "hd": "5",
+   "hp": {
+    "value": 30,
+    "max": 30
+   },
+   "numberAppearing": "1 (5-12 heads)",
+   "lair": "25%",
+   "treasure": "Type B",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 5,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Each head 6 hp; all heads attack",
+   "source": "Book II p.10",
+   "description": "<p>Not a snake but a large many-headed dinosaur. Each head is one hit die of six points (30 hit points in all); every 6 points of damage kills a head. A hydra fights as a Fighting-Man of as many levels as it has heads, even when only one head is left. All its heads can usually attack at once.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Hydra (6 heads)",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "12",
+   "hd": "6",
+   "hp": {
+    "value": 36,
+    "max": 36
+   },
+   "numberAppearing": "1 (5-12 heads)",
+   "lair": "25%",
+   "treasure": "Type B",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 6,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Each head 6 hp; all heads attack",
+   "source": "Book II p.10",
+   "description": "<p>Not a snake but a large many-headed dinosaur. Each head is one hit die of six points (36 hit points in all); every 6 points of damage kills a head. A hydra fights as a Fighting-Man of as many levels as it has heads, even when only one head is left. All its heads can usually attack at once.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Hydra (7 heads)",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "12",
+   "hd": "7",
+   "hp": {
+    "value": 42,
+    "max": 42
+   },
+   "numberAppearing": "1 (5-12 heads)",
+   "lair": "25%",
+   "treasure": "Type B",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 7,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Each head 6 hp; all heads attack",
+   "source": "Book II p.10",
+   "description": "<p>Not a snake but a large many-headed dinosaur. Each head is one hit die of six points (42 hit points in all); every 6 points of damage kills a head. A hydra fights as a Fighting-Man of as many levels as it has heads, even when only one head is left. All its heads can usually attack at once.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Hydra (8 heads)",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "12",
+   "hd": "8",
+   "hp": {
+    "value": 48,
+    "max": 48
+   },
+   "numberAppearing": "1 (5-12 heads)",
+   "lair": "25%",
+   "treasure": "Type B",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 8,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Each head 6 hp; all heads attack",
+   "source": "Book II p.10",
+   "description": "<p>Not a snake but a large many-headed dinosaur. Each head is one hit die of six points (48 hit points in all); every 6 points of damage kills a head. A hydra fights as a Fighting-Man of as many levels as it has heads, even when only one head is left. All its heads can usually attack at once.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Hydra (9 heads)",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "12",
+   "hd": "9",
+   "hp": {
+    "value": 54,
+    "max": 54
+   },
+   "numberAppearing": "1 (5-12 heads)",
+   "lair": "25%",
+   "treasure": "Type B",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 9,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Each head 6 hp; all heads attack",
+   "source": "Book II p.10",
+   "description": "<p>Not a snake but a large many-headed dinosaur. Each head is one hit die of six points (54 hit points in all); every 6 points of damage kills a head. A hydra fights as a Fighting-Man of as many levels as it has heads, even when only one head is left. All its heads can usually attack at once.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Hydra (10 heads)",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "12",
+   "hd": "10",
+   "hp": {
+    "value": 60,
+    "max": 60
+   },
+   "numberAppearing": "1 (5-12 heads)",
+   "lair": "25%",
+   "treasure": "Type B",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 10,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Each head 6 hp; all heads attack",
+   "source": "Book II p.10",
+   "description": "<p>Not a snake but a large many-headed dinosaur. Each head is one hit die of six points (60 hit points in all); every 6 points of damage kills a head. A hydra fights as a Fighting-Man of as many levels as it has heads, even when only one head is left. All its heads can usually attack at once.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Hydra (11 heads)",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "12",
+   "hd": "11",
+   "hp": {
+    "value": 66,
+    "max": 66
+   },
+   "numberAppearing": "1 (5-12 heads)",
+   "lair": "25%",
+   "treasure": "Type B",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 11,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Each head 6 hp; all heads attack",
+   "source": "Book II p.10",
+   "description": "<p>Not a snake but a large many-headed dinosaur. Each head is one hit die of six points (66 hit points in all); every 6 points of damage kills a head. A hydra fights as a Fighting-Man of as many levels as it has heads, even when only one head is left. All its heads can usually attack at once.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Hydra (12 heads)",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "12",
+   "hd": "12",
+   "hp": {
+    "value": 72,
+    "max": 72
+   },
+   "numberAppearing": "1 (5-12 heads)",
+   "lair": "25%",
+   "treasure": "Type B",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 12,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Each head 6 hp; all heads attack",
+   "source": "Book II p.10",
+   "description": "<p>Not a snake but a large many-headed dinosaur. Each head is one hit die of six points (72 hit points in all); every 6 points of damage kills a head. A hydra fights as a Fighting-Man of as many levels as it has heads, even when only one head is left. All its heads can usually attack at once.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Chimera",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 4,
+   "armorCol": "",
+   "move": "12/18",
+   "hd": "9",
+   "hp": {
+    "value": 32,
+    "max": 32
+   },
+   "numberAppearing": "1-4",
+   "lair": "50%",
+   "treasure": "Type F",
+   "alignment": "Neutrality or Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Three heads; fire breath 5\", 3d6",
+   "source": "Book II p.10",
+   "description": "<p>Forebody of a great cat, hindquarters of a goat, dragon wings and three heads. The goat's horns gore, the lion's fangs tear, and the dragon's head bites or breathes fire (5\" range, three dice of damage).</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Wyvern",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 3,
+   "armorCol": "",
+   "move": "9/24",
+   "hd": "7",
+   "hp": {
+    "value": 24,
+    "max": 24
+   },
+   "numberAppearing": "1-6",
+   "lair": "60%",
+   "treasure": "Type E",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "dragon",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Poison sting (die 1-4) or bite (5-6)",
+   "source": "Book II p.11",
+   "description": "<p>A smaller, two-legged relative of the dragon without breath, but with a poison sting in its tail that it can use again and again. It stings two-thirds of the time and bites otherwise (die 5-6 = bite). The tail can reach over its back to strike opponents in front of its head.</p>",
+   "notes": "<p>The miniatures rules treat a wyvern as a dragon (Chimerea entry).</p>"
+  }
+ },
+ {
+  "name": "White Dragon",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 2,
+   "armorCol": "",
+   "move": "9/24",
+   "hd": "6",
+   "hp": {
+    "value": 24,
+    "max": 24
+   },
+   "numberAppearing": "1-4",
+   "lair": "60%",
+   "treasure": "Type H",
+   "alignment": "Neutrality or Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "dragon",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Breath: Cold, 8\" × 3\" cone; 3 times a day",
+   "source": "Book II p.11-14",
+   "description": "<p>Breath: cold, 8\" × 3\" cone. Hit dice 5-7; talks / found sleeping: 25% / 60%. Cold regions only.</p><p>A dragon can breathe three times a day; roll 2d6 each round: 6 or less it bites, 7 or more it breathes. Cones start 1/2\" wide at the mouth; lines start at the height of the head; clouds reach from the ground to 3\" high. Breath does as much damage as the dragon has hit points (half on a saving throw).</p><p>Age (d6) sets the value of each hit die and of the breath: 1 very young (1-5 years) 1 per die; 2 young (6-15) 2; 3 sub-adult (16-25) 3; 4 adult (26-75) 4; 5 old (76-100) 5; 6 very old (100+) 6. Most dragons are of middling size: 20% small and 20% very large.</p><p>A sleeping dragon can be attacked with a free melee round at +2 to hit. Attacks may be made to subdue (announced before melee, at most eight man-sized attackers): each round, total subduing points over the dragon's hit points as a percentage; a percentile roll at or under it means the dragon is subdued. A subdued dragon sells for 500-1,000 gold per hit point (d6: 1 = 500, 2 = 600 ...).</p><p>Two dragons are a mated pair of at least adult age; three or four are a family of two adults and one or two very young. Very young and young dragons seldom have treasure; sub-adults have about half; very old ones up to twice.</p>",
+   "notes": "<p>Hit points are shown for an adult (6 dice × 4). Set them for the dragon's age: dice × 1 to 6. Weapon modifiers by type of attack (water, fire, lightning, air, earth) are in Book II p.12.</p>"
+  }
+ },
+ {
+  "name": "Black Dragon",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 2,
+   "armorCol": "",
+   "move": "9/24",
+   "hd": "7",
+   "hp": {
+    "value": 28,
+    "max": 28
+   },
+   "numberAppearing": "1-4",
+   "lair": "60%",
+   "treasure": "Type H",
+   "alignment": "Neutrality or Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "dragon",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Breath: Acid, 6\" × 1/2\" line; 3 times a day",
+   "source": "Book II p.11-14",
+   "description": "<p>Breath: acid, 6\" × 1/2\" line. Hit dice 6-8; talks / found sleeping: 40% / 50%. Swamps and marshes. A talking black dragon has a 5% chance of using 1st-level spells.</p><p>A dragon can breathe three times a day; roll 2d6 each round: 6 or less it bites, 7 or more it breathes. Cones start 1/2\" wide at the mouth; lines start at the height of the head; clouds reach from the ground to 3\" high. Breath does as much damage as the dragon has hit points (half on a saving throw).</p><p>Age (d6) sets the value of each hit die and of the breath: 1 very young (1-5 years) 1 per die; 2 young (6-15) 2; 3 sub-adult (16-25) 3; 4 adult (26-75) 4; 5 old (76-100) 5; 6 very old (100+) 6. Most dragons are of middling size: 20% small and 20% very large.</p><p>A sleeping dragon can be attacked with a free melee round at +2 to hit. Attacks may be made to subdue (announced before melee, at most eight man-sized attackers): each round, total subduing points over the dragon's hit points as a percentage; a percentile roll at or under it means the dragon is subdued. A subdued dragon sells for 500-1,000 gold per hit point (d6: 1 = 500, 2 = 600 ...).</p><p>Two dragons are a mated pair of at least adult age; three or four are a family of two adults and one or two very young. Very young and young dragons seldom have treasure; sub-adults have about half; very old ones up to twice.</p>",
+   "notes": "<p>Hit points are shown for an adult (7 dice × 4). Set them for the dragon's age: dice × 1 to 6. Weapon modifiers by type of attack (water, fire, lightning, air, earth) are in Book II p.12.</p>"
+  }
+ },
+ {
+  "name": "Green Dragon",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 2,
+   "armorCol": "",
+   "move": "9/24",
+   "hd": "8",
+   "hp": {
+    "value": 32,
+    "max": 32
+   },
+   "numberAppearing": "1-4",
+   "lair": "60%",
+   "treasure": "Type H",
+   "alignment": "Neutrality or Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "dragon",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Breath: Chlorine gas, 5\" × 4\" cloud; 3 times a day",
+   "source": "Book II p.11-14",
+   "description": "<p>Breath: chlorine gas, 5\" × 4\" cloud. Hit dice 7-9; talks / found sleeping: 55% / 40%. Woods and forests. A talking green dragon has a 10% chance of using 1st- and 2nd-level spells.</p><p>A dragon can breathe three times a day; roll 2d6 each round: 6 or less it bites, 7 or more it breathes. Cones start 1/2\" wide at the mouth; lines start at the height of the head; clouds reach from the ground to 3\" high. Breath does as much damage as the dragon has hit points (half on a saving throw).</p><p>Age (d6) sets the value of each hit die and of the breath: 1 very young (1-5 years) 1 per die; 2 young (6-15) 2; 3 sub-adult (16-25) 3; 4 adult (26-75) 4; 5 old (76-100) 5; 6 very old (100+) 6. Most dragons are of middling size: 20% small and 20% very large.</p><p>A sleeping dragon can be attacked with a free melee round at +2 to hit. Attacks may be made to subdue (announced before melee, at most eight man-sized attackers): each round, total subduing points over the dragon's hit points as a percentage; a percentile roll at or under it means the dragon is subdued. A subdued dragon sells for 500-1,000 gold per hit point (d6: 1 = 500, 2 = 600 ...).</p><p>Two dragons are a mated pair of at least adult age; three or four are a family of two adults and one or two very young. Very young and young dragons seldom have treasure; sub-adults have about half; very old ones up to twice.</p>",
+   "notes": "<p>Hit points are shown for an adult (8 dice × 4). Set them for the dragon's age: dice × 1 to 6. Weapon modifiers by type of attack (water, fire, lightning, air, earth) are in Book II p.12.</p>"
+  }
+ },
+ {
+  "name": "Blue Dragon",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 2,
+   "armorCol": "",
+   "move": "9/24",
+   "hd": "9",
+   "hp": {
+    "value": 36,
+    "max": 36
+   },
+   "numberAppearing": "1-4",
+   "lair": "60%",
+   "treasure": "Type H",
+   "alignment": "Neutrality or Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "dragon",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Breath: Lightning, 10\" × 1/2\" line; 3 times a day",
+   "source": "Book II p.11-14",
+   "description": "<p>Breath: lightning, 10\" × 1/2\" line. Hit dice 8-10; talks / found sleeping: 70% / 30%. Deserts and arid lands. A talking blue dragon has a 15% chance of using 1st- and 2nd-level spells.</p><p>A dragon can breathe three times a day; roll 2d6 each round: 6 or less it bites, 7 or more it breathes. Cones start 1/2\" wide at the mouth; lines start at the height of the head; clouds reach from the ground to 3\" high. Breath does as much damage as the dragon has hit points (half on a saving throw).</p><p>Age (d6) sets the value of each hit die and of the breath: 1 very young (1-5 years) 1 per die; 2 young (6-15) 2; 3 sub-adult (16-25) 3; 4 adult (26-75) 4; 5 old (76-100) 5; 6 very old (100+) 6. Most dragons are of middling size: 20% small and 20% very large.</p><p>A sleeping dragon can be attacked with a free melee round at +2 to hit. Attacks may be made to subdue (announced before melee, at most eight man-sized attackers): each round, total subduing points over the dragon's hit points as a percentage; a percentile roll at or under it means the dragon is subdued. A subdued dragon sells for 500-1,000 gold per hit point (d6: 1 = 500, 2 = 600 ...).</p><p>Two dragons are a mated pair of at least adult age; three or four are a family of two adults and one or two very young. Very young and young dragons seldom have treasure; sub-adults have about half; very old ones up to twice.</p>",
+   "notes": "<p>Hit points are shown for an adult (9 dice × 4). Set them for the dragon's age: dice × 1 to 6. Weapon modifiers by type of attack (water, fire, lightning, air, earth) are in Book II p.12.</p>"
+  }
+ },
+ {
+  "name": "Red Dragon",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 2,
+   "armorCol": "",
+   "move": "9/24",
+   "hd": "10",
+   "hp": {
+    "value": 40,
+    "max": 40
+   },
+   "numberAppearing": "1-4",
+   "lair": "60%",
+   "treasure": "Type H",
+   "alignment": "Neutrality or Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "dragon",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Breath: Fire, 9\" × 3\" cone; 3 times a day",
+   "source": "Book II p.11-14",
+   "description": "<p>Breath: fire, 9\" × 3\" cone. Hit dice 9-11; talks / found sleeping: 85% / 20%. Mountains and hills. A talking red dragon has a 15% chance of using spells of 1st-3rd level.</p><p>A dragon can breathe three times a day; roll 2d6 each round: 6 or less it bites, 7 or more it breathes. Cones start 1/2\" wide at the mouth; lines start at the height of the head; clouds reach from the ground to 3\" high. Breath does as much damage as the dragon has hit points (half on a saving throw).</p><p>Age (d6) sets the value of each hit die and of the breath: 1 very young (1-5 years) 1 per die; 2 young (6-15) 2; 3 sub-adult (16-25) 3; 4 adult (26-75) 4; 5 old (76-100) 5; 6 very old (100+) 6. Most dragons are of middling size: 20% small and 20% very large.</p><p>A sleeping dragon can be attacked with a free melee round at +2 to hit. Attacks may be made to subdue (announced before melee, at most eight man-sized attackers): each round, total subduing points over the dragon's hit points as a percentage; a percentile roll at or under it means the dragon is subdued. A subdued dragon sells for 500-1,000 gold per hit point (d6: 1 = 500, 2 = 600 ...).</p><p>Two dragons are a mated pair of at least adult age; three or four are a family of two adults and one or two very young. Very young and young dragons seldom have treasure; sub-adults have about half; very old ones up to twice.</p>",
+   "notes": "<p>Hit points are shown for an adult (10 dice × 4). Set them for the dragon's age: dice × 1 to 6. Weapon modifiers by type of attack (water, fire, lightning, air, earth) are in Book II p.12.</p>"
+  }
+ },
+ {
+  "name": "Golden Dragon",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 2,
+   "armorCol": "",
+   "move": "9/24",
+   "hd": "11",
+   "hp": {
+    "value": 44,
+    "max": 44
+   },
+   "numberAppearing": "1-4",
+   "lair": "60%",
+   "treasure": "Type H",
+   "alignment": "Law",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "dragon",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Breath: Fire or gas, As red or green; 3 times a day",
+   "source": "Book II p.11-14",
+   "description": "<p>Breath: fire or gas, As red or green. Hit dice 10-12; talks / found sleeping: 100% / 10%. Can live anywhere; the most intelligent dragons. They use spells up to 6th level, gaining a level per age category, with one spell per hit die. The only lawful dragons; they often appear as humans or in other guises and seldom serve anyone.</p><p>A dragon can breathe three times a day; roll 2d6 each round: 6 or less it bites, 7 or more it breathes. Cones start 1/2\" wide at the mouth; lines start at the height of the head; clouds reach from the ground to 3\" high. Breath does as much damage as the dragon has hit points (half on a saving throw).</p><p>Age (d6) sets the value of each hit die and of the breath: 1 very young (1-5 years) 1 per die; 2 young (6-15) 2; 3 sub-adult (16-25) 3; 4 adult (26-75) 4; 5 old (76-100) 5; 6 very old (100+) 6. Most dragons are of middling size: 20% small and 20% very large.</p><p>A sleeping dragon can be attacked with a free melee round at +2 to hit. Attacks may be made to subdue (announced before melee, at most eight man-sized attackers): each round, total subduing points over the dragon's hit points as a percentage; a percentile roll at or under it means the dragon is subdued. A subdued dragon sells for 500-1,000 gold per hit point (d6: 1 = 500, 2 = 600 ...).</p><p>Two dragons are a mated pair of at least adult age; three or four are a family of two adults and one or two very young. Very young and young dragons seldom have treasure; sub-adults have about half; very old ones up to twice.</p>",
+   "notes": "<p>Hit points are shown for an adult (11 dice × 4). Set them for the dragon's age: dice × 1 to 6. Weapon modifiers by type of attack (water, fire, lightning, air, earth) are in Book II p.12.</p>"
+  }
+ },
+ {
+  "name": "Gargoyles",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "9/15",
+   "hd": "4",
+   "hp": {
+    "value": 14,
+    "max": 14
+   },
+   "numberAppearing": "2-20",
+   "lair": "25%",
+   "treasure": "Type C",
+   "alignment": "Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "magic",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.14",
+   "description": "<p>Reptilian beasts with horns, talons, fangs and bat wings, often two-legged. Hostile; 75% attack without provocation, even other chaotic creatures. At least semi-intelligent, they act with forethought and planning. Only magic weapons or attacks affect them.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Werewolf",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Lycanthropes",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "15",
+   "hd": "4",
+   "hp": {
+    "value": 14,
+    "max": 14
+   },
+   "numberAppearing": "2-20",
+   "lair": "15%",
+   "treasure": "Type C",
+   "alignment": "Neutrality or Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "lycanthrope",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "silver",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.14-15",
+   "description": "<p>Only silver or magic weapons and attacks affect lycanthropes. Packs are 2-4; family packs 5-8 (two adults, the rest young of half to nine-tenths growth). Groups of 8-20 are two-thirds likely to be packs. If the young are attacked the female fights at triple value for four rounds, then at half; if the female is attacked her mate fights at double value. When the adults are killed, young under nine-tenths grown are subdued; the rest fight to the death.</p><p>Anyone seriously wounded (about half their hit points) becomes the same kind of lycanthrope in 2-24 days unless a cleric casts Cure Disease.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Wereboar",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Lycanthropes",
+  "system": {
+   "ac": 4,
+   "armorCol": "",
+   "move": "12",
+   "hd": "4+1",
+   "hp": {
+    "value": 15,
+    "max": 15
+   },
+   "numberAppearing": "2-20",
+   "lair": "15%",
+   "treasure": "Type C",
+   "alignment": "Neutrality or Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "lycanthrope",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "silver",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.14-15",
+   "description": "<p>Only silver or magic weapons and attacks affect lycanthropes. Packs are 2-4; family packs 5-8 (two adults, the rest young of half to nine-tenths growth). Groups of 8-20 are two-thirds likely to be packs. If the young are attacked the female fights at triple value for four rounds, then at half; if the female is attacked her mate fights at double value. When the adults are killed, young under nine-tenths grown are subdued; the rest fight to the death.</p><p>Anyone seriously wounded (about half their hit points) becomes the same kind of lycanthrope in 2-24 days unless a cleric casts Cure Disease.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Weretiger",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Lycanthropes",
+  "system": {
+   "ac": 3,
+   "armorCol": "",
+   "move": "12",
+   "hd": "5",
+   "hp": {
+    "value": 18,
+    "max": 18
+   },
+   "numberAppearing": "2-20",
+   "lair": "15%",
+   "treasure": "Type C",
+   "alignment": "Neutrality or Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "lycanthrope",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "silver",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.14-15",
+   "description": "<p>Only silver or magic weapons and attacks affect lycanthropes. Packs are 2-4; family packs 5-8 (two adults, the rest young of half to nine-tenths growth). Groups of 8-20 are two-thirds likely to be packs. If the young are attacked the female fights at triple value for four rounds, then at half; if the female is attacked her mate fights at double value. When the adults are killed, young under nine-tenths grown are subdued; the rest fight to the death.</p><p>Anyone seriously wounded (about half their hit points) becomes the same kind of lycanthrope in 2-24 days unless a cleric casts Cure Disease.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Werebear",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Lycanthropes",
+  "system": {
+   "ac": 2,
+   "armorCol": "",
+   "move": "9",
+   "hd": "6",
+   "hp": {
+    "value": 21,
+    "max": 21
+   },
+   "numberAppearing": "2-20",
+   "lair": "15%",
+   "treasure": "Type C",
+   "alignment": "Law or Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "lycanthrope",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "silver",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.14-15",
+   "description": "<p>Only silver or magic weapons and attacks affect lycanthropes. Packs are 2-4; family packs 5-8 (two adults, the rest young of half to nine-tenths growth). Groups of 8-20 are two-thirds likely to be packs. If the young are attacked the female fights at triple value for four rounds, then at half; if the female is attacked her mate fights at double value. When the adults are killed, young under nine-tenths grown are subdued; the rest fight to the death.</p><p>Anyone seriously wounded (about half their hit points) becomes the same kind of lycanthrope in 2-24 days unless a cleric casts Cure Disease.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Purple Worm",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 6,
+   "armorCol": "",
+   "move": "6",
+   "hd": "15",
+   "hp": {
+    "value": 52,
+    "max": 52
+   },
+   "numberAppearing": "1-4",
+   "lair": "25%",
+   "treasure": "Type D",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "never",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Swallows on a high hit; poison sting",
+   "source": "Book II p.15",
+   "description": "<p>Huge, hungry worms up to 50 feet long and 10 feet thick, just under the surface nearly everywhere. A poison sting in the tail; the mouth is worse, swallowing up to ogre-size foes whole. A hit that scores more than 20% over the minimum needed, or 100% in any case, means the victim is swallowed: dead in six turns, digested beyond recovery in twelve. They never check morale and always attack.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Sea Monster",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 2,
+   "armorCol": "",
+   "move": "Variable",
+   "hd": "15",
+   "hp": {
+    "value": 52,
+    "max": 52
+   },
+   "numberAppearing": "Variable",
+   "lair": "—",
+   "treasure": "Referee's choice",
+   "alignment": "Neutrality",
+   "damage": "3d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.15",
+   "description": "<p>Mostly for show, though they may guard treasure. The typical sea monster is the size of a purple worm, and larger ones are two or three times that. A book on prehistoric life is a good guide. A hit does 3 or 4 dice of damage.</p>",
+   "notes": "<p>Book II leaves armor class, move and hit dice to the referee; the values here are placeholders to change.</p>"
+  }
+ },
+ {
+  "name": "Minotaur",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Dragons and Fantastic Beasts",
+  "system": {
+   "ac": 6,
+   "armorCol": "",
+   "move": "12",
+   "hd": "6",
+   "hp": {
+    "value": 21,
+    "max": 21
+   },
+   "numberAppearing": "1-8",
+   "lair": "10%",
+   "treasure": "Type C",
+   "alignment": "Neutrality or Chaos",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "never",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.15",
+   "description": "<p>A bull-headed man, larger than human and a man-eater. Minotaurs never check morale, always attack, and pursue as long as their prey is in sight.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Centaurs",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Folk of the Wild",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "18",
+   "hd": "4",
+   "hp": {
+    "value": 14,
+    "max": 14
+   },
+   "numberAppearing": "2-20",
+   "lair": "5%",
+   "treasure": "Type A",
+   "alignment": "Law or Neutrality",
+   "damage": "1d6",
+   "weapon": "morningStar",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Attacks as a man and as a medium horse",
+   "source": "Book II p.15",
+   "description": "<p>At worst semi-intelligent, so always armed: half carry clubs (equal to morning stars), a quarter lance-like spears, and the rest composite bows (foot type). In melee a centaur attacks twice, once as a man and once as a medium horse. Their glens hide 1-6 more males, twice as many females as males, and young equal to the males; females and young do not fight except to save their lives.</p>",
+   "notes": "<p>Set the weapon class for the centaur in hand: morning star (clubs), spear, or use a composite bow.</p>"
+  }
+ },
+ {
+  "name": "Unicorn",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Folk of the Wild",
+  "system": {
+   "ac": 2,
+   "armorCol": "",
+   "move": "24",
+   "hd": "4",
+   "hp": {
+    "value": 14,
+    "max": 14
+   },
+   "numberAppearing": "1-4",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Law",
+   "damage": "1d6",
+   "weapon": "lance",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Saves as an 11th-level magic-user; Dimension Door once a day",
+   "source": "Book II p.15",
+   "description": "<p>Only a maiden of pure and noble heart may approach; maiden-warriors may ride them. They avoid humans unless pressed. A unicorn fights as a lance on its first charge, then as a spear and heavy horse. It resists magic as an 11th-level magic-user, senses enemies at 24\", and once a day can carry itself and its rider up to 36\" as a Dimension Door.</p>",
+   "notes": "<p>After the first charge change the weapon class to spear.</p>"
+  }
+ },
+ {
+  "name": "Nixies",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Folk of the Wild",
+  "system": {
+   "ac": 7,
+   "armorCol": "",
+   "move": "12",
+   "hd": "1",
+   "hp": {
+    "value": 4,
+    "max": 4
+   },
+   "numberAppearing": "10-100",
+   "lair": "100%",
+   "treasure": "Type B",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "dagger",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Charm Person per 10 nixies; 10-100 fish",
+   "source": "Book II p.15-16",
+   "description": "<p>Water sprites who lure humans under the water to serve them for a year. For every 10 nixies, one Charm Person is cast at a person within 3\" of the lair; the charmed walk into the water and stay a year. Dispel Magic has a 75% chance of freeing them before they go under. Nixies carry daggers and javelins (6\" throwing range), and in water bring a school of 10-100 large fierce fish that attack on command; flame keeps the fish back but not the nixies.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Pixies",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Folk of the Wild",
+  "system": {
+   "ac": 6,
+   "armorCol": "",
+   "move": "9/18",
+   "hd": "1",
+   "hp": {
+    "value": 4,
+    "max": 4
+   },
+   "numberAppearing": "10-100",
+   "lair": "25%",
+   "treasure": "Type C",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Invisible",
+   "source": "Book II p.16",
+   "description": "<p>Air sprites, naturally invisible to human eyes, so they attack while staying invisible. They can be seen clearly only by magic; dragons and high-level fighters are aware of them.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Dryads",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Folk of the Wild",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "12",
+   "hd": "2",
+   "hp": {
+    "value": 7,
+    "max": 7
+   },
+   "numberAppearing": "1-6",
+   "lair": "20%",
+   "treasure": "Type D",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "Charm Person (+10%)",
+   "source": "Book II p.16",
+   "description": "<p>Beautiful tree sprites, each bound to its tree and never more than 24\" from it. Shy and non-violent, they have a powerful Charm Person (+10% chance of success), and 90% of those who approach or follow one have it cast on them. Anyone charmed by a dryad never returns from the forest. They know the woods around them exactly.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Gnomes",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Folk of the Wild",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "6",
+   "hd": "1",
+   "hp": {
+    "value": 4,
+    "max": 4
+   },
+   "numberAppearing": "40-400",
+   "lair": "60%",
+   "treasure": "Type C",
+   "alignment": "Law or Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.16",
+   "description": "<p>A little smaller than dwarves, with longer beards. They live in hills and lowland burrows rather than mountains, and are more reclusive than dwarves, whom they otherwise resemble.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Dwarves",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Folk of the Wild",
+  "system": {
+   "ac": 4,
+   "armorCol": "",
+   "move": "6",
+   "hd": "1",
+   "hp": {
+    "value": 4,
+    "max": 4
+   },
+   "numberAppearing": "40-400",
+   "lair": "50%",
+   "treasure": "Type G",
+   "alignment": "Law or Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.16",
+   "description": "<p>Being small, they are hard for clumsy monsters such as ogres and giants to hit: such monsters do only half damage to them. One fighter above the ordinary for every 40, of level 1-6 (a six-sided die); in the lair 1-2 = 3rd, 3-4 = 4th, 5 = 5th, 6 = 6th. For every level such a dwarf has a 10% chance of a magic shield, magic armor, or a magic sword (die 1-4) or hammer (5-6). They may keep tame beasts (bears, wolves) as part of their defenses.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Elves",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Folk of the Wild",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "12",
+   "hd": "1+1",
+   "hp": {
+    "value": 5,
+    "max": 5
+   },
+   "numberAppearing": "30-300",
+   "lair": "25%",
+   "treasure": "Type E",
+   "alignment": "Law or Neutrality",
+   "damage": "1d6",
+   "weapon": "sword",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.16",
+   "description": "<p>Woodland and meadowland elves. For every 50 there is one of greater ability: roll a four-sided die for fighting level and a six-sided die for magical level, counting 1s as 2s and a magical 6 as 5. For every 100 there is a Hero/Warlock. Half carry bows and half spears, and all have swords. They move silently and are nearly invisible in their gray-green cloaks. Elves with magic weapons add one pip to each damage die (2-7). On foot they can move, shoot and move again; mounted they cannot.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Treants",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Folk of the Wild",
+  "system": {
+   "ac": 2,
+   "armorCol": "",
+   "move": "6",
+   "hd": "8",
+   "hp": {
+    "value": 28,
+    "max": 28
+   },
+   "numberAppearing": "2-20",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Law",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "treant",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.16",
+   "description": "<p>Tree-like beings found only in forests. Within 6\" of a tree a treant can make it move 3\" a turn and fight, each treant commanding up to two trees. Lawful, but slow to involve themselves in affairs that do not concern them.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Pegasi",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Folk of the Wild",
+  "system": {
+   "ac": 6,
+   "armorCol": "",
+   "move": "24/48",
+   "hd": "2+2",
+   "hp": {
+    "value": 9,
+    "max": 9
+   },
+   "numberAppearing": "1-12",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Law",
+   "damage": "1d6",
+   "weapon": "flail",
+   "fightsAs": 0,
+   "rolls": 2,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.17",
+   "description": "<p>Winged horses, wild, shy and hard to capture. They serve only lawful characters, and once captured are equal to any horse in battle, fighting as heavy horses.</p>",
+   "notes": "<p>A heavy horse attacks as two flails on the Man-to-Man table (miniatures rules p.25), so two rolls with the flail line are set.</p>"
+  }
+ },
+ {
+  "name": "Hippogriffs",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Folk of the Wild",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "18/36",
+   "hd": "3+1",
+   "hp": {
+    "value": 11,
+    "max": 11
+   },
+   "numberAppearing": "2-16",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Law",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.17",
+   "description": "<p>Fierce fighters that attack with hooves and sharp beaks. Otherwise like pegasi, though the two do not herd together and usually fight each other.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Rocs",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Folk of the Wild",
+  "system": {
+   "ac": 4,
+   "armorCol": "",
+   "move": "6/48",
+   "hd": "6",
+   "hp": {
+    "value": 21,
+    "max": 21
+   },
+   "numberAppearing": "1-20",
+   "lair": "20%",
+   "treasure": "Type I",
+   "alignment": "Law or Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "roc",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.17",
+   "description": "<p>Large fierce birds; these figures are for the small variety, and the largest should be doubled or trebled. They nest in the highest mountains; in the nest there is a 50% chance of 1-6 young (eggs, chicks or fledglings), which can be tamed as steeds. Adults are always hostile if young are present; otherwise hostile only to chaotic and neutral characters, ignoring (80%) or befriending (20%) lawful ones who keep their distance.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Griffons",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Folk of the Wild",
+  "system": {
+   "ac": 3,
+   "armorCol": "",
+   "move": "12/30",
+   "hd": "7",
+   "hp": {
+    "value": 24,
+    "max": 24
+   },
+   "numberAppearing": "2-16",
+   "lair": "10%",
+   "treasure": "Type E",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "roc",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.18",
+   "description": "<p>The most prized of steeds: swift, loyal and fierce. They love horse flesh above all, so griffons and horses cannot be brought within 36\" of each other. Wild griffons attack anyone near with little provocation, especially near their lair.</p>",
+   "notes": "<p>The miniatures rules treat a griffon as a roc (Chimerea entry).</p>"
+  }
+ },
+ {
+  "name": "Invisible Stalker",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Conjured Beings",
+  "system": {
+   "ac": 3,
+   "armorCol": "",
+   "move": "12",
+   "hd": "8",
+   "hp": {
+    "value": 28,
+    "max": 28
+   },
+   "numberAppearing": "Conjured",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Not given",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.18",
+   "description": "<p>Created by the 6th-level spell, from a caster or a scroll. A faultless tracker that follows until its mission is done, then returns to its own non-dimension; it must be destroyed by attack to be stopped, though Dispel Magic also works. It resents long service (guarding someone for a month or a year) and will keep the letter of such orders while twisting their spirit: for example, carrying its master off to its own plane in suspended animation, which happens when 12 is rolled on 2d6, checked daily or weekly.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Air Elemental",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Conjured Beings",
+  "system": {
+   "ac": 2,
+   "armorCol": "",
+   "move": "36 (flying only)",
+   "hd": "16",
+   "hp": {
+    "value": 56,
+    "max": 56
+   },
+   "numberAppearing": "1",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Not given",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "elemental",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "magic",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.18-19",
+   "description": "<p>Flies only, 36\". In aerial combat +1 damage per hit. Can become a whirlwind (one full turn to form or dissolve), a cone 3\" across at the base and 6\" at the top, as high in inches as its hit dice, sweeping away all creatures under two hit dice.</p><p>Conjured elementals have 16 hit dice, those from devices (medallions, stones, gems, bracelets) 12, and those from staves 8. Only one of each kind can be brought into being each day. Only magical weapons or attacks affect elementals; normal men cannot hit them unless magically armed.</p><p>The summoner must keep his whole attention on an elemental to control it; being attacked, moving or doing anything else may break control. Control lost is never regained: the elemental goes straight for its summoner, attacking anything in its way.</p>",
+   "notes": "<p>For a device elemental set hit dice 12; for a staff elemental, 8.</p>"
+  }
+ },
+ {
+  "name": "Earth Elemental",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Conjured Beings",
+  "system": {
+   "ac": 2,
+   "armorCol": "",
+   "move": "6",
+   "hd": "16",
+   "hp": {
+    "value": 56,
+    "max": 56
+   },
+   "numberAppearing": "1",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Not given",
+   "damage": "3d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "elemental",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "magic",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.18-19",
+   "description": "<p>Moves 6\" and cannot cross water. Does 3d6 to anything standing on the earth and 2d6 to others, and batters walls like a super ram (3d6).</p><p>Conjured elementals have 16 hit dice, those from devices (medallions, stones, gems, bracelets) 12, and those from staves 8. Only one of each kind can be brought into being each day. Only magical weapons or attacks affect elementals; normal men cannot hit them unless magically armed.</p><p>The summoner must keep his whole attention on an elemental to control it; being attacked, moving or doing anything else may break control. Control lost is never regained: the elemental goes straight for its summoner, attacking anything in its way.</p>",
+   "notes": "<p>For a device elemental set hit dice 12; for a staff elemental, 8.</p>"
+  }
+ },
+ {
+  "name": "Fire Elemental",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Conjured Beings",
+  "system": {
+   "ac": 2,
+   "armorCol": "",
+   "move": "12",
+   "hd": "16",
+   "hp": {
+    "value": 56,
+    "max": 56
+   },
+   "numberAppearing": "1",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Not given",
+   "damage": "2d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "elemental",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "magic",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.18-19",
+   "description": "<p>Moves 12\" and cannot cross water. Does 2d6 to opponents that do not use fire and 1d6+1 to those that do (Book II writes 'one die −1 (2-7)'; 2-7 is one die +1). Sets flammable things alight. Called from a large, hot fire.</p><p>Conjured elementals have 16 hit dice, those from devices (medallions, stones, gems, bracelets) 12, and those from staves 8. Only one of each kind can be brought into being each day. Only magical weapons or attacks affect elementals; normal men cannot hit them unless magically armed.</p><p>The summoner must keep his whole attention on an elemental to control it; being attacked, moving or doing anything else may break control. Control lost is never regained: the elemental goes straight for its summoner, attacking anything in its way.</p>",
+   "notes": "<p>For a device elemental set hit dice 12; for a staff elemental, 8.</p>"
+  }
+ },
+ {
+  "name": "Water Elemental",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Conjured Beings",
+  "system": {
+   "ac": 2,
+   "armorCol": "",
+   "move": "6/18 in water",
+   "hd": "16",
+   "hp": {
+    "value": 56,
+    "max": 56
+   },
+   "numberAppearing": "1",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Not given",
+   "damage": "2d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "elemental",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "magic",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.18-19",
+   "description": "<p>Must stay within 6\" of water. Moves 18\" in water, 6\" out of it. Does 2d6 in water and 1d6 out of it. Called from a pond, stream or larger body of water.</p><p>Conjured elementals have 16 hit dice, those from devices (medallions, stones, gems, bracelets) 12, and those from staves 8. Only one of each kind can be brought into being each day. Only magical weapons or attacks affect elementals; normal men cannot hit them unless magically armed.</p><p>The summoner must keep his whole attention on an elemental to control it; being attacked, moving or doing anything else may break control. Control lost is never regained: the elemental goes straight for its summoner, attacking anything in its way.</p>",
+   "notes": "<p>For a device elemental set hit dice 12; for a staff elemental, 8.</p>"
+  }
+ },
+ {
+  "name": "Djinni",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Conjured Beings",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "9/24",
+   "hd": "7+1",
+   "hp": {
+    "value": 25,
+    "max": 25
+   },
+   "numberAppearing": "—",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Not given",
+   "damage": "2d6-1",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "elemental",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.19",
+   "description": "<p>Aerial creatures without the powers of the fairy tales. They fight as giants with −1 on damage (1-11 points). They can carry 6,000 coins' weight walking, or flying for short spells. They create sound food and drink, cloth and wooden things that last, and metal things that do not (the harder the metal the shorter its life: djinn gold lasts one day). They create illusions that last until touched or dispelled without concentration, form a whirlwind 1\" across at the base, 2\" at the top and 3\" high, and can become invisible or gaseous.</p>",
+   "notes": "<p>Damage 2d6 − 1 gives 1-11, as Book II states.</p>"
+  }
+ },
+ {
+  "name": "Efreeti",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Conjured Beings",
+  "system": {
+   "ac": 3,
+   "armorCol": "",
+   "move": "9/24",
+   "hd": "10",
+   "hp": {
+    "value": 35,
+    "max": 35
+   },
+   "numberAppearing": "—",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Tends to Chaos",
+   "damage": "2d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "elemental",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.19",
+   "description": "<p>Like djinn but based in fire, and usually chaotic; their fabled home is the City of Brass, and they are enemies of the djinn. They do giant's damage (2d6), carry up to 10,000 coins' weight, can create a Wall of Fire and set things alight. One bound in a bottle serves for 1,001 days.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Ochre Jelly",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Clean-up Crew",
+  "system": {
+   "ac": 8,
+   "armorCol": "",
+   "move": "3",
+   "hd": "5",
+   "hp": {
+    "value": 18,
+    "max": 18
+   },
+   "numberAppearing": "1",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Not given",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.19",
+   "description": "<p>A giant amoeba. Fire or cold kill it; weapons and lightning only split it into smaller jellies. It does not harm stone or metal but destroys wood, and does one die of damage per turn it touches bare flesh. It seeps easily through small cracks.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Black Pudding",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Clean-up Crew",
+  "system": {
+   "ac": 6,
+   "armorCol": "",
+   "move": "6",
+   "hd": "10",
+   "hp": {
+    "value": 35,
+    "max": 35
+   },
+   "numberAppearing": "1",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Not given",
+   "damage": "3d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.19",
+   "description": "<p>Not affected by cold. Chops and lightning split it into smaller puddings; fire kills it. It dissolves wood, corrodes metal fairly fast, leaves stone alone, and does three dice of damage to bare flesh. An armored character who runs through one has the foot and leg pieces of his armor eaten so they fall off the next turn. It passes through small openings and moves as easily on ceilings as on floors.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Green Slime",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Clean-up Crew",
+  "system": {
+   "ac": 9,
+   "armorCol": "none",
+   "move": "0",
+   "hd": "2",
+   "hp": {
+    "value": 7,
+    "max": 7
+   },
+   "numberAppearing": "—",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Not given",
+   "damage": "0",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.20",
+   "description": "<p>A stationary hazard. Fire or cold kill it; lightning and weapons do not. It eats wood and metal but not stone. It sticks to flesh, gets through in one turn and then turns the flesh into green slime. It cannot be scraped off: whatever it touches must be thrown away or cut free. Cure Disease kills and removes it, even on flesh.</p>",
+   "notes": "<p>Book II gives no armor class or move; it does not attack.</p>"
+  }
+ },
+ {
+  "name": "Gray Ooze",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Clean-up Crew",
+  "system": {
+   "ac": 8,
+   "armorCol": "",
+   "move": "1",
+   "hd": "3",
+   "hp": {
+    "value": 10,
+    "max": 10
+   },
+   "numberAppearing": "—",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Not given",
+   "damage": "2d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.20",
+   "description": "<p>Looks like wet stone and is hard to spot. Harmless weapons do not split it; only lightning and weapon cuts harm it, as it is immune to cold and fire. It leaves wood and stone alone but corrodes metal as fast as a black pudding, and does two dice of damage per turn to bare flesh.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Yellow Mold",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Clean-up Crew",
+  "system": {
+   "ac": 9,
+   "armorCol": "",
+   "move": "0",
+   "hd": "1",
+   "hp": {
+    "value": 4,
+    "max": 4
+   },
+   "numberAppearing": "—",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Not given",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.20",
+   "description": "<p>A deadly underground fungus that only fire destroys. It harms wood and flesh (one die of damage on bare skin) but not metal or stone. Rough contact has a 50% chance of bursting it into a 1\" × 1\" cloud of choking spores: everyone inside must save against poison or die.</p>",
+   "notes": "<p>Book II gives no armor class, move or hit dice.</p>"
+  }
+ },
+ {
+  "name": "Light Horse",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Animals",
+  "system": {
+   "ac": 7,
+   "armorCol": "horse",
+   "move": "24",
+   "hd": "2",
+   "hp": {
+    "value": 7,
+    "max": 7
+   },
+   "numberAppearing": "—",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "mace",
+   "fightsAs": 0,
+   "rolls": 1,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.20",
+   "description": "<p>Carries 3,000 coins' weight. War horses melee as the miniatures rules describe: a light horse attacks footmen as one mace, from the second round. Horses panic at raging fire and strange smells, those trained for battle less so.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Medium Horse",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Animals",
+  "system": {
+   "ac": 7,
+   "armorCol": "horse",
+   "move": "18",
+   "hd": "2+1",
+   "hp": {
+    "value": 8,
+    "max": 8
+   },
+   "numberAppearing": "—",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "mace",
+   "fightsAs": 0,
+   "rolls": 2,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.20",
+   "description": "<p>Carries 3,750 coins' weight. Attacks footmen as two maces, from the second round.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Heavy Horse",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Animals",
+  "system": {
+   "ac": 7,
+   "armorCol": "horse",
+   "move": "12",
+   "hd": "3",
+   "hp": {
+    "value": 10,
+    "max": 10
+   },
+   "numberAppearing": "—",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "flail",
+   "fightsAs": 0,
+   "rolls": 2,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.20",
+   "description": "<p>Carries 4,500 coins' weight. Attacks footmen as two flails, from the second round.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Draft Horse",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Animals",
+  "system": {
+   "ac": 7,
+   "armorCol": "horse",
+   "move": "12",
+   "hd": "2+1",
+   "hp": {
+    "value": 8,
+    "max": 8
+   },
+   "numberAppearing": "—",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.20",
+   "description": "<p>Carries 4,500 coins' weight.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Mule",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Animals",
+  "system": {
+   "ac": 7,
+   "armorCol": "horse",
+   "move": "12",
+   "hd": "2+1",
+   "hp": {
+    "value": 8,
+    "max": 8
+   },
+   "numberAppearing": "—",
+   "lair": "Nil",
+   "treasure": "Nil",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.20",
+   "description": "<p>Carries 3,500 coins' weight. Only mules are agile enough to take into dungeons.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Small Insect or Animal",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Animals",
+  "system": {
+   "ac": 8,
+   "armorCol": "",
+   "move": "Variable",
+   "hd": "1",
+   "hp": {
+    "value": 4,
+    "max": 4
+   },
+   "numberAppearing": "6-36",
+   "lair": "—",
+   "treasure": "—",
+   "alignment": "Neutrality",
+   "damage": "1d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.20",
+   "description": "<p>Wolves, centipedes, snakes, spiders and the like. Any hit kills the smaller ones; larger beasts such as wolves get one hit die. Generally armor class 8.</p>",
+   "notes": ""
+  }
+ },
+ {
+  "name": "Large Insect or Animal",
+  "type": "monster",
+  "img": "icons/svg/skull.svg",
+  "folder": "Animals",
+  "system": {
+   "ac": 5,
+   "armorCol": "",
+   "move": "Variable",
+   "hd": "6",
+   "hp": {
+    "value": 21,
+    "max": 21
+   },
+   "numberAppearing": "2-16",
+   "lair": "—",
+   "treasure": "—",
+   "alignment": "Neutrality",
+   "damage": "3d6",
+   "weapon": "",
+   "fightsAs": 0,
+   "rolls": 0,
+   "fct": "",
+   "trueTroll": false,
+   "clumsy": false,
+   "hitOnlyBy": "",
+   "attackBonus": 0,
+   "defenseBonus": 0,
+   "morale": {
+    "type": "custom",
+    "score": 0
+   },
+   "saveAs": {
+    "cls": "fighter",
+    "level": 0
+   },
+   "special": "",
+   "source": "Book II p.20",
+   "description": "<p>Giant ants, prehistoric monsters and the like. Armor class anything from 8 to 2; hit dice from 2 up to about 20 (a tyrannosaurus). Damage 2-4 dice.</p>",
+   "notes": "<p>Placeholder statistics within Book II's ranges; set them for the creature.</p>"
+  }
+ }
+]

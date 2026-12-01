@@ -1,0 +1,155 @@
+/* =====================================================================
+   0e FRPG: brown booklet stock, typewriter-era ink, boxed sections.
+   ===================================================================== */
+@font-face { font-family: "IM Fell English SC"; src: url("../fonts/IMFeENsc28P.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "IM Fell English"; src: url("../fonts/IMFeENrm28P.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "IM Fell English"; font-style: italic; src: url("../fonts/IMFeENit28P.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url("../fonts/AlegreyaSans-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url("../fonts/AlegreyaSans-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; font-style: italic; src: url("../fonts/AlegreyaSans-Italic.ttf") format("truetype"); font-display: swap; }
+
+.frpg0e, .frpg0e-card, .frpg0e-dialog, .frpg0e-tools {
+  --kraft: #e6d3ae;
+  --kraft-2: #dcc497;
+  --kraft-3: #cdb07c;
+  --ink: #2a1d10;
+  --ink-2: #5b4630;
+  --ink-3: #8a7152;
+  --rule: #a88a5c;
+  --rule-strong: #3d2a16;
+  --oxblood: #7d2318;
+  --kill: #2f5a2c;
+  --head: "IM Fell English SC", "IM Fell English", Georgia, serif;
+  --serif: "IM Fell English", Georgia, serif;
+  --body: "Alegreya Sans", "Signika", sans-serif;
+}
+
+.application.frpg0e .window-content {
+  background: var(--kraft);
+  background-image: radial-gradient(ellipse at 15% 0%, rgba(255,255,255,.35), transparent 60%), radial-gradient(ellipse at 100% 100%, rgba(90,60,20,.12), transparent 55%);
+  color: var(--ink); font-family: var(--body); font-size: 13px; padding: 0;
+}
+.application.frpg0e .window-header { background: #3a2817; color: #f1e4c8; border-bottom: 2px solid var(--oxblood); }
+.frpg0e .zero-sheet { display: flex; flex-direction: column; height: 100%; }
+.frpg0e .tab-scroll { flex: 1; overflow-y: auto; padding: 10px 14px 16px; }
+
+.frpg0e input[type="text"], .frpg0e input[type="number"], .frpg0e select {
+  background: transparent; color: var(--ink); border: none; border-bottom: 1px solid var(--rule); border-radius: 0;
+  height: 22px; padding: 0 2px; font-family: var(--body); font-size: 13px; box-shadow: none;
+}
+.frpg0e input:focus, .frpg0e select:focus { outline: none; border-bottom-color: var(--oxblood); background: rgba(255,255,255,.35); box-shadow: none; }
+.frpg0e input[type="number"] { text-align: center; }
+.frpg0e select option { color: #111; background: #fff; }
+.frpg0e input[type="checkbox"] { accent-color: var(--oxblood); margin: 0 4px 0 0; width: 14px; height: 14px; }
+
+/* header */
+.frpg0e .sheet-head { display: grid; grid-template-columns: 84px 1fr auto; gap: 12px; align-items: center; padding: 10px 14px; border-bottom: 2px solid var(--rule-strong); background: var(--kraft-2); }
+.frpg0e .sheet-head.item-head { grid-template-columns: 52px 1fr; }
+.frpg0e .portrait { width: 84px; height: 84px; object-fit: cover; border: 2px solid var(--rule-strong); background: var(--kraft); cursor: pointer; }
+.frpg0e .portrait.small { width: 52px; height: 52px; }
+.frpg0e .char-name { width: 100%; font-family: var(--head) !important; font-size: 26px !important; height: 34px !important; border-bottom: 2px solid var(--rule-strong) !important; letter-spacing: .02em; }
+.frpg0e .head-fields { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+.frpg0e .title-line { margin-top: 5px; font-family: var(--serif); font-size: 15px; }
+.frpg0e .muted, .frpg0e .hint { color: var(--ink-3); font-size: 12px; }
+.frpg0e .fld { display: flex; flex-direction: column; gap: 1px; min-width: 110px; flex: 1; }
+.frpg0e .fld.narrow { min-width: 60px; flex: 0 0 auto; }
+.frpg0e .fld > span { font-size: 10px; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-2); }
+.frpg0e .fld output { height: 22px; line-height: 22px; border-bottom: 1px dotted var(--rule); }
+.frpg0e .vitals { display: flex; gap: 10px; }
+.frpg0e .vital { border: 2px solid var(--rule-strong); padding: 6px 10px; text-align: center; background: var(--kraft); min-width: 110px; }
+.frpg0e .vital-label { display: block; font-family: var(--head); font-size: 13px; color: var(--oxblood); }
+.frpg0e .hp-pair { display: flex; align-items: center; justify-content: center; gap: 4px; }
+.frpg0e .hp-pair input { width: 44px; font-size: 20px; height: 28px; font-weight: 700; }
+.frpg0e .ac-value { display: block; font-size: 26px; font-weight: 700; line-height: 1; }
+.frpg0e .ac-sub { font-size: 11px; color: var(--ink-2); }
+
+/* tabs */
+.frpg0e .sheet-tabs { display: flex; gap: 2px; padding: 0 12px; border-bottom: 1px solid var(--rule-strong); background: var(--kraft-3); }
+.frpg0e .sheet-tabs a { padding: 5px 14px; font-family: var(--head); font-size: 15px; color: var(--ink-2); cursor: pointer; border: 1px solid transparent; border-bottom: none; }
+.frpg0e .sheet-tabs a.active { background: var(--kraft); color: var(--ink); border-color: var(--rule-strong); margin-bottom: -1px; }
+.frpg0e .tab-body { display: none; }
+.frpg0e .tab-body.active { display: block; }
+
+/* boxes */
+.frpg0e .box { border: 1px solid var(--rule-strong); padding: 6px 10px 8px; margin-bottom: 10px; background: rgba(255,255,255,.12); }
+.frpg0e .box h3 { font-family: var(--head); font-size: 16px; color: var(--oxblood); border-bottom: 1px solid var(--rule); margin: 0 0 6px; padding-bottom: 2px; display: flex; align-items: center; gap: 8px; }
+.frpg0e .box h3 .add, .frpg0e h4 .add { margin-left: auto; color: var(--ink-2); font-size: 12px; cursor: pointer; }
+.frpg0e .box h4 { font-family: var(--serif); font-size: 14px; margin: 6px 0 2px; display: flex; gap: 8px; align-items: baseline; }
+.frpg0e .cols-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.frpg0e .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; margin-bottom: 6px; }
+.frpg0e .elf-mu { border-top: 1px dashed var(--rule); padding-top: 6px; }
+.frpg0e .warn { color: var(--oxblood); font-weight: 700; font-size: 12px; }
+.frpg0e .check { display: flex; align-items: center; gap: 2px; font-size: 12px; margin: 3px 0; }
+.frpg0e .checks { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 4px 0; }
+.frpg0e .checks label { display: flex; align-items: center; font-size: 12px; }
+.frpg0e .cap-big { font-family: var(--head); font-size: 22px; margin: 2px 0 4px; }
+.frpg0e dl.kv { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin: 0; }
+.frpg0e dl.kv dt { font-weight: 700; color: var(--ink-2); font-size: 12px; }
+.frpg0e dl.kv dd { margin: 0; font-size: 12px; }
+.frpg0e details summary { cursor: pointer; font-size: 12px; color: var(--ink-2); margin-top: 6px; }
+
+.frpg0e table { width: 100%; border-collapse: collapse; margin: 0; background: transparent; border: none; }
+.frpg0e table th, .frpg0e table td { padding: 2px 4px; border-bottom: 1px dotted var(--rule); text-align: left; background: transparent; }
+.frpg0e table thead th { font-size: 10px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-2); border-bottom: 1px solid var(--rule-strong); }
+.frpg0e table tr:nth-child(odd) { background: transparent; }
+.frpg0e td.num { text-align: center; width: 54px; }
+.frpg0e td.num input { width: 44px; }
+.frpg0e td.note { font-size: 11px; color: var(--ink-2); }
+.frpg0e table.abilities th { width: 110px; font-family: var(--serif); font-weight: 400; font-size: 14px; }
+.frpg0e table.abilities input { width: 40px; font-size: 16px; font-weight: 700; }
+.frpg0e table.saves th { font-weight: 400; font-size: 12px; }
+.frpg0e table.saves td.num { font-size: 16px; font-weight: 700; }
+.frpg0e .icon { width: 24px; height: 24px; border: none; }
+.frpg0e td.use { white-space: nowrap; }
+.frpg0e button.mini { width: 26px; height: 22px; line-height: 20px; padding: 0; font-size: 12px; background: var(--kraft-2); border: 1px solid var(--rule-strong); color: var(--ink); }
+.frpg0e button.mini-text { height: 22px; line-height: 20px; padding: 0 6px; font-size: 11px; background: var(--kraft-2); border: 1px solid var(--rule-strong); color: var(--ink); width: auto; flex: 0 0 auto; }
+.frpg0e .quick { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px; }
+.frpg0e .quick button { width: auto; flex: 0 0 auto; height: 26px; line-height: 24px; padding: 0 10px; background: var(--kraft-2); border: 1px solid var(--rule-strong); color: var(--ink); font-family: var(--body); }
+.frpg0e .quick button:hover, .frpg0e button.mini:hover, .frpg0e button.mini-text:hover { background: var(--oxblood); color: #f6ead0; }
+.frpg0e .spell-level.over h4 .slots { color: var(--oxblood); font-weight: 700; }
+.frpg0e .slots { font-family: var(--body); font-size: 11px; color: var(--ink-2); }
+.frpg0e .coins { display: flex; gap: 10px; }
+.frpg0e .coins input { font-size: 15px; }
+.frpg0e prose-mirror, .frpg0e .editor { min-height: 140px; }
+
+/* chat cards */
+.frpg0e-card { font-family: var(--body); color: var(--ink); background: var(--kraft); border: 1px solid var(--rule-strong); padding: 6px 8px; }
+.frpg0e-card .card-title { font-family: var(--head); font-size: 16px; color: var(--oxblood); border-bottom: 1px solid var(--rule); margin-bottom: 4px; }
+.frpg0e-card .sub, .frpg0e-card .meta { font-size: 11px; color: var(--ink-2); margin: 0 0 4px; }
+.frpg0e-card .method { font-size: 12px; margin: 2px 0 6px; }
+.frpg0e-card .big { font-size: 20px; font-weight: 700; }
+.frpg0e-card .roll-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.frpg0e-card .roll-table th { font-size: 10px; text-transform: uppercase; color: var(--ink-2); text-align: left; border-bottom: 1px solid var(--rule-strong); }
+.frpg0e-card .roll-table td { padding: 1px 3px; border-bottom: 1px dotted var(--rule); }
+.frpg0e-card .roll-table td.total { font-weight: 700; font-size: 14px; }
+.frpg0e-card .roll-table tr.kill td.res { color: var(--kill); font-weight: 700; }
+.frpg0e-card .roll-table tr.back td.res { color: #8a5a00; font-weight: 700; }
+.frpg0e-card .roll-table tr.miss td.res { color: var(--ink-3); }
+.frpg0e-card .roll-table tr.mods td { font-size: 10px; color: var(--ink-3); border-bottom: 1px solid var(--rule); }
+.frpg0e-card .dmg { display: inline-block; margin-left: 4px; padding: 0 5px; background: var(--oxblood); color: #f6ead0; border-radius: 2px; }
+.frpg0e-card .dmg-total { margin: 6px 0 2px; }
+.frpg0e-card .verdict { font-family: var(--head); font-size: 16px; margin: 4px 0; }
+.frpg0e-card .verdict.kill { color: var(--kill); }
+.frpg0e-card .verdict.miss { color: var(--oxblood); }
+.frpg0e-card .verdict.back { color: #8a5a00; }
+.frpg0e-card ul.notes { margin: 4px 0; padding-left: 16px; font-size: 11px; color: var(--ink-2); }
+.frpg0e-card .hint { font-size: 11px; color: var(--ink-3); }
+.frpg0e-card .card-buttons { display: flex; flex-direction: column; gap: 3px; margin-top: 6px; }
+.frpg0e-card .card-buttons button { font-size: 12px; background: var(--kraft-2); border: 1px solid var(--rule-strong); color: var(--ink); }
+.frpg0e-card .card-buttons button:hover { background: var(--oxblood); color: #f6ead0; }
+.frpg0e-card table.kv td { padding: 1px 4px; }
+.frpg0e-card ul.treasure { margin: 2px 0; padding-left: 16px; font-size: 12px; }
+.frpg0e-card .init-list { list-style: none; padding: 0; margin: 0; }
+.frpg0e-card .desc { font-size: 12px; }
+
+/* dialogs */
+.frpg0e-dialog .frpg0e-attack fieldset { border: 1px solid #a88a5c; padding: 4px 8px 6px; margin: 4px 0; }
+.frpg0e-dialog .frpg0e-attack legend { font-weight: 700; font-size: 12px; }
+.frpg0e-dialog .checks { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 10px; font-size: 12px; }
+.frpg0e-dialog .checks label, .frpg0e-dialog label.check { display: flex; align-items: center; gap: 4px; }
+.frpg0e-dialog .hint { font-size: 11px; opacity: .8; margin: 2px 0; }
+.frpg0e-dialog .tgt { margin: 0 0 4px; }
+
+/* directory tools */
+.frpg0e-tools { display: flex; gap: 4px; padding: 4px 6px; flex: 1 1 100%; }
+.frpg0e-tools button { font-size: 11px; height: 26px; line-height: 24px; flex: 1; }

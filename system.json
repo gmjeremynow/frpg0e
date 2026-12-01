@@ -1,0 +1,32 @@
+{
+  "id": "frpg0e",
+  "title": "0e FRPG",
+  "description": "The original three booklets of the 0e Fantasy RPG, with combat by the medieval miniatures rules as Book I directs: the Man-to-Man Melee Table, Individual Missile Fire and the Fantasy Combat Table, plus Book I's Alternative Combat System as an option.",
+  "version": "0.1.0",
+  "compatibility": { "minimum": "14", "verified": "14" },
+  "authors": [{ "name": "Jeremy Clifford" }],
+  "url": "https://github.com/gmjeremynow/frpg0e",
+  "manifest": "https://github.com/gmjeremynow/frpg0e/releases/latest/download/system.json",
+  "download": "https://github.com/gmjeremynow/frpg0e/releases/download/v0.1.0/frpg0e.zip",
+  "esmodules": ["frpg0e.mjs"],
+  "styles": ["styles/frpg0e.css"],
+  "languages": [{ "lang": "en", "name": "English", "path": "lang/en.json" }],
+  "documentTypes": {
+    "Actor": {
+      "character": { "htmlFields": ["details.biography", "details.notes"] },
+      "monster": { "htmlFields": ["description", "notes"] }
+    },
+    "Item": {
+      "weapon": { "htmlFields": ["description"] },
+      "armor": { "htmlFields": ["description"] },
+      "spell": { "htmlFields": ["description"] },
+      "gear": { "htmlFields": ["description"] },
+      "magic": { "htmlFields": ["description"] },
+      "treasure": { "htmlFields": ["description"] }
+    }
+  },
+  "grid": { "distance": 10, "units": "ft" },
+  "primaryTokenAttribute": "hp",
+  "initiative": "1d6",
+  "flags": {}
+}

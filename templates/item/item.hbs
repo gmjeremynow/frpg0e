@@ -1,0 +1,113 @@
+<div class="zero-sheet item-sheet">
+  <header class="sheet-head item-head">
+    <img class="portrait small" src="{{item.img}}" data-action="editImage" data-edit="img" alt="{{item.name}}">
+    <div class="head-main">
+      <input class="char-name" type="text" name="name" value="{{item.name}}">
+      <div class="title-line muted">{{type}}{{#if system.source}} · {{system.source}}{{/if}}</div>
+    </div>
+  </header>
+  <section class="tab-scroll">
+    {{#if is.weapon}}
+    <div class="box">
+      <div class="grid-2">
+        <label class="fld"><span>Melee weapon class</span><select name="system.melee">{{#each meleeOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+        <label class="fld"><span>Bow or crossbow</span><select name="system.missile">{{#each missileOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+        <label class="fld"><span>Damage per hit</span><input type="text" name="system.damage" value="{{system.damage}}"></label>
+        <label class="fld"><span>Range in inches (thrown, or replacing the table's)</span><input type="number" name="system.range" value="{{system.range}}" data-dtype="Number"></label>
+        <label class="fld"><span>Bonus to hit</span><input type="number" name="system.bonus" value="{{system.bonus}}" data-dtype="Number"></label>
+        <label class="fld"><span>Bonus to damage</span><input type="number" name="system.dmgBonus" value="{{system.dmgBonus}}" data-dtype="Number"></label>
+      </div>
+      <div class="checks">
+        <label><input type="checkbox" name="system.hurled" {{#if system.hurled}}checked{{/if}}> May be thrown</label>
+        <label><input type="checkbox" name="system.ammo" {{#if system.ammo}}checked{{/if}}> Ammunition (arrows, quarrels)</label>
+        <label><input type="checkbox" name="system.magic" {{#if system.magic}}checked{{/if}}> Magical</label>
+        <label><input type="checkbox" name="system.silver" {{#if system.silver}}checked{{/if}}> Silver</label>
+        <label><input type="checkbox" name="system.equipped" {{#if system.equipped}}checked{{/if}}> Ready</label>
+      </div>
+      <label class="fld"><span>Special bonuses (in words)</span><input type="text" name="system.special" value="{{system.special}}"></label>
+    </div>
+    {{#if isSword}}
+    <div class="box">
+      <h3>Sword's mind <button type="button" class="mini-text" data-action="swordMind" title="Alignment, intelligence, powers and egoism (Book II p.27-30)"><i class="fa-solid fa-dice"></i> Roll</button></h3>
+      <div class="grid-2">
+        <label class="fld"><span>Alignment</span><input type="text" name="system.sword.alignment" value="{{system.sword.alignment}}"></label>
+        <label class="fld"><span>Communication</span><input type="text" name="system.sword.communication" value="{{system.sword.communication}}"></label>
+        <label class="fld"><span>Intelligence</span><input type="number" name="system.sword.intelligence" value="{{system.sword.intelligence}}" data-dtype="Number"></label>
+        <label class="fld"><span>Egoism</span><input type="number" name="system.sword.ego" value="{{system.sword.ego}}" data-dtype="Number"></label>
+      </div>
+      <label class="fld"><span>Powers</span><input type="text" name="system.sword.powers" value="{{system.sword.powers}}"></label>
+      <label class="fld"><span>Languages</span><input type="text" name="system.sword.languages" value="{{system.sword.languages}}"></label>
+      <label class="fld"><span>Special purpose</span><input type="text" name="system.sword.purpose" value="{{system.sword.purpose}}"></label>
+    </div>
+    {{/if}}
+    {{/if}}
+
+    {{#if is.armor}}
+    <div class="box grid-2">
+      <label class="fld"><span>Kind</span><select name="system.kind">{{#each kindOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+      <label class="fld"><span>Armor type</span><select name="system.type">{{#each armorTypeOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+      <label class="fld"><span>Magic bonus</span><input type="number" name="system.bonus" value="{{system.bonus}}" data-dtype="Number"></label>
+      <label class="check"><input type="checkbox" name="system.equipped" {{#if system.equipped}}checked{{/if}}> Worn</label>
+    </div>
+    {{/if}}
+
+    {{#if is.spell}}
+    <div class="box grid-2">
+      <label class="fld"><span>Spell list</span><select name="system.list">{{#each listOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+      <label class="fld"><span>Level</span><input type="number" name="system.level" value="{{system.level}}" data-dtype="Number"></label>
+      <label class="fld"><span>Range</span><input type="text" name="system.range" value="{{system.range}}"></label>
+      <label class="fld"><span>Duration</span><input type="text" name="system.duration" value="{{system.duration}}"></label>
+      <label class="check"><input type="checkbox" name="system.reversible" {{#if system.reversible}}checked{{/if}}> Reversed by evil clerics</label>
+    </div>
+    {{/if}}
+
+    {{#if is.magic}}
+    <div class="box grid-2">
+      <label class="fld"><span>Category</span><select name="system.category">{{#each magicCatOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+      <label class="fld"><span>Usable by</span><input type="text" name="system.usableBy" value="{{system.usableBy}}"></label>
+      <label class="fld"><span>Charges</span><input type="number" name="system.charges.value" value="{{system.charges.value}}" data-dtype="Number"></label>
+      <label class="fld"><span>of (0 = none)</span><input type="number" name="system.charges.max" value="{{system.charges.max}}" data-dtype="Number"></label>
+      <label class="fld"><span>Defense bonus when worn</span><input type="number" name="system.defense" value="{{system.defense}}" data-dtype="Number"></label>
+      <label class="fld"><span>Saving throw bonus when worn</span><input type="number" name="system.save" value="{{system.save}}" data-dtype="Number"></label>
+      <label class="check"><input type="checkbox" name="system.equipped" {{#if system.equipped}}checked{{/if}}> Worn or in use</label>
+    </div>
+    {{/if}}
+
+    {{#if is.treasure}}
+    <div class="box grid-2">
+      <label class="fld"><span>Kind</span><select name="system.kind">{{#each treasureKindOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+      <label class="fld"><span>Value each (gp)</span><input type="number" name="system.value" value="{{system.value}}" data-dtype="Number"></label>
+    </div>
+    {{/if}}
+
+    {{#if hasWeight}}
+    <div class="box grid-2">
+      <label class="fld"><span>Quantity</span><input type="number" name="system.quantity" value="{{system.quantity}}" data-dtype="Number"></label>
+      <label class="fld"><span>Cost (gp)</span><input type="text" name="system.cost" value="{{system.cost}}"></label>
+      <label class="fld"><span>Weight (coins)</span><input type="number" name="system.weight" value="{{system.weight}}" data-dtype="Number"></label>
+      <label class="fld"><span>Where</span><select name="system.location">{{#each locationOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+      <label class="check"><input type="checkbox" name="system.misc" {{#if system.misc}}checked{{/if}}> Miscellaneous equipment (80 coins in all)</label>
+      <label class="fld"><span>Weight source</span><input type="text" name="system.weightSource" value="{{system.weightSource}}"></label>
+    </div>
+    {{/if}}
+
+    {{#if (or is.spell is.magic)}}
+    <div class="box">
+      <h3>Dice <a class="add" data-action="rollAdd" title="Add a roll"><i class="fa-solid fa-plus"></i></a></h3>
+      <table class="list">
+        {{#each rolls}}
+        <tr>
+          <td><input type="text" value="{{label}}" data-roll-index="{{i}}" data-roll-field="label"></td>
+          <td><select data-roll-index="{{i}}" data-roll-field="kind">{{#each kindOpts}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></td>
+          <td><input type="text" value="{{formula}}" data-roll-index="{{i}}" data-roll-field="formula" title="@L = caster level"></td>
+          <td><select data-roll-index="{{i}}" data-roll-field="save">{{#each saveOpts}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></td>
+          <td><a data-action="rollRemove" data-index="{{i}}"><i class="fa-solid fa-trash"></i></a></td>
+        </tr>
+        {{/each}}
+      </table>
+    </div>
+    {{/if}}
+
+    <div class="box"><h3>Description</h3><div class="pm-slot" data-pm-name="system.description" data-pm-enriched="enrichedDesc">{{{enrichedDesc}}}</div></div>
+  </section>
+</div>

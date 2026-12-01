@@ -1,0 +1,6 @@
+{
+  "TYPES": {
+    "Actor": { "character": "Character", "monster": "Monster" },
+    "Item": { "weapon": "Weapon", "armor": "Armor", "spell": "Spell", "gear": "Equipment", "magic": "Magic Item", "treasure": "Treasure" }
+  }
+}

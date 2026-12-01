@@ -1,0 +1,1115 @@
+[
+ {
+  "name": "Dagger",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+   "cost": "3",
+   "weight": 20,
+   "weightSource": "Book I p.15",
+   "quantity": 1,
+   "melee": "dagger",
+   "missile": "",
+   "hurled": false,
+   "range": 0,
+   "ammo": false,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": true,
+   "source": "Book I p.14-15",
+   "description": "<p>Weapon class 1 on the Man-to-Man table. Magic-users may arm themselves with daggers only (Book I p.6).</p>"
+  }
+ },
+ {
+  "name": "Hand Axe",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+   "cost": "3",
+   "weight": 50,
+   "weightSource": "Book I p.15",
+   "quantity": 1,
+   "melee": "handAxe",
+   "missile": "",
+   "hurled": true,
+   "range": 3,
+   "ammo": false,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": true,
+   "source": "Book I p.14-15",
+   "description": "<p>Weapon class 2. Throwing axes reach 3\" (miniatures rules movement table); a thrown weapon uses the short bow line for hit probability.</p>"
+  }
+ },
+ {
+  "name": "Mace",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+   "cost": "5",
+   "weight": 50,
+   "weightSource": "Book I p.15",
+   "quantity": 1,
+   "melee": "mace",
+   "missile": "",
+   "hurled": false,
+   "range": 0,
+   "ammo": false,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": true,
+   "source": "Book I p.14-15",
+   "description": "<p>Weapon class 3. Clerics may use non-edged weapons (Book I p.7).</p>"
+  }
+ },
+ {
+  "name": "Sword",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+   "cost": "10",
+   "weight": 50,
+   "weightSource": "Book I p.15",
+   "quantity": 1,
+   "melee": "sword",
+   "missile": "",
+   "hurled": false,
+   "range": 0,
+   "ammo": false,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": true,
+   "source": "Book I p.14-15",
+   "description": "<p>Weapon class 4.</p>"
+  }
+ },
+ {
+  "name": "Battle Axe",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+   "cost": "7",
+   "weight": 100,
+   "weightSource": "Book I p.15",
+   "quantity": 1,
+   "melee": "battleAxe",
+   "missile": "",
+   "hurled": false,
+   "range": 0,
+   "ammo": false,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": true,
+   "source": "Book I p.14-15",
+   "description": "<p>Weapon class 5.</p>"
+  }
+ },
+ {
+  "name": "Morning Star",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+   "cost": "6",
+   "weight": 100,
+   "weightSource": "Book I p.15",
+   "quantity": 1,
+   "melee": "morningStar",
+   "missile": "",
+   "hurled": false,
+   "range": 0,
+   "ammo": false,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": true,
+   "source": "Book I p.14-15",
+   "description": "<p>Weapon class 6.</p>"
+  }
+ },
+ {
+  "name": "Flail",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+   "cost": "8",
+   "weight": 100,
+   "weightSource": "Book I p.15",
+   "quantity": 1,
+   "melee": "flail",
+   "missile": "",
+   "hurled": false,
+   "range": 0,
+   "ammo": false,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": true,
+   "source": "Book I p.14-15",
+   "description": "<p>Weapon class 7.</p>"
+  }
+ },
+ {
+  "name": "Spear",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+   "cost": "1",
+   "weight": 0,
+   "weightSource": "not given in Book I",
+   "quantity": 1,
+   "melee": "spear",
+   "missile": "",
+   "hurled": true,
+   "range": 3,
+   "ammo": false,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": true,
+   "source": "Book I p.14-15",
+   "description": "<p>Weapon class 8. Throwing spears reach 3\" (miniatures rules movement table). Book I gives no weight for a spear.</p>"
+  }
+ },
+ {
+  "name": "Pole Arm",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+   "cost": "7",
+   "weight": 150,
+   "weightSource": "Book I p.15",
+   "quantity": 1,
+   "melee": "poleArm",
+   "missile": "",
+   "hurled": false,
+   "range": 0,
+   "ammo": false,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": true,
+   "source": "Book I p.14-15",
+   "description": "<p>Weapon class 9.</p>"
+  }
+ },
+ {
+  "name": "Halberd",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+   "cost": "7",
+   "weight": 150,
+   "weightSource": "Book I p.15",
+   "quantity": 1,
+   "melee": "halberd",
+   "missile": "",
+   "hurled": false,
+   "range": 0,
+   "ammo": false,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": true,
+   "source": "Book I p.14-15",
+   "description": "<p>Weapon class 9 (its own line on the Man-to-Man table).</p>"
+  }
+ },
+ {
+  "name": "Two-Handed Sword",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+   "cost": "15",
+   "weight": 150,
+   "weightSource": "Book I p.15",
+   "quantity": 1,
+   "melee": "twoHandedSword",
+   "missile": "",
+   "hurled": false,
+   "range": 0,
+   "ammo": false,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": true,
+   "source": "Book I p.14-15",
+   "description": "<p>Weapon class 10.</p>"
+  }
+ },
+ {
+  "name": "Lance",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+   "cost": "4",
+   "weight": 0,
+   "weightSource": "not given in Book I",
+   "quantity": 1,
+   "melee": "lance",
+   "missile": "",
+   "hurled": false,
+   "range": 0,
+   "ammo": false,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": true,
+   "source": "Book I p.14-15",
+   "description": "<p>Weapon class 11, used mounted. Book I gives no weight for a lance.</p>"
+  }
+ },
+ {
+  "name": "Pike",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+   "cost": "5",
+   "weight": 150,
+   "weightSource": "Book I p.15",
+   "quantity": 1,
+   "melee": "pike",
+   "missile": "",
+   "hurled": false,
+   "range": 0,
+   "ammo": false,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": true,
+   "source": "Book I p.14-15",
+   "description": "<p>Weapon class 12.</p>"
+  }
+ },
+ {
+  "name": "Short Bow",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+   "cost": "25",
+   "weight": 50,
+   "weightSource": "Book I p.15 (bow and arrows together)",
+   "quantity": 1,
+   "melee": "",
+   "missile": "shortBow",
+   "hurled": false,
+   "range": 0,
+   "ammo": false,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": true,
+   "source": "Book I p.14-15",
+   "description": "<p>Range from the individual missile fire table. Book I weighs a bow with its arrows at 50.</p>"
+  }
+ },
+ {
+  "name": "Long Bow",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+   "cost": "40",
+   "weight": 50,
+   "weightSource": "Book I p.15 (bow and arrows together)",
+   "quantity": 1,
+   "melee": "",
+   "missile": "longBow",
+   "hurled": false,
+   "range": 0,
+   "ammo": false,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": true,
+   "source": "Book I p.14-15",
+   "description": "<p>Range from the individual missile fire table. Book I weighs a bow with its arrows at 50.</p>"
+  }
+ },
+ {
+  "name": "Composite Bow",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+   "cost": "50",
+   "weight": 50,
+   "weightSource": "Book I p.15 (bow and arrows together)",
+   "quantity": 1,
+   "melee": "",
+   "missile": "compositeBow",
+   "hurled": false,
+   "range": 0,
+   "ammo": false,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": true,
+   "source": "Book I p.14-15",
+   "description": "<p>Range from the individual missile fire table. Book I weighs a bow with its arrows at 50.</p>"
+  }
+ },
+ {
+  "name": "Light Crossbow",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+   "cost": "15",
+   "weight": 0,
+   "weightSource": "not given in Book I",
+   "quantity": 1,
+   "melee": "",
+   "missile": "lightCrossbow",
+   "hurled": false,
+   "range": 0,
+   "ammo": false,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": true,
+   "source": "Book I p.14-15",
+   "description": "<p>Range from the individual missile fire table. Book I gives no weight for a crossbow.</p>"
+  }
+ },
+ {
+  "name": "Heavy Crossbow",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+   "cost": "25",
+   "weight": 0,
+   "weightSource": "not given in Book I",
+   "quantity": 1,
+   "melee": "",
+   "missile": "heavyCrossbow",
+   "hurled": false,
+   "range": 0,
+   "ammo": false,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": true,
+   "source": "Book I p.14-15",
+   "description": "<p>Range from the individual missile fire table. Book I gives no weight for a crossbow.</p>"
+  }
+ },
+ {
+  "name": "Quiver of 20 Arrows",
+  "type": "weapon",
+  "img": "icons/svg/thrust.svg",
+  "system": {
+   "cost": "10",
+   "weight": 0,
+   "weightSource": "Book I p.15 (counted with the bow)",
+   "quantity": 20,
+   "melee": "",
+   "missile": "",
+   "hurled": false,
+   "range": 0,
+   "ammo": true,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": false,
+   "source": "Book I p.14-15",
+   "description": "<p>Twenty arrows in a quiver.</p>"
+  }
+ },
+ {
+  "name": "Case with 30 Quarrels",
+  "type": "weapon",
+  "img": "icons/svg/thrust.svg",
+  "system": {
+   "cost": "10",
+   "weight": 0,
+   "weightSource": "not given in Book I",
+   "quantity": 30,
+   "melee": "",
+   "missile": "",
+   "hurled": false,
+   "range": 0,
+   "ammo": true,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": false,
+   "source": "Book I p.14-15",
+   "description": "<p>Thirty crossbow quarrels in a case.</p>"
+  }
+ },
+ {
+  "name": "20 Arrows (refill)",
+  "type": "weapon",
+  "img": "icons/svg/thrust.svg",
+  "system": {
+   "cost": "5",
+   "weight": 0,
+   "weightSource": "Book I p.15 (counted with the bow)",
+   "quantity": 20,
+   "melee": "",
+   "missile": "",
+   "hurled": false,
+   "range": 0,
+   "ammo": true,
+   "damage": "1d6",
+   "silver": false,
+   "equipped": false,
+   "source": "Book I p.14-15",
+   "description": "<p>Twenty arrows, or thirty quarrels, without the container.</p>"
+  }
+ },
+ {
+  "name": "Silver Tipped Arrow",
+  "type": "weapon",
+  "img": "icons/svg/thrust.svg",
+  "system": {
+   "cost": "5",
+   "weight": 0,
+   "weightSource": "not given in Book I",
+   "quantity": 1,
+   "melee": "",
+   "missile": "",
+   "hurled": false,
+   "range": 0,
+   "ammo": true,
+   "damage": "1d6",
+   "silver": true,
+   "equipped": false,
+   "source": "Book I p.14-15",
+   "description": "<p>Price is for one arrow. Silver harms lycanthropes and wights (Book II).</p>"
+  }
+ },
+ {
+  "name": "Leather Armor",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+   "cost": "15",
+   "weight": 250,
+   "weightSource": "Book I p.15",
+   "kind": "armor",
+   "type": "leather",
+   "bonus": 0,
+   "equipped": false,
+   "source": "Book I p.14-15",
+   "description": "<p>Armor class 7; with a shield 6.</p>"
+  }
+ },
+ {
+  "name": "Chain-type Mail",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+   "cost": "30",
+   "weight": 500,
+   "weightSource": "Book I p.15",
+   "kind": "armor",
+   "type": "chain",
+   "bonus": 0,
+   "equipped": false,
+   "source": "Book I p.14-15",
+   "description": "<p>Armor class 5; with a shield 4. On the Man-to-Man table, chain, banded, studded and splint share a column.</p>"
+  }
+ },
+ {
+  "name": "Plate Mail",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+   "cost": "50",
+   "weight": 750,
+   "weightSource": "Book I p.15",
+   "kind": "armor",
+   "type": "plate",
+   "bonus": 0,
+   "equipped": false,
+   "source": "Book I p.14-15",
+   "description": "<p>Armor class 3; with a shield 2.</p>"
+  }
+ },
+ {
+  "name": "Helmet",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+   "cost": "10",
+   "weight": 50,
+   "weightSource": "Book I p.15",
+   "kind": "helmet",
+   "type": "leather",
+   "bonus": 0,
+   "equipped": false,
+   "source": "Book I p.14-15",
+   "description": "<p>Book I lists a helmet but gives it no effect on armor class.</p>"
+  }
+ },
+ {
+  "name": "Shield",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+   "cost": "10",
+   "weight": 150,
+   "weightSource": "Book I p.15",
+   "kind": "shield",
+   "type": "leather",
+   "bonus": 0,
+   "equipped": false,
+   "source": "Book I p.14-15",
+   "description": "<p>Shield only: armor class 8.</p>"
+  }
+ },
+ {
+  "name": "Barding (Horse Armor)",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+   "cost": "150",
+   "weight": 750,
+   "weightSource": "Book I p.15",
+   "kind": "barding",
+   "type": "leather",
+   "bonus": 0,
+   "equipped": false,
+   "source": "Book I p.14-15",
+   "description": "<p>Horse armor: the barded horse column on the combat tables.</p>"
+  }
+ },
+ {
+  "name": "50' of Rope",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "1",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "10' Pole",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "1",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "12 Iron Spikes",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "1",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": "<p>A spike wedging a door open slips one time in three (die 5-6), and the door shuts (Book III p.8).</p>"
+  }
+ },
+ {
+  "name": "Small Sack",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "1",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": "<p>Holds 50 coins' weight (Book I p.15).</p>"
+  }
+ },
+ {
+  "name": "Large Sack",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "2",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": "<p>Holds 300 coins' weight (Book I p.15).</p>"
+  }
+ },
+ {
+  "name": "Leather Back Pack",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "5",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": "<p>Holds 300 coins' weight (Book I p.15).</p>"
+  }
+ },
+ {
+  "name": "Water/Wine Skin",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "1",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": "<p>A full skin weighs 30 (Book I p.15).</p>"
+  }
+ },
+ {
+  "name": "6 Torches",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "1",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": "<p>Light lets monsters see the bearer, so they are never surprised unless coming through a door (Book III p.8).</p>"
+  }
+ },
+ {
+  "name": "Lantern",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "10",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Flask of Oil",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "2",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": "<p>Burning oil deters many monsters from pursuit (Book III p.11).</p>"
+  }
+ },
+ {
+  "name": "3 Stakes & Mallet",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "3",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Steel Mirror",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "5",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Silver Mirror, Small",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "15",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Wooden Cross",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "2",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Silver Cross",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "25",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Holy Water/Vial",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "25",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Wolvesbane, bunch",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "10",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Belladonna, bunch",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "10",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Garlic, bud",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "5",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Wine, quart",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "1",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Iron Rations (1 person, 1 week)",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "15",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": "<p>For dungeon expeditions.</p>"
+  }
+ },
+ {
+  "name": "Standard Rations (1 person, 1 week)",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "5",
+   "weight": 0,
+   "misc": true,
+   "weightSource": "Book I p.15: miscellaneous equipment, 80 in all",
+   "quantity": 1,
+   "category": "Equipment",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Saddle",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "25",
+   "weight": 250,
+   "misc": false,
+   "weightSource": "Book I p.15",
+   "quantity": 1,
+   "category": "Riding",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Saddle Bags",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "10",
+   "weight": 0,
+   "misc": false,
+   "weightSource": "not given in Book I",
+   "quantity": 1,
+   "category": "Riding",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Mule",
+  "type": "gear",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+   "cost": "20",
+   "weight": 0,
+   "misc": false,
+   "weightSource": "Not carried",
+   "quantity": 1,
+   "category": "Animals",
+   "source": "Book I p.14-15",
+   "description": "<p>Carries 3,500 coins' weight. Only mules are agile enough to be taken into dungeons (Book II p.20).</p>"
+  }
+ },
+ {
+  "name": "Draft Horse",
+  "type": "gear",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+   "cost": "30",
+   "weight": 0,
+   "misc": false,
+   "weightSource": "Not carried",
+   "quantity": 1,
+   "category": "Animals",
+   "source": "Book I p.14-15",
+   "description": "<p>Carries 4,500 coins' weight (Book II p.20).</p>"
+  }
+ },
+ {
+  "name": "Light Horse",
+  "type": "gear",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+   "cost": "40",
+   "weight": 0,
+   "misc": false,
+   "weightSource": "Not carried",
+   "quantity": 1,
+   "category": "Animals",
+   "source": "Book I p.14-15",
+   "description": "<p>Carries 3,000 coins' weight (Book II p.20).</p>"
+  }
+ },
+ {
+  "name": "Warhorse, Medium",
+  "type": "gear",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+   "cost": "100",
+   "weight": 0,
+   "misc": false,
+   "weightSource": "Not carried",
+   "quantity": 1,
+   "category": "Animals",
+   "source": "Book I p.14-15",
+   "description": "<p>Carries 3,750 coins' weight. In the second melee round a medium horse also attacks footmen, as two maces (man-to-man rules).</p>"
+  }
+ },
+ {
+  "name": "Warhorse, Heavy",
+  "type": "gear",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+   "cost": "200",
+   "weight": 0,
+   "misc": false,
+   "weightSource": "Not carried",
+   "quantity": 1,
+   "category": "Animals",
+   "source": "Book I p.14-15",
+   "description": "<p>Carries 4,500 coins' weight. In the second melee round a heavy horse also attacks footmen, as two flails (man-to-man rules).</p>"
+  }
+ },
+ {
+  "name": "Cart",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "100",
+   "weight": 0,
+   "misc": false,
+   "weightSource": "Not carried",
+   "quantity": 1,
+   "category": "Vehicles and Ships",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Wagon",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "200",
+   "weight": 0,
+   "misc": false,
+   "weightSource": "Not carried",
+   "quantity": 1,
+   "category": "Vehicles and Ships",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Raft",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "40",
+   "weight": 0,
+   "misc": false,
+   "weightSource": "Not carried",
+   "quantity": 1,
+   "category": "Vehicles and Ships",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Small Boat",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "100",
+   "weight": 0,
+   "misc": false,
+   "weightSource": "Not carried",
+   "quantity": 1,
+   "category": "Vehicles and Ships",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Small Merchant Ship",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "5000",
+   "weight": 0,
+   "misc": false,
+   "weightSource": "Not carried",
+   "quantity": 1,
+   "category": "Vehicles and Ships",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Large Merchant Ship",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "20000",
+   "weight": 0,
+   "misc": false,
+   "weightSource": "Not carried",
+   "quantity": 1,
+   "category": "Vehicles and Ships",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Small Galley",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "10000",
+   "weight": 0,
+   "misc": false,
+   "weightSource": "Not carried",
+   "quantity": 1,
+   "category": "Vehicles and Ships",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ },
+ {
+  "name": "Large Galley",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+   "cost": "30000",
+   "weight": 0,
+   "misc": false,
+   "weightSource": "Not carried",
+   "quantity": 1,
+   "category": "Vehicles and Ships",
+   "source": "Book I p.14-15",
+   "description": ""
+  }
+ }
+]

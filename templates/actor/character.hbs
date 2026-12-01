@@ -1,0 +1,266 @@
+<div class="zero-sheet">
+  <header class="sheet-head">
+    <img class="portrait" src="{{actor.img}}" data-action="editImage" data-edit="img" alt="{{actor.name}}" title="Change portrait">
+    <div class="head-main">
+      <input class="char-name" type="text" name="name" value="{{actor.name}}" placeholder="Name">
+      <div class="head-fields">
+        <label class="fld"><span>Race</span><select name="system.details.race">{{#each races}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+        {{#if isElf}}
+        <label class="fld"><span>Adventuring as</span><select name="system.elf.active">{{#each elfActive}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+        {{else}}
+        <label class="fld"><span>Class</span><select name="system.cls">{{#each classes}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+        {{/if}}
+        <label class="fld"><span>Alignment</span><select name="system.details.alignment">{{#each alignments}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+        <label class="fld narrow"><span>Move</span><output>{{system.move}}&Prime;</output></label>
+      </div>
+      <div class="title-line">{{system.title}} <span class="muted">· {{system.classLabel}} {{#if isElf}}(elf){{/if}}</span></div>
+    </div>
+    <div class="vitals">
+      <div class="vital hp">
+        <span class="vital-label">Hit Points</span>
+        <div class="hp-pair">
+          <input type="number" name="system.hp.value" value="{{system.hp.value}}" data-dtype="Number">
+          <span class="slash">/</span>
+          <input type="number" name="system.hp.max" value="{{system.hp.max}}" data-dtype="Number">
+        </div>
+        <button type="button" class="mini-text" data-action="rollHP" title="Roll {{system.hpFormula}}"><i class="fa-solid fa-dice"></i> {{system.hd.text}} HD</button>
+      </div>
+      <div class="vital ac" title="Armor type for the Man-to-Man and missile tables{{#if altCombat}}; armor class for the alternative system{{/if}}">
+        <span class="vital-label">Armor</span>
+        <span class="ac-value">{{system.armor.ac}}</span>
+        <span class="ac-sub">{{system.armor.label}}{{#if system.armor.bonus}} · magic +{{system.armor.bonus}}{{/if}}</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sheet-tabs">
+    <a data-action="sheetTab" data-tab="main">Record</a>
+    <a data-action="sheetTab" data-tab="combat">Combat</a>
+    <a data-action="sheetTab" data-tab="magic">Magic</a>
+    <a data-action="sheetTab" data-tab="gear">Gear</a>
+    <a data-action="sheetTab" data-tab="notes">Notes</a>
+  </nav>
+
+  <section class="tab-scroll">
+    {{!-- ======================= RECORD ======================= --}}
+    <div class="tab-body" data-tab="main">
+      <div class="cols-2">
+        <div class="box">
+          <h3>Abilities <button type="button" class="mini-text" data-action="rollAbilities" title="3d6 in order, and 3d6 × 10 gold (Book I p.10)"><i class="fa-solid fa-dice"></i> Roll</button></h3>
+          <table class="abilities">
+            {{#each abilities}}
+            <tr><th>{{label}}</th><td><input type="number" name="system.abilities.{{key}}.value" value="{{value}}" data-dtype="Number"></td><td class="note">{{note}}</td></tr>
+            {{/each}}
+          </table>
+        </div>
+        <div class="box">
+          <h3>Experience</h3>
+          <div class="grid-2">
+            <label class="fld"><span>{{#if isElf}}Fighting-Man level{{else}}Level{{/if}}</span><input type="number" name="system.level" value="{{system.level}}" data-dtype="Number"></label>
+            <label class="fld"><span>Experience</span><input type="number" name="system.xp" value="{{system.xp}}" data-dtype="Number"></label>
+            <label class="fld"><span>Next level at</span><output>{{xpNextText}}</output></label>
+            <label class="fld"><span>Prime requisite ({{system.prime.label}})</span><output>{{system.prime.score}} → {{#if system.prime.bonus}}{{system.prime.bonus}}%{{else}}no adjustment{{/if}}</output></label>
+          </div>
+          {{#if isElf}}
+          <div class="grid-2 elf-mu">
+            <label class="fld"><span>Magic-User level</span><input type="number" name="system.elf.muLevel" value="{{system.elf.muLevel}}" data-dtype="Number"></label>
+            <label class="fld"><span>Magic-User experience</span><input type="number" name="system.elf.muXp" value="{{system.elf.muXp}}" data-dtype="Number"></label>
+            <label class="fld"><span>Next level at</span><output>{{elfMuNextText}}</output></label>
+            <label class="fld"><span>Intelligence adjustment</span><output>{{#if system.elfMu.bonus}}{{system.elfMu.bonus}}%{{else}}none{{/if}}</output></label>
+          </div>
+          {{/if}}
+          <label class="fld"><span>Prime requisite after trading other abilities (blank = unmodified)</span><input type="number" name="system.primeAdjusted" value="{{#if system.primeAdjusted}}{{system.primeAdjusted}}{{/if}}" data-dtype="Number"></label>
+          {{#if system.levelWarning}}<p class="warn">{{system.levelWarning}}</p>{{/if}}
+          {{#if system.details.hireling}}
+          <div class="grid-2">
+            <label class="fld"><span>Loyalty (referee)</span><input type="number" name="system.details.loyalty" value="{{system.details.loyalty}}" data-dtype="Number"></label>
+            <button type="button" class="mini-text" data-action="loyalty"><i class="fa-solid fa-dice"></i> Roll loyalty</button>
+          </div>
+          {{/if}}
+          <label class="check"><input type="checkbox" name="system.details.hireling" {{#if system.details.hireling}}checked{{/if}}> Hireling or retainer</label>
+          {{#if isCleric}}<label class="check"><input type="checkbox" name="system.details.anticleric" {{#if system.details.anticleric}}checked{{/if}}> Anti-Cleric (evil)</label>{{/if}}
+        </div>
+      </div>
+
+      <div class="cols-2">
+        <div class="box">
+          <h3>Fighting Capability</h3>
+          <p class="cap-big">{{cap.text}}</p>
+          {{#if system.capability.beyondNote}}<p class="warn">{{system.capability.beyondNote}}</p>{{/if}}
+          <dl class="kv">
+            <dt>Against normal men</dt><dd>{{cap.normal}}</dd>
+            <dt>Against fantastic foes</dt><dd>{{cap.fant}}</dd>
+          </dl>
+          <details><summary>Change the fighting capability</summary>
+            <label class="fld"><span>Fighting capability (as written in Book I, e.g. "Hero + 1")</span><input type="text" name="system.combat.capOverride" value="{{system.combat.capOverride}}" placeholder="from the class table"></label>
+            <label class="fld"><span>Rolls against normal men</span><input type="number" name="system.combat.menOverride" value="{{#if system.combat.menOverride}}{{system.combat.menOverride}}{{/if}}" data-dtype="Number" placeholder="{{system.capability.men}}"></label>
+          </details>
+        </div>
+        <div class="box">
+          <h3>Saving Throws <span class="hint">(d20, score or better)</span></h3>
+          <table class="saves">
+            {{#each saves}}
+            <tr><th>{{label}}</th><td class="num">{{value}}</td><td><button type="button" class="mini" data-action="save" data-save="{{key}}" title="Roll (shift: no dialog)"><i class="fa-solid fa-dice-d20"></i></button></td></tr>
+            {{/each}}
+          </table>
+          {{#if system.saveNote}}<p class="hint">{{system.saveNote}}</p>{{/if}}
+        </div>
+      </div>
+    </div>
+
+    {{!-- ======================= COMBAT ======================= --}}
+    <div class="tab-body" data-tab="combat">
+      <div class="quick">
+        <button type="button" data-action="melee"><i class="fa-solid fa-hand-fist"></i> Melee (no item)</button>
+        <button type="button" data-action="morale"><i class="fa-solid fa-flag"></i> Morale</button>
+        {{#if isCleric}}<button type="button" data-action="turn"><i class="fa-solid fa-cross"></i> Turn undead</button>{{/if}}
+        <label class="check"><input type="checkbox" name="system.combat.mounted" {{#if system.combat.mounted}}checked{{/if}}> Mounted</label>
+      </div>
+      <div class="box">
+        <h3>Weapons <a class="add" data-action="itemCreate" data-type="weapon" title="Add a weapon"><i class="fa-solid fa-plus"></i></a></h3>
+        <table class="list">
+          <thead><tr><th></th><th>Weapon</th><th>Class</th><th>Range</th><th>Bonus</th><th>Damage</th><th>Qty</th><th>Use</th><th></th></tr></thead>
+          <tbody>
+          {{#each weapons}}
+            <tr data-item-id="{{item.id}}">
+              <td><img src="{{item.img}}" class="icon"></td>
+              <td><a data-action="itemEdit">{{item.name}}</a>{{#if tag}}<div class="hint">{{tag}}</div>{{/if}}</td>
+              <td class="num">{{cls}}</td><td class="num">{{#if range}}{{range}}&Prime;{{/if}}</td><td class="num">{{bonus}}</td><td class="num">{{s.damage}}</td>
+              <td class="num"><input type="number" data-item-field="system.quantity" data-dtype="Number" value="{{s.quantity}}"></td>
+              <td class="use">
+                {{#if canMelee}}<button type="button" class="mini" data-action="melee" title="Melee attack (shift: no dialog)"><i class="fa-solid fa-khanda"></i></button>{{/if}}
+                {{#if canMissile}}<button type="button" class="mini" data-action="missile" title="Missile attack"><i class="fa-solid fa-bullseye"></i></button>{{/if}}
+                <label class="check" title="Ready (the first ready melee weapon is the one opponents' blows are compared with)"><input type="checkbox" data-item-field="system.equipped" {{#if s.equipped}}checked{{/if}}></label>
+              </td>
+              <td><a data-action="itemDelete" title="Delete"><i class="fa-solid fa-trash"></i></a></td>
+            </tr>
+          {{/each}}
+          </tbody>
+        </table>
+      </div>
+      <div class="box">
+        <h3>Armor <a class="add" data-action="itemCreate" data-type="armor" title="Add armor"><i class="fa-solid fa-plus"></i></a></h3>
+        <table class="list">
+          <thead><tr><th></th><th>Armor</th><th>Kind</th><th>Bonus</th><th>Weight</th><th>Worn</th><th></th></tr></thead>
+          <tbody>
+          {{#each armor}}
+            <tr data-item-id="{{id}}">
+              <td><img src="{{img}}" class="icon"></td><td><a data-action="itemEdit">{{name}}</a></td><td>{{system.kind}}{{#if (zero-eq system.kind "armor")}} ({{system.type}}){{/if}}</td>
+              <td class="num">{{#if system.bonus}}+{{system.bonus}}{{/if}}</td><td class="num">{{system.weight}}</td>
+              <td><input type="checkbox" data-item-field="system.equipped" {{#if system.equipped}}checked{{/if}}></td>
+              <td><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></td>
+            </tr>
+          {{/each}}
+          </tbody>
+        </table>
+        <p class="hint">Armor type: <strong>{{system.armor.label}}</strong>{{#if system.armor.bonus}}; magic bonus +{{system.armor.bonus}} subtracted from attackers' dice{{/if}}{{#if system.armor.shieldChance}}; the shield's larger bonus applies one blow in three (Book II p.30){{/if}}. Armor class {{system.armor.ac}}{{#if system.armor.bonus}} (effectively {{system.armor.acAdj}}){{/if}}.</p>
+      </div>
+      <div class="grid-2">
+        <label class="fld"><span>Melee modifier (other)</span><input type="number" name="system.combat.meleeMod" value="{{system.combat.meleeMod}}" data-dtype="Number"></label>
+        <label class="fld"><span>Missile modifier (other; dexterity {{system.dexMissile}} is added)</span><input type="number" name="system.combat.missileMod" value="{{system.combat.missileMod}}" data-dtype="Number"></label>
+      </div>
+    </div>
+
+    {{!-- ======================= MAGIC ======================= --}}
+    <div class="tab-body" data-tab="magic">
+      <div class="quick">
+        <button type="button" data-action="rest"><i class="fa-solid fa-bed"></i> New day: spells ready</button>
+        {{#if isCleric}}<button type="button" data-action="turn"><i class="fa-solid fa-cross"></i> Turn undead</button>{{/if}}
+      </div>
+      {{#each spellLists}}
+      <div class="box">
+        <h3>{{label}}</h3>
+        {{#if note}}<p class="warn">{{note}}</p>{{/if}}
+        {{#each levels}}
+        <div class="spell-level {{#if over}}over{{/if}}">
+          <h4>{{label}} <span class="slots">{{prepared}} / {{slots}} remembered</span> <a class="add" data-action="itemCreate" data-type="spell" data-list="{{../list}}" data-level="{{level}}" title="Add a spell"><i class="fa-solid fa-plus"></i></a></h4>
+          <table class="list">
+            {{#each items}}
+            <tr data-item-id="{{id}}">
+              <td><a data-action="itemEdit">{{name}}</a>{{#if system.reversible}} <span class="hint">(reversible)</span>{{/if}}</td>
+              <td class="hint">{{system.range}}</td>
+              <td class="num" title="Times remembered today"><input type="number" data-item-field="system.prepared" data-dtype="Number" value="{{system.prepared}}"></td>
+              <td class="num" title="Times cast today">{{system.cast}}</td>
+              <td><button type="button" class="mini" data-action="cast" title="Cast"><i class="fa-solid fa-wand-sparkles"></i></button></td>
+              <td><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></td>
+            </tr>
+            {{/each}}
+          </table>
+        </div>
+        {{/each}}
+      </div>
+      {{else}}
+      <p class="hint">Fighting-Men use no spells.</p>
+      {{/each}}
+      <div class="box">
+        <h3>Magic Items <a class="add" data-action="itemCreate" data-type="magic" title="Add"><i class="fa-solid fa-plus"></i></a></h3>
+        <table class="list">
+          {{#each magic}}
+          <tr data-item-id="{{id}}">
+            <td><img src="{{img}}" class="icon"></td><td><a data-action="itemEdit">{{name}}</a></td>
+            <td class="hint">{{system.category}}</td>
+            <td class="num">{{#if system.charges.max}}{{system.charges.value}}/{{system.charges.max}}{{/if}}</td>
+            <td><label class="check" title="Worn or in use"><input type="checkbox" data-item-field="system.equipped" {{#if system.equipped}}checked{{/if}}></label></td>
+            <td><button type="button" class="mini" data-action="useItem" title="Use"><i class="fa-solid fa-hand-sparkles"></i></button></td>
+            <td><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></td>
+          </tr>
+          {{/each}}
+        </table>
+      </div>
+    </div>
+
+    {{!-- ======================= GEAR ======================= --}}
+    <div class="tab-body" data-tab="gear">
+      <div class="box">
+        <h3>Coins</h3>
+        <div class="coins">
+          <label class="fld"><span>Copper</span><input type="number" name="system.coins.cp" value="{{system.coins.cp}}" data-dtype="Number"></label>
+          <label class="fld"><span>Silver</span><input type="number" name="system.coins.sp" value="{{system.coins.sp}}" data-dtype="Number"></label>
+          <label class="fld"><span>Electrum</span><input type="number" name="system.coins.ep" value="{{system.coins.ep}}" data-dtype="Number"></label>
+          <label class="fld"><span>Gold</span><input type="number" name="system.coins.gp" value="{{system.coins.gp}}" data-dtype="Number"></label>
+          <label class="fld"><span>Platinum</span><input type="number" name="system.coins.pp" value="{{system.coins.pp}}" data-dtype="Number"></label>
+        </div>
+        <p class="hint">1 gold = 10 silver = 50 copper. Electrum and platinum are optional (Book II p.39). Every coin weighs 1.</p>
+      </div>
+      <div class="box">
+        <h3>Encumbrance</h3>
+        <p><strong>{{encumbrance.load}}</strong> coins' weight: {{encumbrance.label}}{{#if encumbrance.misc}} · includes 80 for miscellaneous equipment{{/if}}</p>
+        <label class="fld narrow"><span>Move set by hand (blank = from load)</span><input type="number" name="system.moveOverride" value="{{#if system.moveOverride}}{{system.moveOverride}}{{/if}}" data-dtype="Number"></label>
+        <p class="hint">Up to 750: 12"; up to 1,000: 9"; up to 1,500: 6"; up to 3,000: half speed (Book I p.15). Items marked "miscellaneous" count as one 80-coin allowance together.</p>
+      </div>
+      <div class="box">
+        <h3>Equipment <a class="add" data-action="itemCreate" data-type="gear" title="Add"><i class="fa-solid fa-plus"></i></a></h3>
+        <table class="list">
+          <thead><tr><th>Item</th><th>Qty</th><th>Weight</th><th>Where</th><th></th></tr></thead>
+          {{#each gear}}
+          <tr data-item-id="{{id}}">
+            <td><a data-action="itemEdit">{{name}}</a></td>
+            <td class="num"><input type="number" data-item-field="system.quantity" data-dtype="Number" value="{{system.quantity}}"></td>
+            <td class="num">{{#if system.misc}}misc.{{else}}{{system.weight}}{{/if}}</td>
+            <td>{{system.location}}</td>
+            <td><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></td>
+          </tr>
+          {{/each}}
+        </table>
+      </div>
+      <div class="box">
+        <h3>Treasure <a class="add" data-action="itemCreate" data-type="treasure" title="Add"><i class="fa-solid fa-plus"></i></a></h3>
+        <table class="list">
+          {{#each treasure}}
+          <tr data-item-id="{{id}}"><td><a data-action="itemEdit">{{name}}</a></td><td class="num">{{system.quantity}}</td><td class="num">{{system.value}} gp</td><td><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></td></tr>
+          {{/each}}
+        </table>
+      </div>
+    </div>
+
+    {{!-- ======================= NOTES ======================= --}}
+    <div class="tab-body" data-tab="notes">
+      <div class="grid-2">
+        <label class="fld"><span>Player</span><input type="text" name="system.details.player" value="{{system.details.player}}"></label>
+        <label class="fld"><span>Age</span><input type="text" name="system.details.age" value="{{system.details.age}}"></label>
+      </div>
+      <div class="box"><h3>Biography</h3><div class="pm-slot" data-pm-name="system.details.biography" data-pm-enriched="enrichedBio">{{{enrichedBio}}}</div></div>
+      <div class="box"><h3>Notes</h3><div class="pm-slot" data-pm-name="system.details.notes" data-pm-enriched="enrichedNotes">{{{enrichedNotes}}}</div></div>
+    </div>
+  </section>
+</div>
