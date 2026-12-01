@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Fixed: the system did not start. The combat rules were imported under the name Combat, hiding Foundry's Combat class, so loading stopped with an error and no sheets were registered.
+
 ## 0.1.1
 
 - Sheets register before anything else at startup, and each setup step is guarded, so an error cannot leave actors on Foundry's placeholder sheet.

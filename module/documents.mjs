@@ -1,5 +1,5 @@
 import { SYSTEM_ID } from "./tables.mjs";
-import * as Combat from "./combat.mjs";
+import * as Fight from "./combat.mjs";
 import * as Rolls from "./rolls.mjs";
 
 /* ================================================================== */
@@ -93,11 +93,11 @@ export class ZeroChatMessage extends ChatMessage {
     try {
       const d = btn.dataset;
       switch (d.cardAction) {
-        case "damage": await Combat.applyToTarget(d.uuid, { damage: Number(d.amount) || 0 }); break;
-        case "heal": await Combat.applyToTarget(d.uuid, { damage: -(Number(d.amount) || 0) }); break;
-        case "kill": await Combat.applyToTarget(d.uuid, { kill: true }); break;
+        case "damage": await Fight.applyToTarget(d.uuid, { damage: Number(d.amount) || 0 }); break;
+        case "heal": await Fight.applyToTarget(d.uuid, { damage: -(Number(d.amount) || 0) }); break;
+        case "kill": await Fight.applyToTarget(d.uuid, { kill: true }); break;
         case "roll": await Rolls.rollFromCard(this, d); break;
-        case "apply-selected": await Combat.applyToSelected(Number(d.amount) || 0); break;
+        case "apply-selected": await Fight.applyToSelected(Number(d.amount) || 0); break;
       }
     } finally {
       btn.disabled = false;

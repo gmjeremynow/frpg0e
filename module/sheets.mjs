@@ -1,5 +1,5 @@
 import * as T from "./tables.mjs";
-import * as Combat from "./combat.mjs";
+import * as Fight from "./combat.mjs";
 import * as Rolls from "./rolls.mjs";
 import { rollSwordMind, swordText } from "./treasure.mjs";
 const { SYSTEM_ID } = T;
@@ -104,10 +104,10 @@ class ZeroActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   static #onTab(event, target) { this._tab = target.dataset.tab; this.#applyTab(); }
   #item(target) { return this.actor.items.get(target.closest("[data-item-id]")?.dataset.itemId); }
   static #onMelee(event, target) {
-    return Combat.attack(this.actor, { item: this.#item(target) ?? null, mode: "melee", fast: event.shiftKey });
+    return Fight.attack(this.actor, { item: this.#item(target) ?? null, mode: "melee", fast: event.shiftKey });
   }
   static #onMissile(event, target) {
-    return Combat.attack(this.actor, { item: this.#item(target) ?? null, mode: "missile", fast: event.shiftKey });
+    return Fight.attack(this.actor, { item: this.#item(target) ?? null, mode: "missile", fast: event.shiftKey });
   }
   static async #onItemCreate(event, target) {
     const type = target.dataset.type;

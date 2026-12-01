@@ -7,7 +7,7 @@ import { CharacterData, MonsterData, WeaponData, ArmorData, SpellData, GearData,
 import { ZeroActor, ZeroItem, ZeroChatMessage, ZeroCombat } from "./module/documents.mjs";
 import { CharacterSheet, MonsterSheet, ZeroItemSheet } from "./module/sheets.mjs";
 import * as Tables from "./module/tables.mjs";
-import * as Combat from "./module/combat.mjs";
+import * as Fight from "./module/combat.mjs";
 import * as Rolls from "./module/rolls.mjs";
 import * as Treasure from "./module/treasure.mjs";
 import { importCompendia, offerImport } from "./module/compendia.mjs";
@@ -37,8 +37,8 @@ Hooks.once("init", () => {
   step("helpers", () => Handlebars.registerHelper("zero-eq", (a, b) => a === b));
   step("settings", () => registerSettings());
   game.frpg0e = {
-    Tables, Combat, Rolls, Treasure, importCompendia,
-    attack: Combat.attack, rollTreasure: Treasure.treasureDialog, rollWanderingMonster: Rolls.rollWanderingMonster, rollSurprise: Rolls.rollSurprise
+    Tables, Fight, Rolls, Treasure, importCompendia,
+    attack: Fight.attack, rollTreasure: Treasure.treasureDialog, rollWanderingMonster: Rolls.rollWanderingMonster, rollSurprise: Rolls.rollSurprise
   };
 });
 
