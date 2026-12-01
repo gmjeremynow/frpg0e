@@ -25,15 +25,17 @@ Hooks.once("init", () => {
   CONFIG.Actor.trackableAttributes = { character: { bar: ["hp"], value: [] }, monster: { bar: ["hp"], value: [] } };
   CONFIG.Combat.initiative = { formula: "1d6", decimals: 0 };
 
-  const DSC = foundry.applications.apps.DocumentSheetConfig;
-  DSC.unregisterSheet(Actor, "core", foundry.appv1.sheets.ActorSheet);
-  DSC.unregisterSheet(Item, "core", foundry.appv1.sheets.ItemSheet);
-  DSC.registerSheet(Actor, ID, CharacterSheet, { types: ["character"], makeDefault: true, label: "0e FRPG Character" });
-  DSC.registerSheet(Actor, ID, MonsterSheet, { types: ["monster"], makeDefault: true, label: "0e FRPG Monster" });
-  DSC.registerSheet(Item, ID, ZeroItemSheet, { makeDefault: true, label: "0e FRPG Item" });
+  // Sheets first, each step guarded, so one failure cannot leave the world on Foundry's placeholder sheet.
+  const DSC = foundry.applications.apps?.DocumentSheetConfig ?? globalThis.DocumentSheetConfig;
+  const step = (label, fn) => { try { fn(); } catch (err) { console.error(`${ID} | ${label} failed`, err); } };
+  step("register character sheet", () => DSC.registerSheet(Actor, ID, CharacterSheet, { types: ["character"], makeDefault: true, label: "0e FRPG Character" }));
+  step("register monster sheet", () => DSC.registerSheet(Actor, ID, MonsterSheet, { types: ["monster"], makeDefault: true, label: "0e FRPG Monster" }));
+  step("register item sheet", () => DSC.registerSheet(Item, ID, ZeroItemSheet, { makeDefault: true, label: "0e FRPG Item" }));
+  step("unregister core actor sheet", () => { const c = foundry.appv1?.sheets?.ActorSheet; if (c) DSC.unregisterSheet(Actor, "core", c); });
+  step("unregister core item sheet", () => { const c = foundry.appv1?.sheets?.ItemSheet; if (c) DSC.unregisterSheet(Item, "core", c); });
 
-  registerSettings();
-  Handlebars.registerHelper("zero-eq", (a, b) => a === b);
+  step("helpers", () => Handlebars.registerHelper("zero-eq", (a, b) => a === b));
+  step("settings", () => registerSettings());
   game.frpg0e = {
     Tables, Combat, Rolls, Treasure, importCompendia,
     attack: Combat.attack, rollTreasure: Treasure.treasureDialog, rollWanderingMonster: Rolls.rollWanderingMonster, rollSurprise: Rolls.rollSurprise
@@ -41,7 +43,8 @@ Hooks.once("init", () => {
 });
 
 Hooks.once("ready", async () => {
-  if (game.user.isGM) await offerImport();
+  console.log(`${ID} | ready; character sheets:`, Object.keys(CONFIG.Actor.sheetClasses?.character ?? {}));
+  if (game.user.isGM) await offerImport().catch(err => console.error(`${ID} | compendia`, err));
 });
 
 /* Referee tools above the Actors directory */

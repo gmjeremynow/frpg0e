@@ -193,7 +193,7 @@ export async function castSpell(actor, item) {
   }
   const level = actor?.type === "character" ? (s.list === "magicuser" && actor.system.details.race === "elf" ? actor.system.elf.muLevel : actor.system.level) : 0;
   if (actor?.isOwner && s.prepared > 0) await item.update({ "system.cast": s.cast + 1 });
-  const desc = await foundry.applications.ux.TextEditor.implementation.enrichHTML(s.description, { relativeTo: item });
+  const desc = await (foundry.applications.ux?.TextEditor?.implementation ?? globalThis.TextEditor).enrichHTML(s.description, { relativeTo: item });
   const meta = [s.range && `Range: ${s.range}`, s.duration && `Duration: ${s.duration}`].filter(Boolean).join(" · ");
   return post(actor, item.name, `<p class="sub">${s.list === "cleric" ? "Cleric" : "Magic-User"} spell, level ${s.level}${s.reversible ? " (reversible)" : ""}</p>
     ${meta ? `<p class="meta">${esc(meta)}</p>` : ""}<div class="desc">${desc}</div>
@@ -206,13 +206,13 @@ export async function useMagicItem(actor, item) {
     if (s.charges.value <= 0) return ui.notifications.warn(`${item.name} has no charges left.`);
     await item.update({ "system.charges.value": s.charges.value - 1 });
   }
-  const desc = await foundry.applications.ux.TextEditor.implementation.enrichHTML(s.description, { relativeTo: item });
+  const desc = await (foundry.applications.ux?.TextEditor?.implementation ?? globalThis.TextEditor).enrichHTML(s.description, { relativeTo: item });
   return post(actor, item.name, `${s.charges?.max ? `<p class="meta">Charges: ${s.charges.value - 1} of ${s.charges.max} left</p>` : ""}
     <div class="desc">${desc}</div>${s.rolls?.length ? `<div class="card-buttons">${rollButtons(item, actor, 0)}</div>` : ""}`);
 }
 
 export async function showItem(actor, item) {
-  const desc = await foundry.applications.ux.TextEditor.implementation.enrichHTML(item.system.description ?? "", { relativeTo: item });
+  const desc = await (foundry.applications.ux?.TextEditor?.implementation ?? globalThis.TextEditor).enrichHTML(item.system.description ?? "", { relativeTo: item });
   return post(actor, item.name, `<div class="desc">${desc}</div>`);
 }
 

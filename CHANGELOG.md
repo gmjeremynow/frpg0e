@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Sheets register before anything else at startup, and each setup step is guarded, so an error cannot leave actors on Foundry's placeholder sheet.
+- The startup log lists the registered character sheets.
+
 ## 0.1.0
 
 First release.

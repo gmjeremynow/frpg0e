@@ -6,7 +6,7 @@ const { SYSTEM_ID } = T;
 
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ActorSheetV2, ItemSheetV2 } = foundry.applications.sheets;
-const TextEditor = foundry.applications.ux.TextEditor.implementation;
+const TextEditor = { enrichHTML: (...a) => (foundry.applications.ux?.TextEditor?.implementation ?? globalThis.TextEditor).enrichHTML(...a) };
 const ORD = ["", "1st", "2nd", "3rd", "4th", "5th", "6th"];
 const signed = n => (n > 0 ? `+${n}` : n < 0 ? `${n}` : "0");
 const choices = (obj, cur) => Object.entries(obj).map(([value, label]) => ({ value, label, selected: String(value) === String(cur) }));

@@ -1,6 +1,6 @@
 # 0e FRPG for Foundry VTT V14
 
-A game system (v0.1.0) for the original three booklets of the 0e Fantasy RPG (Book I: Men & Magic, Book II: Monsters & Treasure, Book III: The Underworld & Wilderness Adventures), with combat run the way Book I sets it up: through the medieval miniatures rules' man-to-man and fantasy combat. Book I's Alternative Combat System (the d20 attack matrices) is a world setting.
+A game system (v0.1.1) for the original three booklets of the 0e Fantasy RPG (Book I: Men & Magic, Book II: Monsters & Treasure, Book III: The Underworld & Wilderness Adventures), with combat run the way Book I sets it up: through the medieval miniatures rules' man-to-man and fantasy combat. Book I's Alternative Combat System (the d20 attack matrices) is a world setting.
 
 ## Install
 
